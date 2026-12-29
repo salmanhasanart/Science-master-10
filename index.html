@@ -43,6 +43,15 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .catch(error => console.log(error));
+  });
+}
+</script>
 body{
   
 <nav class="main-navigation">
