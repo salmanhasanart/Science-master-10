@@ -1914,3 +1914,2099 @@ function renderQuestions(app){
   `;
 }
 </script>
+<script>
+/* ============================================================
+   PART 3 — CHAPTERS 5, 6, 7 AND 8
+   Paste after CHAPTER_CONTENT[4] = { ... };
+   ============================================================ */
+
+CHAPTER_CONTENT[5] = {
+  title:"Life Processes",
+  subtitle:"Nutrition, respiration, transportation, and excretion in living organisms.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 5 • Biology</div>
+    <h2>Life Processes</h2>
+    <p>Living organisms carry out nutrition, respiration, transportation, and excretion to stay alive and healthy.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> photosynthesis, human digestive system, aerobic and anaerobic respiration, human heart, blood vessels, nephron, and excretion.</div>
+
+  <div class="note-block">
+    <h3>1. Nutrition</h3>
+    <p><strong>Nutrition</strong> is the process by which organisms obtain food and use it for energy, growth, and repair.</p>
+    <p><strong>Autotrophic nutrition:</strong> Green plants make their own food by photosynthesis using carbon dioxide, water, and sunlight.</p>
+    <div class="formula">6CO₂ + 6H₂O —light/chlorophyll→ C₆H₁₂O₆ + 6O₂</div>
+    <p>Photosynthesis occurs mainly in the chloroplasts of leaf cells. Stomata allow carbon dioxide to enter and oxygen to leave.</p>
+    <p><strong>Heterotrophic nutrition:</strong> Animals depend on other organisms for food. It includes holozoic, saprophytic, and parasitic nutrition.</p>
+    <div class="box def"><strong>Holozoic nutrition:</strong> Taking in complex food, digesting it, absorbing nutrients, and removing waste. Humans show holozoic nutrition.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 430" role="img" aria-label="Simplified human digestive system">
+      <rect width="720" height="430" rx="22" fill="#fffdf5"/>
+      <text x="360" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Human Digestive System</text>
+      <ellipse cx="300" cy="82" rx="58" ry="36" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+      <text x="300" y="86" text-anchor="middle" fill="#7f1d1d" font-size="14" font-weight="700">Mouth</text>
+      <path d="M300 118 V170" stroke="#92400e" stroke-width="16" stroke-linecap="round"/>
+      <text x="350" y="150" fill="#92400e" font-size="14" font-weight="700">Oesophagus</text>
+      <path d="M265 170 C210 210 240 270 300 270 C360 270 390 215 340 180 Z" fill="#fdba74" stroke="#ea580c" stroke-width="2"/>
+      <text x="300" y="230" text-anchor="middle" fill="#7c2d12" font-size="14" font-weight="700">Stomach</text>
+      <path d="M250 270 C220 310 240 350 300 350 C370 350 400 300 360 270" fill="none" stroke="#f59e0b" stroke-width="16"/>
+      <text x="300" y="325" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Small intestine</text>
+      <path d="M360 270 C460 280 500 330 500 380" fill="none" stroke="#65a30d" stroke-width="18"/>
+      <text x="515" y="310" fill="#3f6212" font-size="14" font-weight="700">Large intestine</text>
+      <rect x="430" y="190" width="100" height="55" rx="16" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="480" y="223" text-anchor="middle" fill="#713f12" font-size="13" font-weight="700">Liver</text>
+      <ellipse cx="410" cy="155" rx="28" ry="18" fill="#c084fc" stroke="#7e22ce" stroke-width="2"/>
+      <text x="455" y="160" fill="#581c87" font-size="13" font-weight="700">Gall bladder</text>
+      <path d="M400 270 C430 250 450 230 460 210" stroke="#ca8a04" stroke-width="4" fill="none"/>
+      <rect x="525" y="380" width="90" height="32" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <text x="570" y="401" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">Anus</text>
+    </svg>
+    <figcaption>Food passes through the mouth, oesophagus, stomach, small intestine, and large intestine.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Digestion in Humans</h3>
+    <p>Digestion begins in the mouth. Teeth chew food, saliva moistens it, and salivary amylase breaks starch into sugar.</p>
+    <ul>
+      <li>Stomach: HCl kills germs and provides an acidic medium; pepsin digests proteins.</li>
+      <li>Small intestine: receives bile from the liver and pancreatic juice from the pancreas. Most digestion and absorption occur here.</li>
+      <li>Villi: finger-like projections that increase surface area for absorption.</li>
+      <li>Large intestine: absorbs water and forms faeces.</li>
+    </ul>
+    <div class="box imp"><strong>Common mistake:</strong> Bile does not contain digestive enzymes. It emulsifies fats into small droplets.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>3. Respiration</h3>
+    <p><strong>Respiration</strong> is the breakdown of food to release energy. It can be aerobic or anaerobic.</p>
+    <p><strong>Aerobic respiration:</strong> Glucose breaks down with oxygen to give carbon dioxide, water, and a large amount of energy.</p>
+    <div class="formula">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy</div>
+    <p><strong>Anaerobic respiration:</strong> Glucose breaks down without oxygen. In yeast it gives ethanol and carbon dioxide; in muscles it gives lactic acid.</p>
+    <p>Human respiration involves nostrils, nasal cavity, pharynx, larynx, trachea, bronchi, bronchioles, and alveoli. Gas exchange occurs in the alveoli.</p>
+    <div class="box def"><strong>Alveoli:</strong> Tiny air sacs with thin walls and a rich blood supply where oxygen enters the blood and carbon dioxide leaves it.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Transportation in Humans</h3>
+    <p>Blood carries oxygen, nutrients, hormones, and waste. The human heart is a four-chambered muscular organ that pumps blood.</p>
+    <p>The right side receives deoxygenated blood and sends it to the lungs. The left side receives oxygenated blood and pumps it to the body.</p>
+    <div class="box special"><strong>Double circulation:</strong> Blood passes through the heart twice in one complete circuit — once through the pulmonary circuit and once through the systemic circuit.</div>
+    <p>Arteries carry blood away from the heart; veins carry blood toward the heart. Capillaries are thin vessels where exchange occurs. Lymph carries some proteins and fats and helps in immunity.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 380" role="img" aria-label="Human heart with four chambers and major vessels">
+      <rect width="680" height="380" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Human Heart</text>
+      <path d="M340 310 C235 245 210 170 255 120 C290 82 330 100 340 135 C350 100 390 82 425 120 C470 170 445 245 340 310 Z" fill="#fecaca" stroke="#dc2626" stroke-width="3"/>
+      <line x1="340" y1="135" x2="340" y2="292" stroke="#b91c1c" stroke-width="2"/>
+      <line x1="270" y1="190" x2="410" y2="190" stroke="#b91c1c" stroke-width="2"/>
+      <text x="300" y="170" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Right atrium</text>
+      <text x="380" y="170" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Left atrium</text>
+      <text x="300" y="235" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Right ventricle</text>
+      <text x="380" y="235" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Left ventricle</text>
+      <path d="M280 120 C260 80 230 65 205 55" stroke="#2563eb" stroke-width="7" fill="none"/>
+      <text x="165" y="45" fill="#1e3a8a" font-size="12" font-weight="700">Vena cava</text>
+      <path d="M300 115 C300 70 280 45 260 35" stroke="#dc2626" stroke-width="6" fill="none"/>
+      <text x="220" y="25" fill="#991b1b" font-size="12" font-weight="700">Pulmonary artery</text>
+      <path d="M380 120 C400 80 430 65 455 55" stroke="#dc2626" stroke-width="7" fill="none"/>
+      <text x="465" y="45" fill="#991b1b" font-size="12" font-weight="700">Aorta</text>
+      <path d="M400 115 C400 70 420 45 440 35" stroke="#2563eb" stroke-width="6" fill="none"/>
+      <text x="450" y="25" fill="#1e3a8a" font-size="12" font-weight="700">Pulmonary vein</text>
+    </svg>
+    <figcaption>The right side handles deoxygenated blood; the left side pumps oxygenated blood.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>5. Transportation in Plants</h3>
+    <p>Xylem transports water and minerals from roots to leaves. Phloem transports food prepared in leaves to other parts.</p>
+    <p>Transpiration pulls water upward through xylem. Translocation moves sugars through phloem.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>6. Excretion</h3>
+    <p>Excretion removes harmful metabolic wastes. The kidneys filter blood and form urine. The functional unit of the kidney is the nephron.</p>
+    <p>Each nephron has a Bowman's capsule, glomerulus, tubule, and collecting duct. Useful substances are reabsorbed; waste forms urine.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 330" role="img" aria-label="Structure of a nephron">
+      <rect width="680" height="330" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Nephron</text>
+      <circle cx="190" cy="120" r="46" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <circle cx="190" cy="120" r="22" fill="#f87171" stroke="#dc2626" stroke-width="2"/>
+      <text x="190" y="195" text-anchor="middle" fill="#713f12" font-size="13" font-weight="700">Bowman's capsule</text>
+      <text x="190" y="215" text-anchor="middle" fill="#991b1b" font-size="12">Glomerulus</text>
+      <path d="M236 120 C300 120 300 80 360 80 C420 80 430 130 470 130 C520 130 540 180 560 210" fill="none" stroke="#2563eb" stroke-width="9"/>
+      <text x="360" y="65" fill="#1e3a8a" font-size="13" font-weight="700">Tubule</text>
+      <path d="M560 210 V280" stroke="#16a34a" stroke-width="9"/>
+      <text x="560" y="300" text-anchor="middle" fill="#166534" font-size="13" font-weight="700">Collecting duct</text>
+      <path d="M220 90 C270 60 300 50 330 50" stroke="#dc2626" stroke-width="5" fill="none"/>
+      <text x="270" y="42" fill="#991b1b" font-size="12" font-weight="700">Renal artery</text>
+    </svg>
+    <figcaption>Filtration occurs in the glomerulus; useful substances are reabsorbed along the tubule.</figcaption>
+  </figure>
+
+  <div class="box tip"><strong>Quick revision:</strong> Photosynthesis makes food; digestion breaks it down; respiration releases energy; blood transports materials; nephrons form urine.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is the site of photosynthesis?",a:"Chloroplasts in green plant cells."},
+      {q:"Which enzyme digests starch in saliva?",a:"Salivary amylase."},
+      {q:"What is the functional unit of the kidney?",a:"Nephron."},
+      {q:"Which blood vessels carry blood away from the heart?",a:"Arteries."},
+      {q:"Where does gas exchange occur in the lungs?",a:"Alveoli."}
+    ],
+    short2:[
+      {q:"Why is the small intestine long?",a:"To provide a large surface area and enough time for digestion and absorption."},
+      {q:"Differentiate aerobic and anaerobic respiration.",a:"Aerobic uses oxygen and releases more energy; anaerobic occurs without oxygen and releases less energy."},
+      {q:"What is double circulation?",a:"Blood passes through the heart twice in one complete circuit."},
+      {q:"How does transpiration help plants?",a:"It pulls water upward and helps cool the plant."}
+    ],
+    short3:[
+      {q:"Describe the role of the stomach in digestion.",a:"It stores food, churns it, releases HCl to kill germs, and secretes pepsin to digest proteins."},
+      {q:"Explain the structure and function of alveoli.",a:"Alveoli are thin-walled air sacs with rich blood supply, providing a large surface for gas exchange."},
+      {q:"How does the nephron form urine?",a:"Blood is filtered in the glomerulus; useful substances are reabsorbed; remaining waste forms urine."}
+    ],
+    long5:[
+      {q:"Explain the human digestive system with the roles of its main organs.",a:"Mouth begins digestion; oesophagus carries food; stomach digests proteins; small intestine completes digestion and absorbs nutrients; large intestine absorbs water and forms faeces."},
+      {q:"Describe the human heart and double circulation.",a:"The four-chambered heart pumps deoxygenated blood to the lungs and oxygenated blood to the body. Blood passes through the heart twice, forming pulmonary and systemic circuits."}
+    ],
+    competency:[
+      {q:"A person has damaged alveoli. Predict the effect on gas exchange.",a:"The surface area for gas exchange decreases, so oxygen intake and carbon dioxide removal become less efficient."},
+      {q:"Why does breathing rate increase during exercise?",a:"Muscles need more oxygen and produce more carbon dioxide, so breathing increases to meet demand."}
+    ],
+    caseBased:[
+      {q:"Case: A patient's kidneys are not filtering waste properly. Name the process affected and the waste that may accumulate.",a:"Excretion is affected. Urea and other nitrogenous wastes may accumulate in the blood."}
+    ],
+    assertion:[
+      {q:"Assertion: Bile helps in fat digestion. Reason: Bile contains lipase.",a:"Assertion is true, but reason is false. Bile emulsifies fats but does not contain lipase."},
+      {q:"Assertion: Xylem transports water upward. Reason: Transpiration creates a pull.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Aerobic respiration releases more energy than anaerobic respiration.",a:"Both assertion and reason are true."}
+    ],
+    board:[
+      {q:"Write the equation for photosynthesis.",a:"6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in the presence of sunlight and chlorophyll."},
+      {q:"Why is the human heart called four-chambered?",a:"It has two atria and two ventricles, which separate oxygenated and deoxygenated blood."},
+      {q:"State two functions of the large intestine.",a:"Absorption of water and formation of faeces."}
+    ]
+  },
+  quiz:[
+    {q:"Photosynthesis occurs in:",options:["Mitochondria","Chloroplast","Nucleus","Ribosome"],answer:1,explanation:"Chloroplasts contain chlorophyll for photosynthesis."},
+    {q:"The main gas released during photosynthesis is:",options:["Carbon dioxide","Oxygen","Nitrogen","Hydrogen"],answer:1,explanation:"Oxygen is released as a by-product."},
+    {q:"Salivary amylase digests:",options:["Proteins","Fats","Starch","Vitamins"],answer:2,explanation:"Amylase breaks starch into sugars."},
+    {q:"Bile is produced by the:",options:["Pancreas","Liver","Stomach","Kidney"],answer:1,explanation:"The liver produces bile, stored in the gall bladder."},
+    {q:"Most absorption of nutrients occurs in the:",options:["Stomach","Small intestine","Large intestine","Oesophagus"],answer:1,explanation:"Villi in the small intestine absorb nutrients."},
+    {q:"Aerobic respiration requires:",options:["Carbon dioxide","Oxygen","Nitrogen","Hydrogen"],answer:1,explanation:"Oxygen is used to break down glucose completely."},
+    {q:"Anaerobic respiration in muscles produces:",options:["Ethanol","Lactic acid","Citric acid","Urea"],answer:1,explanation:"Lactic acid builds up during vigorous exercise."},
+    {q:"Gas exchange in lungs occurs in:",options:["Trachea","Bronchi","Alveoli","Larynx"],answer:2,explanation:"Alveoli are the tiny air sacs for gas exchange."},
+    {q:"The human heart has:",options:["Two chambers","Three chambers","Four chambers","Five chambers"],answer:2,explanation:"Two atria and two ventricles."},
+    {q:"Arteries carry blood:",options:["Away from the heart","Toward the heart","Only to lungs","Only to kidneys"],answer:0,explanation:"Arteries carry blood away from the heart."},
+    {q:"Xylem transports:",options:["Food","Water and minerals","Hormones","Oxygen"],answer:1,explanation:"Xylem carries water and minerals upward."},
+    {q:"The functional unit of the kidney is the:",options:["Neuron","Nephron","Alveolus","Villus"],answer:1,explanation:"Each kidney contains many nephrons."},
+    {q:"Which process removes metabolic waste?",options:["Digestion","Excretion","Transpiration","Respiration"],answer:1,explanation:"Excretion removes wastes such as urea."},
+    {q:"Double circulation means blood passes through the heart:",options:["Once","Twice","Three times","Never"],answer:1,explanation:"It passes through the heart twice per circuit."},
+    {q:"Which vessel carries deoxygenated blood to the lungs?",options:["Aorta","Pulmonary artery","Pulmonary vein","Vena cava"],answer:1,explanation:"The pulmonary artery carries deoxygenated blood to the lungs."}
+  ]
+};
+
+CHAPTER_CONTENT[6] = {
+  title:"Control and Coordination",
+  subtitle:"How the nervous system and hormones keep the body working together.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 6 • Biology</div>
+    <h2>Control and Coordination</h2>
+    <p>Animals respond to changes around them through the nervous system and endocrine system. Plants use hormones and directional growth.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> neuron, reflex arc, human brain, spinal cord, hormones, and plant hormones.</div>
+
+  <div class="note-block">
+    <h3>1. The Neuron</h3>
+    <p>The neuron is the structural and functional unit of the nervous system. It carries electrical impulses.</p>
+    <p>Parts of a neuron: dendrites receive signals; the cell body contains the nucleus; the axon carries impulses away; the myelin sheath insulates the axon; axon terminals pass the signal to the next cell.</p>
+    <div class="box def"><strong>Synapse:</strong> The junction between two neurons or between a neuron and a muscle cell. Chemicals called neurotransmitters carry the signal across it.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 260" role="img" aria-label="Structure of a neuron">
+      <rect width="720" height="260" rx="22" fill="#fffdf5"/>
+      <text x="360" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Neuron</text>
+      <circle cx="190" cy="130" r="34" fill="#c084fc" stroke="#7e22ce" stroke-width="3"/>
+      <text x="190" y="136" text-anchor="middle" fill="#581c87" font-size="12" font-weight="700">Nucleus</text>
+      <path d="M155 105 L110 75 M155 130 H105 M155 155 L110 185" stroke="#7e22ce" stroke-width="5"/>
+      <text x="92" y="60" fill="#581c87" font-size="12" font-weight="700">Dendrites</text>
+      <path d="M224 130 H510" stroke="#0ea5e9" stroke-width="12"/>
+      <rect x="300" y="118" width="150" height="24" rx="12" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="375" y="135" text-anchor="middle" fill="#713f12" font-size="12" font-weight="700">Myelin sheath</text>
+      <text x="375" y="100" text-anchor="middle" fill="#075985" font-size="13" font-weight="700">Axon</text>
+      <path d="M510 130 L570 100 M510 130 H580 M510 130 L570 160" stroke="#0f766e" stroke-width="4"/>
+      <text x="585" y="185" fill="#115e59" font-size="12" font-weight="700">Axon terminals</text>
+      <text x="190" y="195" text-anchor="middle" fill="#581c87" font-size="12" font-weight="700">Cell body</text>
+    </svg>
+    <figcaption>Dendrites receive impulses; the axon conducts them to the next neuron.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Reflex Action and Reflex Arc</h3>
+    <p>A reflex action is a quick, automatic response to a stimulus. It protects the body from harm.</p>
+    <p>The pathway taken by an impulse during a reflex is called a <strong>reflex arc</strong>.</p>
+    <div class="box special"><strong>Path:</strong> Receptor → sensory neuron → spinal cord → motor neuron → effector muscle.</div>
+    <p>The spinal cord controls many reflexes, allowing a faster response than routing the signal through the brain.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 300" role="img" aria-label="Reflex arc pathway">
+      <rect width="720" height="300" rx="22" fill="#fffdf5"/>
+      <rect x="45" y="120" width="120" height="60" rx="14" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="105" y="145" text-anchor="middle" fill="#713f12" font-size="14" font-weight="700">Receptor</text>
+      <text x="105" y="164" text-anchor="middle" fill="#713f12" font-size="11">skin / heat</text>
+      <rect x="300" y="90" width="130" height="120" rx="18" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="365" y="145" text-anchor="middle" fill="#1e3a8a" font-size="15" font-weight="700">Spinal cord</text>
+      <text x="365" y="168" text-anchor="middle" fill="#1e3a8a" font-size="11">relay centre</text>
+      <rect x="555" y="120" width="120" height="60" rx="14" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+      <text x="615" y="145" text-anchor="middle" fill="#7f1d1d" font-size="14" font-weight="700">Effector</text>
+      <text x="615" y="164" text-anchor="middle" fill="#7f1d1d" font-size="11">muscle</text>
+      <path d="M165 150 H300" stroke="#0f766e" stroke-width="5" marker-end="url(#arrow4)"/>
+      <text x="230" y="140" text-anchor="middle" fill="#115e59" font-size="12" font-weight="700">sensory neuron</text>
+      <path d="M430 150 H555" stroke="#dc2626" stroke-width="5" marker-end="url(#arrow4)"/>
+      <text x="490" y="140" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="700">motor neuron</text>
+      <defs><marker id="arrow4" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+      <text x="360" y="250" text-anchor="middle" fill="#475569" font-size="13">The response is fast and automatic.</text>
+    </svg>
+    <figcaption>A reflex arc bypasses conscious decision-making in the brain.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>3. Human Brain</h3>
+    <p>The brain is protected by the skull and three membranes called meninges. It has three main parts:</p>
+    <ul>
+      <li><strong>Cerebrum:</strong> thinking, memory, voluntary movement, and senses.</li>
+      <li><strong>Cerebellum:</strong> balance, posture, and coordination of movement.</li>
+      <li><strong>Medulla oblongata:</strong> controls involuntary actions such as breathing, heartbeat, and blood pressure.</li>
+    </ul>
+    <div class="box imp"><strong>Common mistake:</strong> The spinal cord is not just a wire. It also coordinates reflex actions.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Human brain with cerebrum cerebellum and medulla">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Human Brain</text>
+      <path d="M220 170 C190 120 230 70 300 65 C380 60 450 95 455 160 C458 195 425 215 390 210 L325 210 L325 250 L285 250 L285 210 L245 205 C230 200 222 190 220 170 Z" fill="#fbcfe8" stroke="#db2777" stroke-width="3"/>
+      <text x="330" y="135" text-anchor="middle" fill="#831843" font-size="15" font-weight="700">Cerebrum</text>
+      <ellipse cx="390" cy="205" rx="42" ry="25" fill="#c4b5fd" stroke="#7c3aed" stroke-width="2"/>
+      <text x="390" y="210" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="700">Cerebellum</text>
+      <rect x="295" y="250" width="45" height="30" rx="8" fill="#fdba74" stroke="#ea580c" stroke-width="2"/>
+      <text x="370" y="272" fill="#9a3412" font-size="11" font-weight="700">Medulla</text>
+    </svg>
+    <figcaption>The cerebrum handles thinking; the cerebellum coordinates movement; the medulla controls involuntary actions.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>4. Hormones</h3>
+    <p>Hormones are chemical messengers secreted by endocrine glands. They travel through blood and act on target organs.</p>
+    <table>
+      <tr><th>Gland</th><th>Hormone</th><th>Main function</th></tr>
+      <tr><td>Pituitary</td><td>Growth hormone</td><td>Body growth</td></tr>
+      <tr><td>Thyroid</td><td>Thyroxine</td><td>Controls metabolism</td></tr>
+      <tr><td>Pancreas</td><td>Insulin</td><td>Lowers blood sugar</td></tr>
+      <tr><td>Adrenal</td><td>Adrenaline</td><td>Fight-or-flight response</td></tr>
+    </table>
+    <div class="box def"><strong>Diabetes:</strong> A condition in which insulin is not produced in sufficient quantity or does not work properly, causing high blood sugar.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Coordination in Plants</h3>
+    <p>Plants respond to light, gravity, water, and touch through growth movements called tropisms.</p>
+    <ul>
+      <li><strong>Phototropism:</strong> growth toward light.</li>
+      <li><strong>Geotropism:</strong> roots grow downward, shoots upward.</li>
+      <li><strong>Hydrotropism:</strong> roots grow toward water.</li>
+      <li><strong>Thigmotropism:</strong> tendrils coil around support.</li>
+    </ul>
+    <p>Plant hormones include auxin, gibberellin, cytokinin, and abscisic acid.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Neuron carries impulses; reflex arc gives quick responses; cerebrum thinks; cerebellum balances; medulla controls heartbeat and breathing; insulin lowers sugar.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is the functional unit of the nervous system?",a:"Neuron."},
+      {q:"Which part of the brain controls balance?",a:"Cerebellum."},
+      {q:"Which hormone lowers blood sugar?",a:"Insulin."},
+      {q:"What is a reflex action?",a:"A quick automatic response to a stimulus."},
+      {q:"Name one plant hormone.",a:"Auxin."}
+    ],
+    short2:[
+      {q:"What is a synapse?",a:"The junction between two neurons where neurotransmitters carry the signal."},
+      {q:"Why are reflex actions important?",a:"They provide quick protection from harm."},
+      {q:"Differentiate sensory and motor neurons.",a:"Sensory neurons carry impulses to the central nervous system; motor neurons carry impulses away to effectors."},
+      {q:"What is phototropism?",a:"Growth of a plant part toward or away from light."}
+    ],
+    short3:[
+      {q:"Explain the reflex arc with an example.",a:"Receptor detects heat, sensory neuron carries impulse to spinal cord, motor neuron carries response to muscle, hand withdraws."},
+      {q:"Describe the three main parts of the brain and their functions.",a:"Cerebrum: thinking and voluntary action. Cerebellum: balance and coordination. Medulla: involuntary actions like breathing."},
+      {q:"How do hormones differ from nerve impulses?",a:"Hormones are chemical messengers travelling in blood and acting slowly; nerve impulses are electrical and act quickly."}
+    ],
+    long5:[
+      {q:"Explain the structure and function of a neuron.",a:"Dendrites receive impulses, cell body maintains the neuron, axon conducts impulses, myelin insulates, and axon terminals release neurotransmitters."},
+      {q:"Describe the endocrine glands and their hormones.",a:"Pituitary growth hormone, thyroid thyroxine, pancreas insulin, adrenal adrenaline. These regulate growth, metabolism, sugar, and stress responses."}
+    ],
+    competency:[
+      {q:"A person cannot maintain balance while walking. Which brain part may be affected?",a:"The cerebellum, which controls balance and coordination."},
+      {q:"Why does a plant kept near a window bend toward light?",a:"Auxin accumulates on the shaded side, causing greater growth there and bending the shoot toward light."}
+    ],
+    caseBased:[
+      {q:"Case: A student touches a hot pan and immediately pulls back the hand. Name the pathway and the organ that coordinates it.",a:"It is a reflex action through the reflex arc, coordinated by the spinal cord."}
+    ],
+    assertion:[
+      {q:"Assertion: Reflex actions are faster than conscious actions. Reason: They are coordinated by the spinal cord.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: The medulla controls heartbeat. Reason: It is part of the brain.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Hormones act through blood. Reason: They are chemical messengers.",a:"Both are true, and the reason explains the assertion."}
+    ],
+    board:[
+      {q:"Draw and label a neuron.",a:"A neuron has dendrites, cell body, nucleus, axon, myelin sheath, and axon terminals."},
+      {q:"What is the role of the spinal cord in Reflex action?",a:"It acts as the relay centre for reflex arcs."},
+      {q:"Name the hormone secreted by the pancreas and state its function.",a:"Insulin; it lowers blood glucose."}
+    ]
+  },
+  quiz:[
+    {q:"The functional unit of the nervous system is the:",options:["Nephron","Neuron","Alveolus","Villus"],answer:1,explanation:"Neurons carry electrical impulses."},
+    {q:"Dendrites:",options:["Carry impulses toward the cell body","Form myelin","Produce hormones","Store memory"],answer:0,explanation:"Dendrites receive signals."},
+    {q:"The junction between two neurons is called a:",options:["Synapse","Reflex","Nephron","Tendon"],answer:0,explanation:"Neurotransmitters cross the synapse."},
+    {q:"A reflex action is coordinated by the:",options:["Cerebrum","Spinal cord","Cerebellum","Heart"],answer:1,explanation:"The spinal cord coordinates reflex arcs."},
+    {q:"Which part of the brain controls balance?",options:["Cerebrum","Cerebellum","Medulla","Hypothalamus"],answer:1,explanation:"The cerebellum maintains posture and balance."},
+    {q:"Which part controls heartbeat and breathing?",options:["Cerebrum","Cerebellum","Medulla","Spinal cord"],answer:2,explanation:"The medulla oblongata controls involuntary actions."},
+    {q:"Thinking and memory are functions of the:",options:["Cerebrum","Cerebellum","Medulla","Neuron"],answer:0,explanation:"The cerebrum handles thinking and memory."},
+    {q:"Insulin is secreted by the:",options:["Thyroid","Pancreas","Adrenal","Pituitary"],answer:1,explanation:"The pancreas secretes insulin."},
+    {q:"Insulin lowers:",options:["Blood pressure","Blood sugar","Body temperature","Heart rate"],answer:1,explanation:"Insulin helps cells take up glucose."},
+    {q:"Adrenaline prepares the body for:",options:["Sleep","Emergency action","Digestion","Growth"],answer:1,explanation:"It is the fight-or-flight hormone."},
+    {q:"Thyroxine controls:",options:["Metabolism","Balance","Vision","Hearing"],answer:0,explanation:"Thyroxine regulates metabolic rate."},
+    {q:"Growth hormone is secreted by the:",options:["Pituitary","Thyroid","Pancreas","Adrenal"],answer:0,explanation:"The pituitary secretes growth hormone."},
+    {q:"Plant growth toward light is called:",options:["Geotropism","Phototropism","Hydrotropism","Thigmotropism"],answer:1,explanation:"Phototropism is growth in response to light."},
+    {q:"Roots growing downward show:",options:["Positive geotropism","Negative geotropism","Phototropism","Thigmotropism"],answer:0,explanation:"Roots grow toward gravity."},
+    {q:"Auxin is a:",options:["Hormone","Enzyme","Vitamin","Mineral"],answer:0,explanation:"Auxin is a plant growth hormone."}
+  ]
+};
+
+CHAPTER_CONTENT[7] = {
+  title:"How Do Organisms Reproduce?",
+  subtitle:"Asexual and sexual reproduction in plants and humans.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 7 • Biology</div>
+    <h2>How Do Organisms Reproduce?</h2>
+    <p>Reproduction allows organisms to produce new individuals and continue their species.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> asexual reproduction, flower structure, pollination, fertilisation, human male and female reproductive systems, and reproductive health.</div>
+
+  <div class="note-block">
+    <h3>1. Asexual Reproduction</h3>
+    <p>Asexual reproduction involves a single parent and produces genetically similar offspring.</p>
+    <ul>
+      <li><strong>Fission:</strong> parent divides into two or more individuals. Example: Amoeba.</li>
+      <li><strong>Budding:</strong> a bud grows from the parent and detaches. Example: yeast.</li>
+      <li><strong>Fragmentation:</strong> body breaks into pieces that grow into new individuals. Example: Spirogyra.</li>
+      <li><strong>Regeneration:</strong> lost body parts regrow. Example: Planaria.</li>
+      <li><strong>Vegetative propagation:</strong> new plants grow from roots, stems, or leaves. Example: potato, sugarcane.</li>
+      <li><strong>Spore formation:</strong> spores germinate into new individuals. Example: Rhizopus.</li>
+    </ul>
+  </div>
+
+  <div class="note-block">
+    <h3>2. Sexual Reproduction in Flowering Plants</h3>
+    <p>A flower contains male and female reproductive parts. The stamen is the male part and consists of anther and filament. The carpel is the female part and consists of stigma, style, and ovary.</p>
+    <p>The ovary contains ovules. The anther produces pollen grains.</p>
+    <div class="box def"><strong>Pollination:</strong> Transfer of pollen from anther to stigma. It may be self-pollination or cross-pollination.</div>
+    <p>After pollination, a pollen tube grows through the style and carries the male gamete to the ovule. Fertilisation forms a zygote.</p>
+    <p>The ovule becomes the seed, the ovary becomes the fruit, and the zygote develops into the embryo.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 360" role="img" aria-label="Structure of a flower">
+      <rect width="680" height="360" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Structure of a Flower</text>
+      <path d="M340 320 V190" stroke="#15803d" stroke-width="10"/>
+      <path d="M340 280 C280 260 250 270 225 300" stroke="#16a34a" stroke-width="8" fill="none"/>
+      <ellipse cx="285" cy="210" rx="80" ry="42" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <ellipse cx="395" cy="210" rx="80" ry="42" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <ellipse cx="340" cy="180" rx="65" ry="38" fill="#f9a8d4" stroke="#be185d" stroke-width="2"/>
+      <circle cx="340" cy="180" r="18" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="340" y="184" text-anchor="middle" fill="#713f12" font-size="11" font-weight="700">Stigma</text>
+      <path d="M340 198 V250" stroke="#ca8a04" stroke-width="7"/>
+      <text x="365" y="235" fill="#713f12" font-size="12" font-weight="700">Style</text>
+      <ellipse cx="340" cy="280" rx="48" ry="30" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+      <text x="340" y="285" text-anchor="middle" fill="#166534" font-size="11" font-weight="700">Ovary</text>
+      <path d="M250 140 C270 105 300 95 320 115" stroke="#f59e0b" stroke-width="5" fill="none"/>
+      <text x="230" y="100" fill="#92400e" font-size="12" font-weight="700">Anther</text>
+      <path d="M255 145 L310 170" stroke="#f59e0b" stroke-width="3"/>
+      <text x="420" y="100" fill="#92400e" font-size="12" font-weight="700">Filament</text>
+      <text x="120" y="190" fill="#9d174d" font-size="12" font-weight="700">Petal</text>
+      <text x="500" y="260" fill="#166534" font-size="12" font-weight="700">Sepal</text>
+    </svg>
+    <figcaption>Stamen is the male part; carpel is the female part.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>3. Human Male Reproductive System</h3>
+    <p>The male reproductive system includes testes, scrotum, epididymis, vas deferens, seminal vesicles, prostate gland, and penis.</p>
+    <p>Testes produce sperm and the hormone testosterone. Sperm travel through the vas deferens and mix with seminal fluid to form semen.</p>
+    <div class="box def"><strong>Testosterone:</strong> The male sex hormone responsible for male secondary sexual characters.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 280" role="img" aria-label="Simplified human male reproductive system">
+      <rect width="680" height="280" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Male Reproductive System</text>
+      <ellipse cx="260" cy="160" rx="45" ry="32" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="260" y="165" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">Testis</text>
+      <path d="M305 160 C380 160 420 140 500 145" stroke="#0ea5e9" stroke-width="8" fill="none"/>
+      <text x="390" y="130" fill="#075985" font-size="12" font-weight="700">Vas deferens</text>
+      <ellipse cx="510" cy="150" rx="45" ry="28" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="510" y="154" text-anchor="middle" fill="#713f12" font-size="11" font-weight="700">Prostate</text>
+      <path d="M550 150 H615" stroke="#dc2626" stroke-width="12" stroke-linecap="round"/>
+      <text x="590" y="185" fill="#991b1b" font-size="12" font-weight="700">Penis</text>
+      <path d="M230 190 C210 220 215 240 240 250" stroke="#64748b" stroke-width="3" fill="none"/>
+      <text x="150" y="235" fill="#475569" font-size="12" font-weight="700">Scrotum</text>
+    </svg>
+    <figcaption>Testes produce sperm; semen is carried through the urethra.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>4. Human Female Reproductive System</h3>
+    <p>The female reproductive system includes ovaries, fallopian tubes, uterus, cervix, and vagina.</p>
+    <p>Ovaries produce eggs and the hormones oestrogen and progesterone. Fertilisation usually occurs in the fallopian tube.</p>
+    <p>The fertilised egg implants in the uterus and develops into an embryo, then a foetus. The placenta provides nutrition and oxygen to the foetus.</p>
+    <div class="box special"><strong>Menstruation:</strong> The breakdown and shedding of the uterine lining when fertilisation does not occur.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Simplified human female reproductive system">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Female Reproductive System</text>
+      <ellipse cx="210" cy="140" rx="36" ry="25" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <text x="210" y="145" text-anchor="middle" fill="#831843" font-size="11" font-weight="700">Ovary</text>
+      <ellipse cx="470" cy="140" rx="36" ry="25" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <text x="470" y="145" text-anchor="middle" fill="#831843" font-size="11" font-weight="700">Ovary</text>
+      <path d="M245 140 C300 120 330 110 340 150" stroke="#be185d" stroke-width="6" fill="none"/>
+      <path d="M435 140 C380 120 350 110 340 150" stroke="#be185d" stroke-width="6" fill="none"/>
+      <text x="340" y="100" text-anchor="middle" fill="#831843" font-size="12" font-weight="700">Fallopian tubes</text>
+      <path d="M300 175 C300 230 380 230 380 175 C380 150 300 150 300 175 Z" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+      <text x="340" y="200" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Uterus</text>
+      <path d="M340 230 V285" stroke="#dc2626" stroke-width="10"/>
+      <text x="390" y="270" fill="#7f1d1d" font-size="12" font-weight="700">Vagina</text>
+    </svg>
+    <figcaption>Fertilisation occurs in the fallopian tube; the embryo develops in the uterus.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>5. Reproductive Health</h3>
+    <p>Reproductive health means physical, mental, and social well-being related to reproduction.</p>
+    <ul>
+      <li>Personal hygiene prevents infections.</li>
+      <li>Balanced diet and exercise support reproductive health.</li>
+      <li>Avoiding tobacco, alcohol, and drugs protects gametes and the foetus.</li>
+      <li>Adolescents should seek correct information and medical guidance.</li>
+    </ul>
+    <div class="box imp"><strong>Important:</strong> Reproductive health topics should be discussed respectfully and with scientifically accurate information.</div>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Asexual reproduction uses one parent. Flowers contain stamen and carpel. Pollination precedes fertilisation. Ovaries produce eggs; testes produce sperm.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"Name the male reproductive part of a flower.",a:"Stamen."},
+      {q:"Where does fertilisation occur in humans?",a:"Usually in the fallopian tube."},
+      {q:"What is pollination?",a:"Transfer of pollen from anther to stigma."},
+      {q:"Which hormone is produced by the testes?",a:"Testosterone."},
+      {q:"What is vegetative propagation?",a:"Asexual reproduction using roots, stems, or leaves."}
+    ],
+    short2:[
+      {q:"Differentiate self-pollination and cross-pollination.",a:"Self-pollination occurs within the same flower or plant; cross-pollination occurs between different plants."},
+      {q:"What happens to the ovule and ovary after fertilisation?",a:"The ovule becomes the seed and the ovary becomes the fruit."},
+      {q:"Why is reproduction important?",a:"It ensures continuity of the species and introduces variation in sexual reproduction."},
+      {q:"Name two methods of asexual reproduction in plants.",a:"Vegetative propagation and spore formation."}
+    ],
+    short3:[
+      {q:"Describe the structure of a flower.",a:"A flower has sepals, petals, stamens, and carpels. Stamens produce pollen; carpels contain ovules."},
+      {q:"Explain the male reproductive system.",a:"Testes produce sperm and testosterone. Sperm travel through the vas deferens, mix with seminal fluid, and exit through the penis."},
+      {q:"Explain the female reproductive system.",a:"Ovaries produce eggs; fallopian tubes carry eggs; the uterus supports the embryo; the vagina is the birth canal."}
+    ],
+    long5:[
+      {q:"Explain reproduction in flowering plants from pollination to seed formation.",a:"Pollination transfers pollen to stigma. A pollen tube grows to the ovule. Fertilisation forms a zygote. The ovule becomes the seed and the ovary becomes the fruit."},
+      {q:"Describe the human male and female reproductive systems.",a:"Male: testes, vas deferens, glands, penis. Female: ovaries, fallopian tubes, uterus, cervix, vagina. Both produce gametes and sex hormones."}
+    ],
+    competency:[
+      {q:"A farmer wants to grow many identical potato plants quickly. Suggest a method.",a:"Vegetative propagation using potato tubers produces genetically similar plants quickly."},
+      {q:"Why is cross-pollination beneficial?",a:"It introduces genetic variation, which can improve disease resistance and adaptation."}
+    ],
+    caseBased:[
+      {q:"Case: A flower's anthers are removed before it opens. Will fertilisation occur? Explain.",a:"Fertilisation may not occur naturally because pollen is removed. Pollen from another flower would be needed for cross-pollination."}
+    ],
+    assertion:[
+      {q:"Assertion: Asexual reproduction produces genetically similar offspring. Reason: Only one parent is involved.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: The ovary becomes the fruit. Reason: The ovule becomes the seed.",a:"Both are true, but the reason does not directly explain the assertion."},
+      {q:"Assertion: Fertilisation occurs in the uterus. Reason: The uterus supports the embryo.",a:"Assertion is false; fertilisation usually occurs in the fallopian tube."}
+    ],
+    board:[
+      {q:"Draw a labelled diagram of a flower.",a:"Include sepal, petal, stamen (anther and filament), and carpel (stigma, style, ovary)."},
+      {q:"What is the placenta? State its function.",a:"It is the connection between the foetus and mother, providing oxygen and nutrients."},
+      {q:"List three methods of asexual reproduction.",a:"Fission, budding, and vegetative propagation."}
+    ]
+  },
+  quiz:[
+    {q:"Asexual reproduction involves:",options:["One parent","Two parents","Three parents","No parent"],answer:0,explanation:"A single parent produces offspring."},
+    {q:"Amoeba reproduces by:",options:["Budding","Fission","Fragmentation","Spore formation"],answer:1,explanation:"Amoeba divides into two by binary fission."},
+    {q:"Yeast reproduces by:",options:["Budding","Fission","Regeneration","Vegetative propagation"],answer:0,explanation:"Yeast forms buds."},
+    {q:"The male part of a flower is the:",options:["Carpel","Stamen","Ovary","Stigma"],answer:1,explanation:"Stamen contains anther and filament."},
+    {q:"Pollen grains are produced in the:",options:["Ovary","Anther","Stigma","Style"],answer:1,explanation:"The anther produces pollen."},
+    {q:"Transfer of pollen to stigma is called:",options:["Fertilisation","Pollination","Germination","Dispersal"],answer:1,explanation:"Pollination precedes fertilisation."},
+    {q:"After fertilisation, the ovule becomes the:",options:["Fruit","Seed","Flower","Leaf"],answer:1,explanation:"The ovule becomes the seed."},
+    {q:"The ovary after fertilisation becomes the:",options:["Seed","Fruit","Root","Stem"],answer:1,explanation:"The ovary develops into fruit."},
+    {q:"Human sperm are produced in the:",options:["Ovaries","Testes","Uterus","Prostate"],answer:1,explanation:"Testes produce sperm and testosterone."},
+    {q:"Human eggs are produced in the:",options:["Ovaries","Testes","Uterus","Fallopian tube"],answer:0,explanation:"Ovaries produce eggs."},
+    {q:"Fertilisation in humans usually occurs in the:",options:["Uterus","Vagina","Fallopian tube","Ovary"],answer:2,explanation:"The sperm meets the egg in the fallopian tube."},
+    {q:"The embryo develops in the:",options:["Ovary","Uterus","Vagina","Cervix"],answer:1,explanation:"The uterus supports the developing embryo."},
+    {q:"The placenta provides the foetus with:",options:["Only water","Oxygen and nutrients","Only hormones","Only antibodies"],answer:1,explanation:"The placenta exchanges oxygen, nutrients, and waste."},
+    {q:"Vegetative propagation in potato uses:",options:["Seeds","Tubers","Spores","Flowers"],answer:1,explanation:"Potato tubers have buds that grow into new plants."},
+    {q:"Which is a female sex hormone?",options:["Testosterone","Insulin","Oestrogen","Adrenaline"],answer:2,explanation:"Oestrogen is produced by the ovaries."}
+  ]
+};
+
+CHAPTER_CONTENT[8] = {
+  title:"Heredity",
+  subtitle:"How traits pass from parents to offspring.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 8 • Biology</div>
+    <h2>Heredity</h2>
+    <p>Heredity is the transmission of characters from parents to offspring. Variation makes individuals slightly different from one another.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> Mendel's experiments, monohybrid and dihybrid crosses, dominant and recessive traits, genotype, phenotype, and sex determination.</div>
+
+  <div class="note-block">
+    <h3>1. Heredity and Variation</h3>
+    <p><strong>Heredity</strong> is the passing of traits from parents to children. <strong>Variation</strong> is the difference in traits among individuals of the same species.</p>
+    <p>Variations may arise during reproduction, crossing over, or mutation. They are important for evolution and survival.</p>
+    <div class="box def"><strong>Gene:</strong> A segment of DNA that controls a particular trait.</div>
+    <div class="box def"><strong>Allele:</strong> Different forms of the same gene, such as tall and dwarf in pea plants.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>2. Mendel's Experiments</h3>
+    <p>Gregor Mendel studied pea plants and discovered the basic laws of inheritance.</p>
+    <p>He crossed pure tall pea plants with pure dwarf pea plants. All plants in the first filial generation, F₁, were tall. This showed that tallness was <strong>dominant</strong> and dwarfness was <strong>recessive</strong>.</p>
+    <p>When F₁ plants were self-pollinated, the F₂ generation had both tall and dwarf plants in a ratio of about 3:1.</p>
+    <div class="box special"><strong>Dominant trait:</strong> The trait that appears in the F₁ generation. <strong>Recessive trait:</strong> The trait that remains hidden in F₁ but reappears in F₂.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 330" role="img" aria-label="Monohybrid cross between tall and dwarf pea plants">
+      <rect width="680" height="330" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Monohybrid Cross — Tall × Dwarf</text>
+      <rect x="80" y="65" width="160" height="52" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+      <text x="160" y="88" text-anchor="middle" fill="#166534" font-size="14" font-weight="700">Pure tall</text>
+      <text x="160" y="106" text-anchor="middle" fill="#166534" font-size="13">TT</text>
+      <rect x="440" y="65" width="160" height="52" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+      <text x="520" y="88" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">Pure dwarf</text>
+      <text x="520" y="106" text-anchor="middle" fill="#92400e" font-size="13">tt</text>
+      <path d="M240 91 H440" stroke="#64748b" stroke-width="4" marker-end="url(#arrow5)"/>
+      <defs><marker id="arrow5" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+      <rect x="230" y="145" width="220" height="55" rx="14" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="340" y="168" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="700">F₁ generation</text>
+      <text x="340" y="187" text-anchor="middle" fill="#1e3a8a" font-size="13">All Tt — tall</text>
+      <path d="M340 200 V230" stroke="#64748b" stroke-width="4"/>
+      <rect x="160" y="230" width="360" height="68" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+      <text x="340" y="255" text-anchor="middle" fill="#831843" font-size="14" font-weight="700">F₂ generation</text>
+      <text x="340" y="278" text-anchor="middle" fill="#831843" font-size="13">TT : Tt : Tt : tt</text>
+      <text x="340" y="296" text-anchor="middle" fill="#831843" font-size="12">Tall : Dwarf = 3 : 1</text>
+    </svg>
+    <figcaption>Tallness is dominant; dwarfness reappears in the F₂ generation.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>3. Genotype and Phenotype</h3>
+    <p><strong>Genotype</strong> is the genetic makeup, such as TT, Tt, or tt. <strong>Phenotype</strong> is the observable trait, such as tall or dwarf.</p>
+    <p>TT and Tt both look tall, but TT is homozygous and Tt is heterozygous.</p>
+    <div class="box imp"><strong>Common mistake:</strong> A dominant allele does not mean it is more common. It means it is expressed when present.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Dihybrid Cross</h3>
+    <p>A dihybrid cross studies two traits at once, such as seed shape and seed colour.</p>
+    <p>Mendel crossed round-yellow seeds with wrinkled-green seeds. The F₂ generation showed four phenotypes in a ratio of about 9:3:3:1.</p>
+    <p>This showed that traits are inherited independently of one another.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Sex Determination</h3>
+    <p>Human beings have 23 pairs of chromosomes. One pair determines sex: XX in females and XY in males.</p>
+    <p>The mother always contributes an X chromosome. The father contributes either X or Y. Therefore, the father determines the sex of the child.</p>
+    <div class="formula">XX → female &nbsp;&nbsp; XY → male</div>
+    <div class="box special"><strong>Important:</strong> Social stereotypes about the mother being responsible for the child's sex are scientifically incorrect.</div>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Dominant traits appear in F₁; recessive traits reappear in F₂. Monohybrid ratio is 3:1. Dihybrid ratio is 9:3:3:1. Father determines the sex of the child.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is heredity?",a:"Transmission of traits from parents to offspring."},
+      {q:"Who is known as the father of genetics?",a:"Gregor Mendel."},
+      {q:"What is an allele?",a:"Different forms of the same gene."},
+      {q:"What is the phenotypic ratio of a monohybrid cross?",a:"3:1."},
+      {q:"Which chromosomes determine male sex in humans?",a:"XY."}
+    ],
+    short2:[
+      {q:"Differentiate genotype and phenotype.",a:"Genotype is genetic makeup; phenotype is the observable trait."},
+      {q:"Why did Mendel choose pea plants?",a:"They grow quickly, have clear contrasting traits, and can be self-pollinated."},
+      {q:"What is a dominant trait?",a:"A trait that is expressed when its allele is present."},
+      {q:"What is the significance of variation?",a:"Variation helps populations adapt and survive environmental changes."}
+    ],
+    short3:[
+      {q:"Explain a monohybrid cross with a Punnett square.",a:"TT × tt gives all Tt in F₁. Selfing Tt × Tt gives TT:Tt:tt = 1:2:1 and tall:dwarf = 3:1."},
+      {q:"How is sex determined in humans?",a:"Females are XX and males XY. The father contributes X or Y, so the father determines the child's sex."},
+      {q:"State Mendel's law of independent assortment.",a:"Two different traits are inherited independently of each other during gamete formation."}
+    ],
+    long5:[
+      {q:"Describe Mendel's monohybrid experiment and its results.",a:"Pure tall × pure dwarf gave all tall F₁. Selfing F₁ gave tall and dwarf in 3:1 ratio. This established dominance and segregation."},
+      {q:"Explain heredity, variation, and their importance.",a:"Heredity transmits traits; variation creates differences. Together they maintain species characters and drive evolution."}
+    ],
+    competency:[
+      {q:"A tall plant is crossed with a dwarf plant and all offspring are tall. What is the likely genotype of the tall parent?",a:"TT, because all offspring are tall and no dwarf trait appears."},
+      {q:"Two tall pea plants produce some dwarf offspring. Explain.",a:"Both parents must be heterozygous Tt. Each can pass t, giving tt dwarf offspring."}
+    ],
+    caseBased:[
+      {q:"Case: A couple has a daughter. Which sex chromosome came from the father?",a:"The father contributed an X chromosome; the mother contributed X, giving XX."}
+    ],
+    assertion:[
+      {q:"Assertion: The father determines the sex of the child. Reason: The father can contribute X or Y.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Recessive traits disappear completely in F₁. Reason: They are not expressed but remain present.",a:"Assertion is false; recessive traits are hidden but reappear in F₂."},
+      {q:"Assertion: Variation is important for evolution. Reason: It provides differences on which natural selection can act.",a:"Both are true, and the reason explains the assertion."}
+    ],
+    board:[
+      {q:"Draw a Punnett square for Tt × Tt.",a:"The square gives TT, Tt, Tt, tt — 3 tall : 1 dwarf."},
+      {q:"Why did Mendel's F₁ generation show only tall plants?",a:"Tallness is dominant over dwarfness."},
+      {q:"What is the dihybrid ratio?",a:"9:3:3:1."}
+    ]
+  },
+  quiz:[
+    {q:"Heredity is the transmission of:",options:["Diseases only","Traits from parents","Food habits","Learning"],answer:1,explanation:"Heredity passes genetic traits to offspring."},
+    {q:"Mendel worked with:",options:["Pea plants","Fruit flies","Maize","Rice"],answer:0,explanation:"Mendel used pea plants for inheritance experiments."},
+    {q:"Different forms of a gene are called:",options:["Chromosomes","Alleles","Nuclei","Traits"],answer:1,explanation:"Alleles are alternative forms of a gene."},
+    {q:"A dominant allele is one that:",options:["Is always recessive","Is expressed when present","Never appears","Only appears in males"],answer:1,explanation:"Dominant alleles are expressed in the phenotype."},
+    {q:"The F₁ of TT × tt is:",options:["TT","Tt","tt","T"],answer:1,explanation:"Each parent contributes one allele, giving Tt."},
+    {q:"The F₂ phenotypic ratio of a monohybrid cross is:",options:["1:1","3:1","9:3:3:1","1:2:1"],answer:1,explanation:"Tall to dwarf is 3:1."},
+    {q:"The genotypic ratio of Tt × Tt is:",options:["3:1","1:2:1","9:3:3:1","1:1"],answer:1,explanation:"TT:Tt:tt = 1:2:1."},
+    {q:"A tall plant with genotype Tt is:",options:["Homozygous","Heterozygous","Dwarf","Pure"],answer:1,explanation:"Tt has two different alleles."},
+    {q:"The observable trait of an organism is its:",options:["Genotype","Phenotype","Karyotype","Allele"],answer:1,explanation:"Phenotype is the visible characteristic."},
+    {q:"The dihybrid ratio is:",options:["3:1","1:2:1","9:3:3:1","1:1"],answer:2,explanation:"Two traits give four phenotypes in 9:3:3:1."},
+    {q:"Human females have:",options:["XX","XY","YY","XO"],answer:0,explanation:"Females have two X chromosomes."},
+    {q:"Human males have:",options:["XX","XY","YY","XO"],answer:1,explanation:"Males have one X and one Y chromosome."},
+    {q:"The sex of a child is determined by:",options:["Mother","Father","Both equally","Environment"],answer:1,explanation:"The father contributes X or Y."},
+    {q:"Variation is important for:",options:["Evolution","Digestion","Respiration","Excretion"],answer:0,explanation:"Variation provides raw material for natural selection."},
+    {q:"A recessive trait appears when the organism has:",options:["One dominant allele","Two recessive alleles","Two dominant alleles","No alleles"],answer:1,explanation:"Recessive traits are expressed only in homozygous recessive condition."}
+  ]
+};
+</script><script>
+/* ============================================================
+   PART 3 — CHAPTERS 5, 6, 7 AND 8
+   Paste after CHAPTER_CONTENT[4] = { ... };
+   ============================================================ */
+
+CHAPTER_CONTENT[5] = {
+  title:"Life Processes",
+  subtitle:"Nutrition, respiration, transportation, and excretion in living organisms.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 5 • Biology</div>
+    <h2>Life Processes</h2>
+    <p>Living organisms carry out nutrition, respiration, transportation, and excretion to stay alive and healthy.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> photosynthesis, human digestive system, aerobic and anaerobic respiration, human heart, blood vessels, nephron, and excretion.</div>
+
+  <div class="note-block">
+    <h3>1. Nutrition</h3>
+    <p><strong>Nutrition</strong> is the process by which organisms obtain food and use it for energy, growth, and repair.</p>
+    <p><strong>Autotrophic nutrition:</strong> Green plants make their own food by photosynthesis using carbon dioxide, water, and sunlight.</p>
+    <div class="formula">6CO₂ + 6H₂O —light/chlorophyll→ C₆H₁₂O₆ + 6O₂</div>
+    <p>Photosynthesis occurs mainly in the chloroplasts of leaf cells. Stomata allow carbon dioxide to enter and oxygen to leave.</p>
+    <p><strong>Heterotrophic nutrition:</strong> Animals depend on other organisms for food. It includes holozoic, saprophytic, and parasitic nutrition.</p>
+    <div class="box def"><strong>Holozoic nutrition:</strong> Taking in complex food, digesting it, absorbing nutrients, and removing waste. Humans show holozoic nutrition.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 430" role="img" aria-label="Simplified human digestive system">
+      <rect width="720" height="430" rx="22" fill="#fffdf5"/>
+      <text x="360" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Human Digestive System</text>
+      <ellipse cx="300" cy="82" rx="58" ry="36" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+      <text x="300" y="86" text-anchor="middle" fill="#7f1d1d" font-size="14" font-weight="700">Mouth</text>
+      <path d="M300 118 V170" stroke="#92400e" stroke-width="16" stroke-linecap="round"/>
+      <text x="350" y="150" fill="#92400e" font-size="14" font-weight="700">Oesophagus</text>
+      <path d="M265 170 C210 210 240 270 300 270 C360 270 390 215 340 180 Z" fill="#fdba74" stroke="#ea580c" stroke-width="2"/>
+      <text x="300" y="230" text-anchor="middle" fill="#7c2d12" font-size="14" font-weight="700">Stomach</text>
+      <path d="M250 270 C220 310 240 350 300 350 C370 350 400 300 360 270" fill="none" stroke="#f59e0b" stroke-width="16"/>
+      <text x="300" y="325" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Small intestine</text>
+      <path d="M360 270 C460 280 500 330 500 380" fill="none" stroke="#65a30d" stroke-width="18"/>
+      <text x="515" y="310" fill="#3f6212" font-size="14" font-weight="700">Large intestine</text>
+      <rect x="430" y="190" width="100" height="55" rx="16" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="480" y="223" text-anchor="middle" fill="#713f12" font-size="13" font-weight="700">Liver</text>
+      <ellipse cx="410" cy="155" rx="28" ry="18" fill="#c084fc" stroke="#7e22ce" stroke-width="2"/>
+      <text x="455" y="160" fill="#581c87" font-size="13" font-weight="700">Gall bladder</text>
+      <path d="M400 270 C430 250 450 230 460 210" stroke="#ca8a04" stroke-width="4" fill="none"/>
+      <rect x="525" y="380" width="90" height="32" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <text x="570" y="401" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">Anus</text>
+    </svg>
+    <figcaption>Food passes through the mouth, oesophagus, stomach, small intestine, and large intestine.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Digestion in Humans</h3>
+    <p>Digestion begins in the mouth. Teeth chew food, saliva moistens it, and salivary amylase breaks starch into sugar.</p>
+    <ul>
+      <li>Stomach: HCl kills germs and provides an acidic medium; pepsin digests proteins.</li>
+      <li>Small intestine: receives bile from the liver and pancreatic juice from the pancreas. Most digestion and absorption occur here.</li>
+      <li>Villi: finger-like projections that increase surface area for absorption.</li>
+      <li>Large intestine: absorbs water and forms faeces.</li>
+    </ul>
+    <div class="box imp"><strong>Common mistake:</strong> Bile does not contain digestive enzymes. It emulsifies fats into small droplets.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>3. Respiration</h3>
+    <p><strong>Respiration</strong> is the breakdown of food to release energy. It can be aerobic or anaerobic.</p>
+    <p><strong>Aerobic respiration:</strong> Glucose breaks down with oxygen to give carbon dioxide, water, and a large amount of energy.</p>
+    <div class="formula">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy</div>
+    <p><strong>Anaerobic respiration:</strong> Glucose breaks down without oxygen. In yeast it gives ethanol and carbon dioxide; in muscles it gives lactic acid.</p>
+    <p>Human respiration involves nostrils, nasal cavity, pharynx, larynx, trachea, bronchi, bronchioles, and alveoli. Gas exchange occurs in the alveoli.</p>
+    <div class="box def"><strong>Alveoli:</strong> Tiny air sacs with thin walls and a rich blood supply where oxygen enters the blood and carbon dioxide leaves it.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Transportation in Humans</h3>
+    <p>Blood carries oxygen, nutrients, hormones, and waste. The human heart is a four-chambered muscular organ that pumps blood.</p>
+    <p>The right side receives deoxygenated blood and sends it to the lungs. The left side receives oxygenated blood and pumps it to the body.</p>
+    <div class="box special"><strong>Double circulation:</strong> Blood passes through the heart twice in one complete circuit — once through the pulmonary circuit and once through the systemic circuit.</div>
+    <p>Arteries carry blood away from the heart; veins carry blood toward the heart. Capillaries are thin vessels where exchange occurs. Lymph carries some proteins and fats and helps in immunity.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 380" role="img" aria-label="Human heart with four chambers and major vessels">
+      <rect width="680" height="380" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Human Heart</text>
+      <path d="M340 310 C235 245 210 170 255 120 C290 82 330 100 340 135 C350 100 390 82 425 120 C470 170 445 245 340 310 Z" fill="#fecaca" stroke="#dc2626" stroke-width="3"/>
+      <line x1="340" y1="135" x2="340" y2="292" stroke="#b91c1c" stroke-width="2"/>
+      <line x1="270" y1="190" x2="410" y2="190" stroke="#b91c1c" stroke-width="2"/>
+      <text x="300" y="170" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Right atrium</text>
+      <text x="380" y="170" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Left atrium</text>
+      <text x="300" y="235" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Right ventricle</text>
+      <text x="380" y="235" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Left ventricle</text>
+      <path d="M280 120 C260 80 230 65 205 55" stroke="#2563eb" stroke-width="7" fill="none"/>
+      <text x="165" y="45" fill="#1e3a8a" font-size="12" font-weight="700">Vena cava</text>
+      <path d="M300 115 C300 70 280 45 260 35" stroke="#dc2626" stroke-width="6" fill="none"/>
+      <text x="220" y="25" fill="#991b1b" font-size="12" font-weight="700">Pulmonary artery</text>
+      <path d="M380 120 C400 80 430 65 455 55" stroke="#dc2626" stroke-width="7" fill="none"/>
+      <text x="465" y="45" fill="#991b1b" font-size="12" font-weight="700">Aorta</text>
+      <path d="M400 115 C400 70 420 45 440 35" stroke="#2563eb" stroke-width="6" fill="none"/>
+      <text x="450" y="25" fill="#1e3a8a" font-size="12" font-weight="700">Pulmonary vein</text>
+    </svg>
+    <figcaption>The right side handles deoxygenated blood; the left side pumps oxygenated blood.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>5. Transportation in Plants</h3>
+    <p>Xylem transports water and minerals from roots to leaves. Phloem transports food prepared in leaves to other parts.</p>
+    <p>Transpiration pulls water upward through xylem. Translocation moves sugars through phloem.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>6. Excretion</h3>
+    <p>Excretion removes harmful metabolic wastes. The kidneys filter blood and form urine. The functional unit of the kidney is the nephron.</p>
+    <p>Each nephron has a Bowman's capsule, glomerulus, tubule, and collecting duct. Useful substances are reabsorbed; waste forms urine.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 330" role="img" aria-label="Structure of a nephron">
+      <rect width="680" height="330" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Nephron</text>
+      <circle cx="190" cy="120" r="46" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <circle cx="190" cy="120" r="22" fill="#f87171" stroke="#dc2626" stroke-width="2"/>
+      <text x="190" y="195" text-anchor="middle" fill="#713f12" font-size="13" font-weight="700">Bowman's capsule</text>
+      <text x="190" y="215" text-anchor="middle" fill="#991b1b" font-size="12">Glomerulus</text>
+      <path d="M236 120 C300 120 300 80 360 80 C420 80 430 130 470 130 C520 130 540 180 560 210" fill="none" stroke="#2563eb" stroke-width="9"/>
+      <text x="360" y="65" fill="#1e3a8a" font-size="13" font-weight="700">Tubule</text>
+      <path d="M560 210 V280" stroke="#16a34a" stroke-width="9"/>
+      <text x="560" y="300" text-anchor="middle" fill="#166534" font-size="13" font-weight="700">Collecting duct</text>
+      <path d="M220 90 C270 60 300 50 330 50" stroke="#dc2626" stroke-width="5" fill="none"/>
+      <text x="270" y="42" fill="#991b1b" font-size="12" font-weight="700">Renal artery</text>
+    </svg>
+    <figcaption>Filtration occurs in the glomerulus; useful substances are reabsorbed along the tubule.</figcaption>
+  </figure>
+
+  <div class="box tip"><strong>Quick revision:</strong> Photosynthesis makes food; digestion breaks it down; respiration releases energy; blood transports materials; nephrons form urine.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is the site of photosynthesis?",a:"Chloroplasts in green plant cells."},
+      {q:"Which enzyme digests starch in saliva?",a:"Salivary amylase."},
+      {q:"What is the functional unit of the kidney?",a:"Nephron."},
+      {q:"Which blood vessels carry blood away from the heart?",a:"Arteries."},
+      {q:"Where does gas exchange occur in the lungs?",a:"Alveoli."}
+    ],
+    short2:[
+      {q:"Why is the small intestine long?",a:"To provide a large surface area and enough time for digestion and absorption."},
+      {q:"Differentiate aerobic and anaerobic respiration.",a:"Aerobic uses oxygen and releases more energy; anaerobic occurs without oxygen and releases less energy."},
+      {q:"What is double circulation?",a:"Blood passes through the heart twice in one complete circuit."},
+      {q:"How does transpiration help plants?",a:"It pulls water upward and helps cool the plant."}
+    ],
+    short3:[
+      {q:"Describe the role of the stomach in digestion.",a:"It stores food, churns it, releases HCl to kill germs, and secretes pepsin to digest proteins."},
+      {q:"Explain the structure and function of alveoli.",a:"Alveoli are thin-walled air sacs with rich blood supply, providing a large surface for gas exchange."},
+      {q:"How does the nephron form urine?",a:"Blood is filtered in the glomerulus; useful substances are reabsorbed; remaining waste forms urine."}
+    ],
+    long5:[
+      {q:"Explain the human digestive system with the roles of its main organs.",a:"Mouth begins digestion; oesophagus carries food; stomach digests proteins; small intestine completes digestion and absorbs nutrients; large intestine absorbs water and forms faeces."},
+      {q:"Describe the human heart and double circulation.",a:"The four-chambered heart pumps deoxygenated blood to the lungs and oxygenated blood to the body. Blood passes through the heart twice, forming pulmonary and systemic circuits."}
+    ],
+    competency:[
+      {q:"A person has damaged alveoli. Predict the effect on gas exchange.",a:"The surface area for gas exchange decreases, so oxygen intake and carbon dioxide removal become less efficient."},
+      {q:"Why does breathing rate increase during exercise?",a:"Muscles need more oxygen and produce more carbon dioxide, so breathing increases to meet demand."}
+    ],
+    caseBased:[
+      {q:"Case: A patient's kidneys are not filtering waste properly. Name the process affected and the waste that may accumulate.",a:"Excretion is affected. Urea and other nitrogenous wastes may accumulate in the blood."}
+    ],
+    assertion:[
+      {q:"Assertion: Bile helps in fat digestion. Reason: Bile contains lipase.",a:"Assertion is true, but reason is false. Bile emulsifies fats but does not contain lipase."},
+      {q:"Assertion: Xylem transports water upward. Reason: Transpiration creates a pull.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Aerobic respiration releases more energy than anaerobic respiration.",a:"Both assertion and reason are true."}
+    ],
+    board:[
+      {q:"Write the equation for photosynthesis.",a:"6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in the presence of sunlight and chlorophyll."},
+      {q:"Why is the human heart called four-chambered?",a:"It has two atria and two ventricles, which separate oxygenated and deoxygenated blood."},
+      {q:"State two functions of the large intestine.",a:"Absorption of water and formation of faeces."}
+    ]
+  },
+  quiz:[
+    {q:"Photosynthesis occurs in:",options:["Mitochondria","Chloroplast","Nucleus","Ribosome"],answer:1,explanation:"Chloroplasts contain chlorophyll for photosynthesis."},
+    {q:"The main gas released during photosynthesis is:",options:["Carbon dioxide","Oxygen","Nitrogen","Hydrogen"],answer:1,explanation:"Oxygen is released as a by-product."},
+    {q:"Salivary amylase digests:",options:["Proteins","Fats","Starch","Vitamins"],answer:2,explanation:"Amylase breaks starch into sugars."},
+    {q:"Bile is produced by the:",options:["Pancreas","Liver","Stomach","Kidney"],answer:1,explanation:"The liver produces bile, stored in the gall bladder."},
+    {q:"Most absorption of nutrients occurs in the:",options:["Stomach","Small intestine","Large intestine","Oesophagus"],answer:1,explanation:"Villi in the small intestine absorb nutrients."},
+    {q:"Aerobic respiration requires:",options:["Carbon dioxide","Oxygen","Nitrogen","Hydrogen"],answer:1,explanation:"Oxygen is used to break down glucose completely."},
+    {q:"Anaerobic respiration in muscles produces:",options:["Ethanol","Lactic acid","Citric acid","Urea"],answer:1,explanation:"Lactic acid builds up during vigorous exercise."},
+    {q:"Gas exchange in lungs occurs in:",options:["Trachea","Bronchi","Alveoli","Larynx"],answer:2,explanation:"Alveoli are the tiny air sacs for gas exchange."},
+    {q:"The human heart has:",options:["Two chambers","Three chambers","Four chambers","Five chambers"],answer:2,explanation:"Two atria and two ventricles."},
+    {q:"Arteries carry blood:",options:["Away from the heart","Toward the heart","Only to lungs","Only to kidneys"],answer:0,explanation:"Arteries carry blood away from the heart."},
+    {q:"Xylem transports:",options:["Food","Water and minerals","Hormones","Oxygen"],answer:1,explanation:"Xylem carries water and minerals upward."},
+    {q:"The functional unit of the kidney is the:",options:["Neuron","Nephron","Alveolus","Villus"],answer:1,explanation:"Each kidney contains many nephrons."},
+    {q:"Which process removes metabolic waste?",options:["Digestion","Excretion","Transpiration","Respiration"],answer:1,explanation:"Excretion removes wastes such as urea."},
+    {q:"Double circulation means blood passes through the heart:",options:["Once","Twice","Three times","Never"],answer:1,explanation:"It passes through the heart twice per circuit."},
+    {q:"Which vessel carries deoxygenated blood to the lungs?",options:["Aorta","Pulmonary artery","Pulmonary vein","Vena cava"],answer:1,explanation:"The pulmonary artery carries deoxygenated blood to the lungs."}
+  ]
+};
+
+CHAPTER_CONTENT[6] = {
+  title:"Control and Coordination",
+  subtitle:"How the nervous system and hormones keep the body working together.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 6 • Biology</div>
+    <h2>Control and Coordination</h2>
+    <p>Animals respond to changes around them through the nervous system and endocrine system. Plants use hormones and directional growth.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> neuron, reflex arc, human brain, spinal cord, hormones, and plant hormones.</div>
+
+  <div class="note-block">
+    <h3>1. The Neuron</h3>
+    <p>The neuron is the structural and functional unit of the nervous system. It carries electrical impulses.</p>
+    <p>Parts of a neuron: dendrites receive signals; the cell body contains the nucleus; the axon carries impulses away; the myelin sheath insulates the axon; axon terminals pass the signal to the next cell.</p>
+    <div class="box def"><strong>Synapse:</strong> The junction between two neurons or between a neuron and a muscle cell. Chemicals called neurotransmitters carry the signal across it.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 260" role="img" aria-label="Structure of a neuron">
+      <rect width="720" height="260" rx="22" fill="#fffdf5"/>
+      <text x="360" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Neuron</text>
+      <circle cx="190" cy="130" r="34" fill="#c084fc" stroke="#7e22ce" stroke-width="3"/>
+      <text x="190" y="136" text-anchor="middle" fill="#581c87" font-size="12" font-weight="700">Nucleus</text>
+      <path d="M155 105 L110 75 M155 130 H105 M155 155 L110 185" stroke="#7e22ce" stroke-width="5"/>
+      <text x="92" y="60" fill="#581c87" font-size="12" font-weight="700">Dendrites</text>
+      <path d="M224 130 H510" stroke="#0ea5e9" stroke-width="12"/>
+      <rect x="300" y="118" width="150" height="24" rx="12" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="375" y="135" text-anchor="middle" fill="#713f12" font-size="12" font-weight="700">Myelin sheath</text>
+      <text x="375" y="100" text-anchor="middle" fill="#075985" font-size="13" font-weight="700">Axon</text>
+      <path d="M510 130 L570 100 M510 130 H580 M510 130 L570 160" stroke="#0f766e" stroke-width="4"/>
+      <text x="585" y="185" fill="#115e59" font-size="12" font-weight="700">Axon terminals</text>
+      <text x="190" y="195" text-anchor="middle" fill="#581c87" font-size="12" font-weight="700">Cell body</text>
+    </svg>
+    <figcaption>Dendrites receive impulses; the axon conducts them to the next neuron.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Reflex Action and Reflex Arc</h3>
+    <p>A reflex action is a quick, automatic response to a stimulus. It protects the body from harm.</p>
+    <p>The pathway taken by an impulse during a reflex is called a <strong>reflex arc</strong>.</p>
+    <div class="box special"><strong>Path:</strong> Receptor → sensory neuron → spinal cord → motor neuron → effector muscle.</div>
+    <p>The spinal cord controls many reflexes, allowing a faster response than routing the signal through the brain.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 300" role="img" aria-label="Reflex arc pathway">
+      <rect width="720" height="300" rx="22" fill="#fffdf5"/>
+      <rect x="45" y="120" width="120" height="60" rx="14" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="105" y="145" text-anchor="middle" fill="#713f12" font-size="14" font-weight="700">Receptor</text>
+      <text x="105" y="164" text-anchor="middle" fill="#713f12" font-size="11">skin / heat</text>
+      <rect x="300" y="90" width="130" height="120" rx="18" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="365" y="145" text-anchor="middle" fill="#1e3a8a" font-size="15" font-weight="700">Spinal cord</text>
+      <text x="365" y="168" text-anchor="middle" fill="#1e3a8a" font-size="11">relay centre</text>
+      <rect x="555" y="120" width="120" height="60" rx="14" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+      <text x="615" y="145" text-anchor="middle" fill="#7f1d1d" font-size="14" font-weight="700">Effector</text>
+      <text x="615" y="164" text-anchor="middle" fill="#7f1d1d" font-size="11">muscle</text>
+      <path d="M165 150 H300" stroke="#0f766e" stroke-width="5" marker-end="url(#arrow4)"/>
+      <text x="230" y="140" text-anchor="middle" fill="#115e59" font-size="12" font-weight="700">sensory neuron</text>
+      <path d="M430 150 H555" stroke="#dc2626" stroke-width="5" marker-end="url(#arrow4)"/>
+      <text x="490" y="140" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="700">motor neuron</text>
+      <defs><marker id="arrow4" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+      <text x="360" y="250" text-anchor="middle" fill="#475569" font-size="13">The response is fast and automatic.</text>
+    </svg>
+    <figcaption>A reflex arc bypasses conscious decision-making in the brain.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>3. Human Brain</h3>
+    <p>The brain is protected by the skull and three membranes called meninges. It has three main parts:</p>
+    <ul>
+      <li><strong>Cerebrum:</strong> thinking, memory, voluntary movement, and senses.</li>
+      <li><strong>Cerebellum:</strong> balance, posture, and coordination of movement.</li>
+      <li><strong>Medulla oblongata:</strong> controls involuntary actions such as breathing, heartbeat, and blood pressure.</li>
+    </ul>
+    <div class="box imp"><strong>Common mistake:</strong> The spinal cord is not just a wire. It also coordinates reflex actions.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Human brain with cerebrum cerebellum and medulla">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Human Brain</text>
+      <path d="M220 170 C190 120 230 70 300 65 C380 60 450 95 455 160 C458 195 425 215 390 210 L325 210 L325 250 L285 250 L285 210 L245 205 C230 200 222 190 220 170 Z" fill="#fbcfe8" stroke="#db2777" stroke-width="3"/>
+      <text x="330" y="135" text-anchor="middle" fill="#831843" font-size="15" font-weight="700">Cerebrum</text>
+      <ellipse cx="390" cy="205" rx="42" ry="25" fill="#c4b5fd" stroke="#7c3aed" stroke-width="2"/>
+      <text x="390" y="210" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="700">Cerebellum</text>
+      <rect x="295" y="250" width="45" height="30" rx="8" fill="#fdba74" stroke="#ea580c" stroke-width="2"/>
+      <text x="370" y="272" fill="#9a3412" font-size="11" font-weight="700">Medulla</text>
+    </svg>
+    <figcaption>The cerebrum handles thinking; the cerebellum coordinates movement; the medulla controls involuntary actions.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>4. Hormones</h3>
+    <p>Hormones are chemical messengers secreted by endocrine glands. They travel through blood and act on target organs.</p>
+    <table>
+      <tr><th>Gland</th><th>Hormone</th><th>Main function</th></tr>
+      <tr><td>Pituitary</td><td>Growth hormone</td><td>Body growth</td></tr>
+      <tr><td>Thyroid</td><td>Thyroxine</td><td>Controls metabolism</td></tr>
+      <tr><td>Pancreas</td><td>Insulin</td><td>Lowers blood sugar</td></tr>
+      <tr><td>Adrenal</td><td>Adrenaline</td><td>Fight-or-flight response</td></tr>
+    </table>
+    <div class="box def"><strong>Diabetes:</strong> A condition in which insulin is not produced in sufficient quantity or does not work properly, causing high blood sugar.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Coordination in Plants</h3>
+    <p>Plants respond to light, gravity, water, and touch through growth movements called tropisms.</p>
+    <ul>
+      <li><strong>Phototropism:</strong> growth toward light.</li>
+      <li><strong>Geotropism:</strong> roots grow downward, shoots upward.</li>
+      <li><strong>Hydrotropism:</strong> roots grow toward water.</li>
+      <li><strong>Thigmotropism:</strong> tendrils coil around support.</li>
+    </ul>
+    <p>Plant hormones include auxin, gibberellin, cytokinin, and abscisic acid.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Neuron carries impulses; reflex arc gives quick responses; cerebrum thinks; cerebellum balances; medulla controls heartbeat and breathing; insulin lowers sugar.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is the functional unit of the nervous system?",a:"Neuron."},
+      {q:"Which part of the brain controls balance?",a:"Cerebellum."},
+      {q:"Which hormone lowers blood sugar?",a:"Insulin."},
+      {q:"What is a reflex action?",a:"A quick automatic response to a stimulus."},
+      {q:"Name one plant hormone.",a:"Auxin."}
+    ],
+    short2:[
+      {q:"What is a synapse?",a:"The junction between two neurons where neurotransmitters carry the signal."},
+      {q:"Why are reflex actions important?",a:"They provide quick protection from harm."},
+      {q:"Differentiate sensory and motor neurons.",a:"Sensory neurons carry impulses to the central nervous system; motor neurons carry impulses away to effectors."},
+      {q:"What is phototropism?",a:"Growth of a plant part toward or away from light."}
+    ],
+    short3:[
+      {q:"Explain the reflex arc with an example.",a:"Receptor detects heat, sensory neuron carries impulse to spinal cord, motor neuron carries response to muscle, hand withdraws."},
+      {q:"Describe the three main parts of the brain and their functions.",a:"Cerebrum: thinking and voluntary action. Cerebellum: balance and coordination. Medulla: involuntary actions like breathing."},
+      {q:"How do hormones differ from nerve impulses?",a:"Hormones are chemical messengers travelling in blood and acting slowly; nerve impulses are electrical and act quickly."}
+    ],
+    long5:[
+      {q:"Explain the structure and function of a neuron.",a:"Dendrites receive impulses, cell body maintains the neuron, axon conducts impulses, myelin insulates, and axon terminals release neurotransmitters."},
+      {q:"Describe the endocrine glands and their hormones.",a:"Pituitary growth hormone, thyroid thyroxine, pancreas insulin, adrenal adrenaline. These regulate growth, metabolism, sugar, and stress responses."}
+    ],
+    competency:[
+      {q:"A person cannot maintain balance while walking. Which brain part may be affected?",a:"The cerebellum, which controls balance and coordination."},
+      {q:"Why does a plant kept near a window bend toward light?",a:"Auxin accumulates on the shaded side, causing greater growth there and bending the shoot toward light."}
+    ],
+    caseBased:[
+      {q:"Case: A student touches a hot pan and immediately pulls back the hand. Name the pathway and the organ that coordinates it.",a:"It is a reflex action through the reflex arc, coordinated by the spinal cord."}
+    ],
+    assertion:[
+      {q:"Assertion: Reflex actions are faster than conscious actions. Reason: They are coordinated by the spinal cord.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: The medulla controls heartbeat. Reason: It is part of the brain.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Hormones act through blood. Reason: They are chemical messengers.",a:"Both are true, and the reason explains the assertion."}
+    ],
+    board:[
+      {q:"Draw and label a neuron.",a:"A neuron has dendrites, cell body, nucleus, axon, myelin sheath, and axon terminals."},
+      {q:"What is the role of the spinal cord in Reflex action?",a:"It acts as the relay centre for reflex arcs."},
+      {q:"Name the hormone secreted by the pancreas and state its function.",a:"Insulin; it lowers blood glucose."}
+    ]
+  },
+  quiz:[
+    {q:"The functional unit of the nervous system is the:",options:["Nephron","Neuron","Alveolus","Villus"],answer:1,explanation:"Neurons carry electrical impulses."},
+    {q:"Dendrites:",options:["Carry impulses toward the cell body","Form myelin","Produce hormones","Store memory"],answer:0,explanation:"Dendrites receive signals."},
+    {q:"The junction between two neurons is called a:",options:["Synapse","Reflex","Nephron","Tendon"],answer:0,explanation:"Neurotransmitters cross the synapse."},
+    {q:"A reflex action is coordinated by the:",options:["Cerebrum","Spinal cord","Cerebellum","Heart"],answer:1,explanation:"The spinal cord coordinates reflex arcs."},
+    {q:"Which part of the brain controls balance?",options:["Cerebrum","Cerebellum","Medulla","Hypothalamus"],answer:1,explanation:"The cerebellum maintains posture and balance."},
+    {q:"Which part controls heartbeat and breathing?",options:["Cerebrum","Cerebellum","Medulla","Spinal cord"],answer:2,explanation:"The medulla oblongata controls involuntary actions."},
+    {q:"Thinking and memory are functions of the:",options:["Cerebrum","Cerebellum","Medulla","Neuron"],answer:0,explanation:"The cerebrum handles thinking and memory."},
+    {q:"Insulin is secreted by the:",options:["Thyroid","Pancreas","Adrenal","Pituitary"],answer:1,explanation:"The pancreas secretes insulin."},
+    {q:"Insulin lowers:",options:["Blood pressure","Blood sugar","Body temperature","Heart rate"],answer:1,explanation:"Insulin helps cells take up glucose."},
+    {q:"Adrenaline prepares the body for:",options:["Sleep","Emergency action","Digestion","Growth"],answer:1,explanation:"It is the fight-or-flight hormone."},
+    {q:"Thyroxine controls:",options:["Metabolism","Balance","Vision","Hearing"],answer:0,explanation:"Thyroxine regulates metabolic rate."},
+    {q:"Growth hormone is secreted by the:",options:["Pituitary","Thyroid","Pancreas","Adrenal"],answer:0,explanation:"The pituitary secretes growth hormone."},
+    {q:"Plant growth toward light is called:",options:["Geotropism","Phototropism","Hydrotropism","Thigmotropism"],answer:1,explanation:"Phototropism is growth in response to light."},
+    {q:"Roots growing downward show:",options:["Positive geotropism","Negative geotropism","Phototropism","Thigmotropism"],answer:0,explanation:"Roots grow toward gravity."},
+    {q:"Auxin is a:",options:["Hormone","Enzyme","Vitamin","Mineral"],answer:0,explanation:"Auxin is a plant growth hormone."}
+  ]
+};
+
+CHAPTER_CONTENT[7] = {
+  title:"How Do Organisms Reproduce?",
+  subtitle:"Asexual and sexual reproduction in plants and humans.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 7 • Biology</div>
+    <h2>How Do Organisms Reproduce?</h2>
+    <p>Reproduction allows organisms to produce new individuals and continue their species.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> asexual reproduction, flower structure, pollination, fertilisation, human male and female reproductive systems, and reproductive health.</div>
+
+  <div class="note-block">
+    <h3>1. Asexual Reproduction</h3>
+    <p>Asexual reproduction involves a single parent and produces genetically similar offspring.</p>
+    <ul>
+      <li><strong>Fission:</strong> parent divides into two or more individuals. Example: Amoeba.</li>
+      <li><strong>Budding:</strong> a bud grows from the parent and detaches. Example: yeast.</li>
+      <li><strong>Fragmentation:</strong> body breaks into pieces that grow into new individuals. Example: Spirogyra.</li>
+      <li><strong>Regeneration:</strong> lost body parts regrow. Example: Planaria.</li>
+      <li><strong>Vegetative propagation:</strong> new plants grow from roots, stems, or leaves. Example: potato, sugarcane.</li>
+      <li><strong>Spore formation:</strong> spores germinate into new individuals. Example: Rhizopus.</li>
+    </ul>
+  </div>
+
+  <div class="note-block">
+    <h3>2. Sexual Reproduction in Flowering Plants</h3>
+    <p>A flower contains male and female reproductive parts. The stamen is the male part and consists of anther and filament. The carpel is the female part and consists of stigma, style, and ovary.</p>
+    <p>The ovary contains ovules. The anther produces pollen grains.</p>
+    <div class="box def"><strong>Pollination:</strong> Transfer of pollen from anther to stigma. It may be self-pollination or cross-pollination.</div>
+    <p>After pollination, a pollen tube grows through the style and carries the male gamete to the ovule. Fertilisation forms a zygote.</p>
+    <p>The ovule becomes the seed, the ovary becomes the fruit, and the zygote develops into the embryo.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 360" role="img" aria-label="Structure of a flower">
+      <rect width="680" height="360" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Structure of a Flower</text>
+      <path d="M340 320 V190" stroke="#15803d" stroke-width="10"/>
+      <path d="M340 280 C280 260 250 270 225 300" stroke="#16a34a" stroke-width="8" fill="none"/>
+      <ellipse cx="285" cy="210" rx="80" ry="42" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <ellipse cx="395" cy="210" rx="80" ry="42" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <ellipse cx="340" cy="180" rx="65" ry="38" fill="#f9a8d4" stroke="#be185d" stroke-width="2"/>
+      <circle cx="340" cy="180" r="18" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="340" y="184" text-anchor="middle" fill="#713f12" font-size="11" font-weight="700">Stigma</text>
+      <path d="M340 198 V250" stroke="#ca8a04" stroke-width="7"/>
+      <text x="365" y="235" fill="#713f12" font-size="12" font-weight="700">Style</text>
+      <ellipse cx="340" cy="280" rx="48" ry="30" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+      <text x="340" y="285" text-anchor="middle" fill="#166534" font-size="11" font-weight="700">Ovary</text>
+      <path d="M250 140 C270 105 300 95 320 115" stroke="#f59e0b" stroke-width="5" fill="none"/>
+      <text x="230" y="100" fill="#92400e" font-size="12" font-weight="700">Anther</text>
+      <path d="M255 145 L310 170" stroke="#f59e0b" stroke-width="3"/>
+      <text x="420" y="100" fill="#92400e" font-size="12" font-weight="700">Filament</text>
+      <text x="120" y="190" fill="#9d174d" font-size="12" font-weight="700">Petal</text>
+      <text x="500" y="260" fill="#166534" font-size="12" font-weight="700">Sepal</text>
+    </svg>
+    <figcaption>Stamen is the male part; carpel is the female part.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>3. Human Male Reproductive System</h3>
+    <p>The male reproductive system includes testes, scrotum, epididymis, vas deferens, seminal vesicles, prostate gland, and penis.</p>
+    <p>Testes produce sperm and the hormone testosterone. Sperm travel through the vas deferens and mix with seminal fluid to form semen.</p>
+    <div class="box def"><strong>Testosterone:</strong> The male sex hormone responsible for male secondary sexual characters.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 280" role="img" aria-label="Simplified human male reproductive system">
+      <rect width="680" height="280" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Male Reproductive System</text>
+      <ellipse cx="260" cy="160" rx="45" ry="32" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="260" y="165" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">Testis</text>
+      <path d="M305 160 C380 160 420 140 500 145" stroke="#0ea5e9" stroke-width="8" fill="none"/>
+      <text x="390" y="130" fill="#075985" font-size="12" font-weight="700">Vas deferens</text>
+      <ellipse cx="510" cy="150" rx="45" ry="28" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="510" y="154" text-anchor="middle" fill="#713f12" font-size="11" font-weight="700">Prostate</text>
+      <path d="M550 150 H615" stroke="#dc2626" stroke-width="12" stroke-linecap="round"/>
+      <text x="590" y="185" fill="#991b1b" font-size="12" font-weight="700">Penis</text>
+      <path d="M230 190 C210 220 215 240 240 250" stroke="#64748b" stroke-width="3" fill="none"/>
+      <text x="150" y="235" fill="#475569" font-size="12" font-weight="700">Scrotum</text>
+    </svg>
+    <figcaption>Testes produce sperm; semen is carried through the urethra.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>4. Human Female Reproductive System</h3>
+    <p>The female reproductive system includes ovaries, fallopian tubes, uterus, cervix, and vagina.</p>
+    <p>Ovaries produce eggs and the hormones oestrogen and progesterone. Fertilisation usually occurs in the fallopian tube.</p>
+    <p>The fertilised egg implants in the uterus and develops into an embryo, then a foetus. The placenta provides nutrition and oxygen to the foetus.</p>
+    <div class="box special"><strong>Menstruation:</strong> The breakdown and shedding of the uterine lining when fertilisation does not occur.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Simplified human female reproductive system">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Female Reproductive System</text>
+      <ellipse cx="210" cy="140" rx="36" ry="25" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <text x="210" y="145" text-anchor="middle" fill="#831843" font-size="11" font-weight="700">Ovary</text>
+      <ellipse cx="470" cy="140" rx="36" ry="25" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <text x="470" y="145" text-anchor="middle" fill="#831843" font-size="11" font-weight="700">Ovary</text>
+      <path d="M245 140 C300 120 330 110 340 150" stroke="#be185d" stroke-width="6" fill="none"/>
+      <path d="M435 140 C380 120 350 110 340 150" stroke="#be185d" stroke-width="6" fill="none"/>
+      <text x="340" y="100" text-anchor="middle" fill="#831843" font-size="12" font-weight="700">Fallopian tubes</text>
+      <path d="M300 175 C300 230 380 230 380 175 C380 150 300 150 300 175 Z" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+      <text x="340" y="200" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Uterus</text>
+      <path d="M340 230 V285" stroke="#dc2626" stroke-width="10"/>
+      <text x="390" y="270" fill="#7f1d1d" font-size="12" font-weight="700">Vagina</text>
+    </svg>
+    <figcaption>Fertilisation occurs in the fallopian tube; the embryo develops in the uterus.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>5. Reproductive Health</h3>
+    <p>Reproductive health means physical, mental, and social well-being related to reproduction.</p>
+    <ul>
+      <li>Personal hygiene prevents infections.</li>
+      <li>Balanced diet and exercise support reproductive health.</li>
+      <li>Avoiding tobacco, alcohol, and drugs protects gametes and the foetus.</li>
+      <li>Adolescents should seek correct information and medical guidance.</li>
+    </ul>
+    <div class="box imp"><strong>Important:</strong> Reproductive health topics should be discussed respectfully and with scientifically accurate information.</div>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Asexual reproduction uses one parent. Flowers contain stamen and carpel. Pollination precedes fertilisation. Ovaries produce eggs; testes produce sperm.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"Name the male reproductive part of a flower.",a:"Stamen."},
+      {q:"Where does fertilisation occur in humans?",a:"Usually in the fallopian tube."},
+      {q:"What is pollination?",a:"Transfer of pollen from anther to stigma."},
+      {q:"Which hormone is produced by the testes?",a:"Testosterone."},
+      {q:"What is vegetative propagation?",a:"Asexual reproduction using roots, stems, or leaves."}
+    ],
+    short2:[
+      {q:"Differentiate self-pollination and cross-pollination.",a:"Self-pollination occurs within the same flower or plant; cross-pollination occurs between different plants."},
+      {q:"What happens to the ovule and ovary after fertilisation?",a:"The ovule becomes the seed and the ovary becomes the fruit."},
+      {q:"Why is reproduction important?",a:"It ensures continuity of the species and introduces variation in sexual reproduction."},
+      {q:"Name two methods of asexual reproduction in plants.",a:"Vegetative propagation and spore formation."}
+    ],
+    short3:[
+      {q:"Describe the structure of a flower.",a:"A flower has sepals, petals, stamens, and carpels. Stamens produce pollen; carpels contain ovules."},
+      {q:"Explain the male reproductive system.",a:"Testes produce sperm and testosterone. Sperm travel through the vas deferens, mix with seminal fluid, and exit through the penis."},
+      {q:"Explain the female reproductive system.",a:"Ovaries produce eggs; fallopian tubes carry eggs; the uterus supports the embryo; the vagina is the birth canal."}
+    ],
+    long5:[
+      {q:"Explain reproduction in flowering plants from pollination to seed formation.",a:"Pollination transfers pollen to stigma. A pollen tube grows to the ovule. Fertilisation forms a zygote. The ovule becomes the seed and the ovary becomes the fruit."},
+      {q:"Describe the human male and female reproductive systems.",a:"Male: testes, vas deferens, glands, penis. Female: ovaries, fallopian tubes, uterus, cervix, vagina. Both produce gametes and sex hormones."}
+    ],
+    competency:[
+      {q:"A farmer wants to grow many identical potato plants quickly. Suggest a method.",a:"Vegetative propagation using potato tubers produces genetically similar plants quickly."},
+      {q:"Why is cross-pollination beneficial?",a:"It introduces genetic variation, which can improve disease resistance and adaptation."}
+    ],
+    caseBased:[
+      {q:"Case: A flower's anthers are removed before it opens. Will fertilisation occur? Explain.",a:"Fertilisation may not occur naturally because pollen is removed. Pollen from another flower would be needed for cross-pollination."}
+    ],
+    assertion:[
+      {q:"Assertion: Asexual reproduction produces genetically similar offspring. Reason: Only one parent is involved.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: The ovary becomes the fruit. Reason: The ovule becomes the seed.",a:"Both are true, but the reason does not directly explain the assertion."},
+      {q:"Assertion: Fertilisation occurs in the uterus. Reason: The uterus supports the embryo.",a:"Assertion is false; fertilisation usually occurs in the fallopian tube."}
+    ],
+    board:[
+      {q:"Draw a labelled diagram of a flower.",a:"Include sepal, petal, stamen (anther and filament), and carpel (stigma, style, ovary)."},
+      {q:"What is the placenta? State its function.",a:"It is the connection between the foetus and mother, providing oxygen and nutrients."},
+      {q:"List three methods of asexual reproduction.",a:"Fission, budding, and vegetative propagation."}
+    ]
+  },
+  quiz:[
+    {q:"Asexual reproduction involves:",options:["One parent","Two parents","Three parents","No parent"],answer:0,explanation:"A single parent produces offspring."},
+    {q:"Amoeba reproduces by:",options:["Budding","Fission","Fragmentation","Spore formation"],answer:1,explanation:"Amoeba divides into two by binary fission."},
+    {q:"Yeast reproduces by:",options:["Budding","Fission","Regeneration","Vegetative propagation"],answer:0,explanation:"Yeast forms buds."},
+    {q:"The male part of a flower is the:",options:["Carpel","Stamen","Ovary","Stigma"],answer:1,explanation:"Stamen contains anther and filament."},
+    {q:"Pollen grains are produced in the:",options:["Ovary","Anther","Stigma","Style"],answer:1,explanation:"The anther produces pollen."},
+    {q:"Transfer of pollen to stigma is called:",options:["Fertilisation","Pollination","Germination","Dispersal"],answer:1,explanation:"Pollination precedes fertilisation."},
+    {q:"After fertilisation, the ovule becomes the:",options:["Fruit","Seed","Flower","Leaf"],answer:1,explanation:"The ovule becomes the seed."},
+    {q:"The ovary after fertilisation becomes the:",options:["Seed","Fruit","Root","Stem"],answer:1,explanation:"The ovary develops into fruit."},
+    {q:"Human sperm are produced in the:",options:["Ovaries","Testes","Uterus","Prostate"],answer:1,explanation:"Testes produce sperm and testosterone."},
+    {q:"Human eggs are produced in the:",options:["Ovaries","Testes","Uterus","Fallopian tube"],answer:0,explanation:"Ovaries produce eggs."},
+    {q:"Fertilisation in humans usually occurs in the:",options:["Uterus","Vagina","Fallopian tube","Ovary"],answer:2,explanation:"The sperm meets the egg in the fallopian tube."},
+    {q:"The embryo develops in the:",options:["Ovary","Uterus","Vagina","Cervix"],answer:1,explanation:"The uterus supports the developing embryo."},
+    {q:"The placenta provides the foetus with:",options:["Only water","Oxygen and nutrients","Only hormones","Only antibodies"],answer:1,explanation:"The placenta exchanges oxygen, nutrients, and waste."},
+    {q:"Vegetative propagation in potato uses:",options:["Seeds","Tubers","Spores","Flowers"],answer:1,explanation:"Potato tubers have buds that grow into new plants."},
+    {q:"Which is a female sex hormone?",options:["Testosterone","Insulin","Oestrogen","Adrenaline"],answer:2,explanation:"Oestrogen is produced by the ovaries."}
+  ]
+};
+
+CHAPTER_CONTENT[8] = {
+  title:"Heredity",
+  subtitle:"How traits pass from parents to offspring.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 8 • Biology</div>
+    <h2>Heredity</h2>
+    <p>Heredity is the transmission of characters from parents to offspring. Variation makes individuals slightly different from one another.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> Mendel's experiments, monohybrid and dihybrid crosses, dominant and recessive traits, genotype, phenotype, and sex determination.</div>
+
+  <div class="note-block">
+    <h3>1. Heredity and Variation</h3>
+    <p><strong>Heredity</strong> is the passing of traits from parents to children. <strong>Variation</strong> is the difference in traits among individuals of the same species.</p>
+    <p>Variations may arise during reproduction, crossing over, or mutation. They are important for evolution and survival.</p>
+    <div class="box def"><strong>Gene:</strong> A segment of DNA that controls a particular trait.</div>
+    <div class="box def"><strong>Allele:</strong> Different forms of the same gene, such as tall and dwarf in pea plants.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>2. Mendel's Experiments</h3>
+    <p>Gregor Mendel studied pea plants and discovered the basic laws of inheritance.</p>
+    <p>He crossed pure tall pea plants with pure dwarf pea plants. All plants in the first filial generation, F₁, were tall. This showed that tallness was <strong>dominant</strong> and dwarfness was <strong>recessive</strong>.</p>
+    <p>When F₁ plants were self-pollinated, the F₂ generation had both tall and dwarf plants in a ratio of about 3:1.</p>
+    <div class="box special"><strong>Dominant trait:</strong> The trait that appears in the F₁ generation. <strong>Recessive trait:</strong> The trait that remains hidden in F₁ but reappears in F₂.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 330" role="img" aria-label="Monohybrid cross between tall and dwarf pea plants">
+      <rect width="680" height="330" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Monohybrid Cross — Tall × Dwarf</text>
+      <rect x="80" y="65" width="160" height="52" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+      <text x="160" y="88" text-anchor="middle" fill="#166534" font-size="14" font-weight="700">Pure tall</text>
+      <text x="160" y="106" text-anchor="middle" fill="#166534" font-size="13">TT</text>
+      <rect x="440" y="65" width="160" height="52" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+      <text x="520" y="88" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">Pure dwarf</text>
+      <text x="520" y="106" text-anchor="middle" fill="#92400e" font-size="13">tt</text>
+      <path d="M240 91 H440" stroke="#64748b" stroke-width="4" marker-end="url(#arrow5)"/>
+      <defs><marker id="arrow5" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+      <rect x="230" y="145" width="220" height="55" rx="14" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="340" y="168" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="700">F₁ generation</text>
+      <text x="340" y="187" text-anchor="middle" fill="#1e3a8a" font-size="13">All Tt — tall</text>
+      <path d="M340 200 V230" stroke="#64748b" stroke-width="4"/>
+      <rect x="160" y="230" width="360" height="68" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+      <text x="340" y="255" text-anchor="middle" fill="#831843" font-size="14" font-weight="700">F₂ generation</text>
+      <text x="340" y="278" text-anchor="middle" fill="#831843" font-size="13">TT : Tt : Tt : tt</text>
+      <text x="340" y="296" text-anchor="middle" fill="#831843" font-size="12">Tall : Dwarf = 3 : 1</text>
+    </svg>
+    <figcaption>Tallness is dominant; dwarfness reappears in the F₂ generation.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>3. Genotype and Phenotype</h3>
+    <p><strong>Genotype</strong> is the genetic makeup, such as TT, Tt, or tt. <strong>Phenotype</strong> is the observable trait, such as tall or dwarf.</p>
+    <p>TT and Tt both look tall, but TT is homozygous and Tt is heterozygous.</p>
+    <div class="box imp"><strong>Common mistake:</strong> A dominant allele does not mean it is more common. It means it is expressed when present.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Dihybrid Cross</h3>
+    <p>A dihybrid cross studies two traits at once, such as seed shape and seed colour.</p>
+    <p>Mendel crossed round-yellow seeds with wrinkled-green seeds. The F₂ generation showed four phenotypes in a ratio of about 9:3:3:1.</p>
+    <p>This showed that traits are inherited independently of one another.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Sex Determination</h3>
+    <p>Human beings have 23 pairs of chromosomes. One pair determines sex: XX in females and XY in males.</p>
+    <p>The mother always contributes an X chromosome. The father contributes either X or Y. Therefore, the father determines the sex of the child.</p>
+    <div class="formula">XX → female &nbsp;&nbsp; XY → male</div>
+    <div class="box special"><strong>Important:</strong> Social stereotypes about the mother being responsible for the child's sex are scientifically incorrect.</div>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Dominant traits appear in F₁; recessive traits reappear in F₂. Monohybrid ratio is 3:1. Dihybrid ratio is 9:3:3:1. Father determines the sex of the child.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is heredity?",a:"Transmission of traits from parents to offspring."},
+      {q:"Who is known as the father of genetics?",a:"Gregor Mendel."},
+      {q:"What is an allele?",a:"Different forms of the same gene."},
+      {q:"What is the phenotypic ratio of a monohybrid cross?",a:"3:1."},
+      {q:"Which chromosomes determine male sex in humans?",a:"XY."}
+    ],
+    short2:[
+      {q:"Differentiate genotype and phenotype.",a:"Genotype is genetic makeup; phenotype is the observable trait."},
+      {q:"Why did Mendel choose pea plants?",a:"They grow quickly, have clear contrasting traits, and can be self-pollinated."},
+      {q:"What is a dominant trait?",a:"A trait that is expressed when its allele is present."},
+      {q:"What is the significance of variation?",a:"Variation helps populations adapt and survive environmental changes."}
+    ],
+    short3:[
+      {q:"Explain a monohybrid cross with a Punnett square.",a:"TT × tt gives all Tt in F₁. Selfing Tt × Tt gives TT:Tt:tt = 1:2:1 and tall:dwarf = 3:1."},
+      {q:"How is sex determined in humans?",a:"Females are XX and males XY. The father contributes X or Y, so the father determines the child's sex."},
+      {q:"State Mendel's law of independent assortment.",a:"Two different traits are inherited independently of each other during gamete formation."}
+    ],
+    long5:[
+      {q:"Describe Mendel's monohybrid experiment and its results.",a:"Pure tall × pure dwarf gave all tall F₁. Selfing F₁ gave tall and dwarf in 3:1 ratio. This established dominance and segregation."},
+      {q:"Explain heredity, variation, and their importance.",a:"Heredity transmits traits; variation creates differences. Together they maintain species characters and drive evolution."}
+    ],
+    competency:[
+      {q:"A tall plant is crossed with a dwarf plant and all offspring are tall. What is the likely genotype of the tall parent?",a:"TT, because all offspring are tall and no dwarf trait appears."},
+      {q:"Two tall pea plants produce some dwarf offspring. Explain.",a:"Both parents must be heterozygous Tt. Each can pass t, giving tt dwarf offspring."}
+    ],
+    caseBased:[
+      {q:"Case: A couple has a daughter. Which sex chromosome came from the father?",a:"The father contributed an X chromosome; the mother contributed X, giving XX."}
+    ],
+    assertion:[
+      {q:"Assertion: The father determines the sex of the child. Reason: The father can contribute X or Y.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Recessive traits disappear completely in F₁. Reason: They are not expressed but remain present.",a:"Assertion is false; recessive traits are hidden but reappear in F₂."},
+      {q:"Assertion: Variation is important for evolution. Reason: It provides differences on which natural selection can act.",a:"Both are true, and the reason explains the assertion."}
+    ],
+    board:[
+      {q:"Draw a Punnett square for Tt × Tt.",a:"The square gives TT, Tt, Tt, tt — 3 tall : 1 dwarf."},
+      {q:"Why did Mendel's F₁ generation show only tall plants?",a:"Tallness is dominant over dwarfness."},
+      {q:"What is the dihybrid ratio?",a:"9:3:3:1."}
+    ]
+  },
+  quiz:[
+    {q:"Heredity is the transmission of:",options:["Diseases only","Traits from parents","Food habits","Learning"],answer:1,explanation:"Heredity passes genetic traits to offspring."},
+    {q:"Mendel worked with:",options:["Pea plants","Fruit flies","Maize","Rice"],answer:0,explanation:"Mendel used pea plants for inheritance experiments."},
+    {q:"Different forms of a gene are called:",options:["Chromosomes","Alleles","Nuclei","Traits"],answer:1,explanation:"Alleles are alternative forms of a gene."},
+    {q:"A dominant allele is one that:",options:["Is always recessive","Is expressed when present","Never appears","Only appears in males"],answer:1,explanation:"Dominant alleles are expressed in the phenotype."},
+    {q:"The F₁ of TT × tt is:",options:["TT","Tt","tt","T"],answer:1,explanation:"Each parent contributes one allele, giving Tt."},
+    {q:"The F₂ phenotypic ratio of a monohybrid cross is:",options:["1:1","3:1","9:3:3:1","1:2:1"],answer:1,explanation:"Tall to dwarf is 3:1."},
+    {q:"The genotypic ratio of Tt × Tt is:",options:["3:1","1:2:1","9:3:3:1","1:1"],answer:1,explanation:"TT:Tt:tt = 1:2:1."},
+    {q:"A tall plant with genotype Tt is:",options:["Homozygous","Heterozygous","Dwarf","Pure"],answer:1,explanation:"Tt has two different alleles."},
+    {q:"The observable trait of an organism is its:",options:["Genotype","Phenotype","Karyotype","Allele"],answer:1,explanation:"Phenotype is the visible characteristic."},
+    {q:"The dihybrid ratio is:",options:["3:1","1:2:1","9:3:3:1","1:1"],answer:2,explanation:"Two traits give four phenotypes in 9:3:3:1."},
+    {q:"Human females have:",options:["XX","XY","YY","XO"],answer:0,explanation:"Females have two X chromosomes."},
+    {q:"Human males have:",options:["XX","XY","YY","XO"],answer:1,explanation:"Males have one X and one Y chromosome."},
+    {q:"The sex of a child is determined by:",options:["Mother","Father","Both equally","Environment"],answer:1,explanation:"The father contributes X or Y."},
+    {q:"Variation is important for:",options:["Evolution","Digestion","Respiration","Excretion"],answer:0,explanation:"Variation provides raw material for natural selection."},
+    {q:"A recessive trait appears when the organism has:",options:["One dominant allele","Two recessive alleles","Two dominant alleles","No alleles"],answer:1,explanation:"Recessive traits are expressed only in homozygous recessive condition."}
+  ]
+};
+</script>
+<script>
+/* ============================================================
+   PART 3 — CHAPTERS 5, 6, 7 AND 8
+   Paste after CHAPTER_CONTENT[4] = { ... };
+   ============================================================ */
+
+CHAPTER_CONTENT[5] = {
+  title:"Life Processes",
+  subtitle:"Nutrition, respiration, transportation, and excretion in living organisms.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 5 • Biology</div>
+    <h2>Life Processes</h2>
+    <p>Living organisms carry out nutrition, respiration, transportation, and excretion to stay alive and healthy.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> photosynthesis, human digestive system, aerobic and anaerobic respiration, human heart, blood vessels, nephron, and excretion.</div>
+
+  <div class="note-block">
+    <h3>1. Nutrition</h3>
+    <p><strong>Nutrition</strong> is the process by which organisms obtain food and use it for energy, growth, and repair.</p>
+    <p><strong>Autotrophic nutrition:</strong> Green plants make their own food by photosynthesis using carbon dioxide, water, and sunlight.</p>
+    <div class="formula">6CO₂ + 6H₂O —light/chlorophyll→ C₆H₁₂O₆ + 6O₂</div>
+    <p>Photosynthesis occurs mainly in the chloroplasts of leaf cells. Stomata allow carbon dioxide to enter and oxygen to leave.</p>
+    <p><strong>Heterotrophic nutrition:</strong> Animals depend on other organisms for food. It includes holozoic, saprophytic, and parasitic nutrition.</p>
+    <div class="box def"><strong>Holozoic nutrition:</strong> Taking in complex food, digesting it, absorbing nutrients, and removing waste. Humans show holozoic nutrition.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 430" role="img" aria-label="Simplified human digestive system">
+      <rect width="720" height="430" rx="22" fill="#fffdf5"/>
+      <text x="360" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Human Digestive System</text>
+      <ellipse cx="300" cy="82" rx="58" ry="36" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+      <text x="300" y="86" text-anchor="middle" fill="#7f1d1d" font-size="14" font-weight="700">Mouth</text>
+      <path d="M300 118 V170" stroke="#92400e" stroke-width="16" stroke-linecap="round"/>
+      <text x="350" y="150" fill="#92400e" font-size="14" font-weight="700">Oesophagus</text>
+      <path d="M265 170 C210 210 240 270 300 270 C360 270 390 215 340 180 Z" fill="#fdba74" stroke="#ea580c" stroke-width="2"/>
+      <text x="300" y="230" text-anchor="middle" fill="#7c2d12" font-size="14" font-weight="700">Stomach</text>
+      <path d="M250 270 C220 310 240 350 300 350 C370 350 400 300 360 270" fill="none" stroke="#f59e0b" stroke-width="16"/>
+      <text x="300" y="325" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Small intestine</text>
+      <path d="M360 270 C460 280 500 330 500 380" fill="none" stroke="#65a30d" stroke-width="18"/>
+      <text x="515" y="310" fill="#3f6212" font-size="14" font-weight="700">Large intestine</text>
+      <rect x="430" y="190" width="100" height="55" rx="16" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="480" y="223" text-anchor="middle" fill="#713f12" font-size="13" font-weight="700">Liver</text>
+      <ellipse cx="410" cy="155" rx="28" ry="18" fill="#c084fc" stroke="#7e22ce" stroke-width="2"/>
+      <text x="455" y="160" fill="#581c87" font-size="13" font-weight="700">Gall bladder</text>
+      <path d="M400 270 C430 250 450 230 460 210" stroke="#ca8a04" stroke-width="4" fill="none"/>
+      <rect x="525" y="380" width="90" height="32" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <text x="570" y="401" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">Anus</text>
+    </svg>
+    <figcaption>Food passes through the mouth, oesophagus, stomach, small intestine, and large intestine.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Digestion in Humans</h3>
+    <p>Digestion begins in the mouth. Teeth chew food, saliva moistens it, and salivary amylase breaks starch into sugar.</p>
+    <ul>
+      <li>Stomach: HCl kills germs and provides an acidic medium; pepsin digests proteins.</li>
+      <li>Small intestine: receives bile from the liver and pancreatic juice from the pancreas. Most digestion and absorption occur here.</li>
+      <li>Villi: finger-like projections that increase surface area for absorption.</li>
+      <li>Large intestine: absorbs water and forms faeces.</li>
+    </ul>
+    <div class="box imp"><strong>Common mistake:</strong> Bile does not contain digestive enzymes. It emulsifies fats into small droplets.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>3. Respiration</h3>
+    <p><strong>Respiration</strong> is the breakdown of food to release energy. It can be aerobic or anaerobic.</p>
+    <p><strong>Aerobic respiration:</strong> Glucose breaks down with oxygen to give carbon dioxide, water, and a large amount of energy.</p>
+    <div class="formula">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy</div>
+    <p><strong>Anaerobic respiration:</strong> Glucose breaks down without oxygen. In yeast it gives ethanol and carbon dioxide; in muscles it gives lactic acid.</p>
+    <p>Human respiration involves nostrils, nasal cavity, pharynx, larynx, trachea, bronchi, bronchioles, and alveoli. Gas exchange occurs in the alveoli.</p>
+    <div class="box def"><strong>Alveoli:</strong> Tiny air sacs with thin walls and a rich blood supply where oxygen enters the blood and carbon dioxide leaves it.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Transportation in Humans</h3>
+    <p>Blood carries oxygen, nutrients, hormones, and waste. The human heart is a four-chambered muscular organ that pumps blood.</p>
+    <p>The right side receives deoxygenated blood and sends it to the lungs. The left side receives oxygenated blood and pumps it to the body.</p>
+    <div class="box special"><strong>Double circulation:</strong> Blood passes through the heart twice in one complete circuit — once through the pulmonary circuit and once through the systemic circuit.</div>
+    <p>Arteries carry blood away from the heart; veins carry blood toward the heart. Capillaries are thin vessels where exchange occurs. Lymph carries some proteins and fats and helps in immunity.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 380" role="img" aria-label="Human heart with four chambers and major vessels">
+      <rect width="680" height="380" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Human Heart</text>
+      <path d="M340 310 C235 245 210 170 255 120 C290 82 330 100 340 135 C350 100 390 82 425 120 C470 170 445 245 340 310 Z" fill="#fecaca" stroke="#dc2626" stroke-width="3"/>
+      <line x1="340" y1="135" x2="340" y2="292" stroke="#b91c1c" stroke-width="2"/>
+      <line x1="270" y1="190" x2="410" y2="190" stroke="#b91c1c" stroke-width="2"/>
+      <text x="300" y="170" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Right atrium</text>
+      <text x="380" y="170" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Left atrium</text>
+      <text x="300" y="235" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Right ventricle</text>
+      <text x="380" y="235" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Left ventricle</text>
+      <path d="M280 120 C260 80 230 65 205 55" stroke="#2563eb" stroke-width="7" fill="none"/>
+      <text x="165" y="45" fill="#1e3a8a" font-size="12" font-weight="700">Vena cava</text>
+      <path d="M300 115 C300 70 280 45 260 35" stroke="#dc2626" stroke-width="6" fill="none"/>
+      <text x="220" y="25" fill="#991b1b" font-size="12" font-weight="700">Pulmonary artery</text>
+      <path d="M380 120 C400 80 430 65 455 55" stroke="#dc2626" stroke-width="7" fill="none"/>
+      <text x="465" y="45" fill="#991b1b" font-size="12" font-weight="700">Aorta</text>
+      <path d="M400 115 C400 70 420 45 440 35" stroke="#2563eb" stroke-width="6" fill="none"/>
+      <text x="450" y="25" fill="#1e3a8a" font-size="12" font-weight="700">Pulmonary vein</text>
+    </svg>
+    <figcaption>The right side handles deoxygenated blood; the left side pumps oxygenated blood.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>5. Transportation in Plants</h3>
+    <p>Xylem transports water and minerals from roots to leaves. Phloem transports food prepared in leaves to other parts.</p>
+    <p>Transpiration pulls water upward through xylem. Translocation moves sugars through phloem.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>6. Excretion</h3>
+    <p>Excretion removes harmful metabolic wastes. The kidneys filter blood and form urine. The functional unit of the kidney is the nephron.</p>
+    <p>Each nephron has a Bowman's capsule, glomerulus, tubule, and collecting duct. Useful substances are reabsorbed; waste forms urine.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 330" role="img" aria-label="Structure of a nephron">
+      <rect width="680" height="330" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Nephron</text>
+      <circle cx="190" cy="120" r="46" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <circle cx="190" cy="120" r="22" fill="#f87171" stroke="#dc2626" stroke-width="2"/>
+      <text x="190" y="195" text-anchor="middle" fill="#713f12" font-size="13" font-weight="700">Bowman's capsule</text>
+      <text x="190" y="215" text-anchor="middle" fill="#991b1b" font-size="12">Glomerulus</text>
+      <path d="M236 120 C300 120 300 80 360 80 C420 80 430 130 470 130 C520 130 540 180 560 210" fill="none" stroke="#2563eb" stroke-width="9"/>
+      <text x="360" y="65" fill="#1e3a8a" font-size="13" font-weight="700">Tubule</text>
+      <path d="M560 210 V280" stroke="#16a34a" stroke-width="9"/>
+      <text x="560" y="300" text-anchor="middle" fill="#166534" font-size="13" font-weight="700">Collecting duct</text>
+      <path d="M220 90 C270 60 300 50 330 50" stroke="#dc2626" stroke-width="5" fill="none"/>
+      <text x="270" y="42" fill="#991b1b" font-size="12" font-weight="700">Renal artery</text>
+    </svg>
+    <figcaption>Filtration occurs in the glomerulus; useful substances are reabsorbed along the tubule.</figcaption>
+  </figure>
+
+  <div class="box tip"><strong>Quick revision:</strong> Photosynthesis makes food; digestion breaks it down; respiration releases energy; blood transports materials; nephrons form urine.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is the site of photosynthesis?",a:"Chloroplasts in green plant cells."},
+      {q:"Which enzyme digests starch in saliva?",a:"Salivary amylase."},
+      {q:"What is the functional unit of the kidney?",a:"Nephron."},
+      {q:"Which blood vessels carry blood away from the heart?",a:"Arteries."},
+      {q:"Where does gas exchange occur in the lungs?",a:"Alveoli."}
+    ],
+    short2:[
+      {q:"Why is the small intestine long?",a:"To provide a large surface area and enough time for digestion and absorption."},
+      {q:"Differentiate aerobic and anaerobic respiration.",a:"Aerobic uses oxygen and releases more energy; anaerobic occurs without oxygen and releases less energy."},
+      {q:"What is double circulation?",a:"Blood passes through the heart twice in one complete circuit."},
+      {q:"How does transpiration help plants?",a:"It pulls water upward and helps cool the plant."}
+    ],
+    short3:[
+      {q:"Describe the role of the stomach in digestion.",a:"It stores food, churns it, releases HCl to kill germs, and secretes pepsin to digest proteins."},
+      {q:"Explain the structure and function of alveoli.",a:"Alveoli are thin-walled air sacs with rich blood supply, providing a large surface for gas exchange."},
+      {q:"How does the nephron form urine?",a:"Blood is filtered in the glomerulus; useful substances are reabsorbed; remaining waste forms urine."}
+    ],
+    long5:[
+      {q:"Explain the human digestive system with the roles of its main organs.",a:"Mouth begins digestion; oesophagus carries food; stomach digests proteins; small intestine completes digestion and absorbs nutrients; large intestine absorbs water and forms faeces."},
+      {q:"Describe the human heart and double circulation.",a:"The four-chambered heart pumps deoxygenated blood to the lungs and oxygenated blood to the body. Blood passes through the heart twice, forming pulmonary and systemic circuits."}
+    ],
+    competency:[
+      {q:"A person has damaged alveoli. Predict the effect on gas exchange.",a:"The surface area for gas exchange decreases, so oxygen intake and carbon dioxide removal become less efficient."},
+      {q:"Why does breathing rate increase during exercise?",a:"Muscles need more oxygen and produce more carbon dioxide, so breathing increases to meet demand."}
+    ],
+    caseBased:[
+      {q:"Case: A patient's kidneys are not filtering waste properly. Name the process affected and the waste that may accumulate.",a:"Excretion is affected. Urea and other nitrogenous wastes may accumulate in the blood."}
+    ],
+    assertion:[
+      {q:"Assertion: Bile helps in fat digestion. Reason: Bile contains lipase.",a:"Assertion is true, but reason is false. Bile emulsifies fats but does not contain lipase."},
+      {q:"Assertion: Xylem transports water upward. Reason: Transpiration creates a pull.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Aerobic respiration releases more energy than anaerobic respiration.",a:"Both assertion and reason are true."}
+    ],
+    board:[
+      {q:"Write the equation for photosynthesis.",a:"6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in the presence of sunlight and chlorophyll."},
+      {q:"Why is the human heart called four-chambered?",a:"It has two atria and two ventricles, which separate oxygenated and deoxygenated blood."},
+      {q:"State two functions of the large intestine.",a:"Absorption of water and formation of faeces."}
+    ]
+  },
+  quiz:[
+    {q:"Photosynthesis occurs in:",options:["Mitochondria","Chloroplast","Nucleus","Ribosome"],answer:1,explanation:"Chloroplasts contain chlorophyll for photosynthesis."},
+    {q:"The main gas released during photosynthesis is:",options:["Carbon dioxide","Oxygen","Nitrogen","Hydrogen"],answer:1,explanation:"Oxygen is released as a by-product."},
+    {q:"Salivary amylase digests:",options:["Proteins","Fats","Starch","Vitamins"],answer:2,explanation:"Amylase breaks starch into sugars."},
+    {q:"Bile is produced by the:",options:["Pancreas","Liver","Stomach","Kidney"],answer:1,explanation:"The liver produces bile, stored in the gall bladder."},
+    {q:"Most absorption of nutrients occurs in the:",options:["Stomach","Small intestine","Large intestine","Oesophagus"],answer:1,explanation:"Villi in the small intestine absorb nutrients."},
+    {q:"Aerobic respiration requires:",options:["Carbon dioxide","Oxygen","Nitrogen","Hydrogen"],answer:1,explanation:"Oxygen is used to break down glucose completely."},
+    {q:"Anaerobic respiration in muscles produces:",options:["Ethanol","Lactic acid","Citric acid","Urea"],answer:1,explanation:"Lactic acid builds up during vigorous exercise."},
+    {q:"Gas exchange in lungs occurs in:",options:["Trachea","Bronchi","Alveoli","Larynx"],answer:2,explanation:"Alveoli are the tiny air sacs for gas exchange."},
+    {q:"The human heart has:",options:["Two chambers","Three chambers","Four chambers","Five chambers"],answer:2,explanation:"Two atria and two ventricles."},
+    {q:"Arteries carry blood:",options:["Away from the heart","Toward the heart","Only to lungs","Only to kidneys"],answer:0,explanation:"Arteries carry blood away from the heart."},
+    {q:"Xylem transports:",options:["Food","Water and minerals","Hormones","Oxygen"],answer:1,explanation:"Xylem carries water and minerals upward."},
+    {q:"The functional unit of the kidney is the:",options:["Neuron","Nephron","Alveolus","Villus"],answer:1,explanation:"Each kidney contains many nephrons."},
+    {q:"Which process removes metabolic waste?",options:["Digestion","Excretion","Transpiration","Respiration"],answer:1,explanation:"Excretion removes wastes such as urea."},
+    {q:"Double circulation means blood passes through the heart:",options:["Once","Twice","Three times","Never"],answer:1,explanation:"It passes through the heart twice per circuit."},
+    {q:"Which vessel carries deoxygenated blood to the lungs?",options:["Aorta","Pulmonary artery","Pulmonary vein","Vena cava"],answer:1,explanation:"The pulmonary artery carries deoxygenated blood to the lungs."}
+  ]
+};
+
+CHAPTER_CONTENT[6] = {
+  title:"Control and Coordination",
+  subtitle:"How the nervous system and hormones keep the body working together.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 6 • Biology</div>
+    <h2>Control and Coordination</h2>
+    <p>Animals respond to changes around them through the nervous system and endocrine system. Plants use hormones and directional growth.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> neuron, reflex arc, human brain, spinal cord, hormones, and plant hormones.</div>
+
+  <div class="note-block">
+    <h3>1. The Neuron</h3>
+    <p>The neuron is the structural and functional unit of the nervous system. It carries electrical impulses.</p>
+    <p>Parts of a neuron: dendrites receive signals; the cell body contains the nucleus; the axon carries impulses away; the myelin sheath insulates the axon; axon terminals pass the signal to the next cell.</p>
+    <div class="box def"><strong>Synapse:</strong> The junction between two neurons or between a neuron and a muscle cell. Chemicals called neurotransmitters carry the signal across it.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 260" role="img" aria-label="Structure of a neuron">
+      <rect width="720" height="260" rx="22" fill="#fffdf5"/>
+      <text x="360" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Neuron</text>
+      <circle cx="190" cy="130" r="34" fill="#c084fc" stroke="#7e22ce" stroke-width="3"/>
+      <text x="190" y="136" text-anchor="middle" fill="#581c87" font-size="12" font-weight="700">Nucleus</text>
+      <path d="M155 105 L110 75 M155 130 H105 M155 155 L110 185" stroke="#7e22ce" stroke-width="5"/>
+      <text x="92" y="60" fill="#581c87" font-size="12" font-weight="700">Dendrites</text>
+      <path d="M224 130 H510" stroke="#0ea5e9" stroke-width="12"/>
+      <rect x="300" y="118" width="150" height="24" rx="12" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="375" y="135" text-anchor="middle" fill="#713f12" font-size="12" font-weight="700">Myelin sheath</text>
+      <text x="375" y="100" text-anchor="middle" fill="#075985" font-size="13" font-weight="700">Axon</text>
+      <path d="M510 130 L570 100 M510 130 H580 M510 130 L570 160" stroke="#0f766e" stroke-width="4"/>
+      <text x="585" y="185" fill="#115e59" font-size="12" font-weight="700">Axon terminals</text>
+      <text x="190" y="195" text-anchor="middle" fill="#581c87" font-size="12" font-weight="700">Cell body</text>
+    </svg>
+    <figcaption>Dendrites receive impulses; the axon conducts them to the next neuron.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Reflex Action and Reflex Arc</h3>
+    <p>A reflex action is a quick, automatic response to a stimulus. It protects the body from harm.</p>
+    <p>The pathway taken by an impulse during a reflex is called a <strong>reflex arc</strong>.</p>
+    <div class="box special"><strong>Path:</strong> Receptor → sensory neuron → spinal cord → motor neuron → effector muscle.</div>
+    <p>The spinal cord controls many reflexes, allowing a faster response than routing the signal through the brain.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 300" role="img" aria-label="Reflex arc pathway">
+      <rect width="720" height="300" rx="22" fill="#fffdf5"/>
+      <rect x="45" y="120" width="120" height="60" rx="14" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="105" y="145" text-anchor="middle" fill="#713f12" font-size="14" font-weight="700">Receptor</text>
+      <text x="105" y="164" text-anchor="middle" fill="#713f12" font-size="11">skin / heat</text>
+      <rect x="300" y="90" width="130" height="120" rx="18" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="365" y="145" text-anchor="middle" fill="#1e3a8a" font-size="15" font-weight="700">Spinal cord</text>
+      <text x="365" y="168" text-anchor="middle" fill="#1e3a8a" font-size="11">relay centre</text>
+      <rect x="555" y="120" width="120" height="60" rx="14" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+      <text x="615" y="145" text-anchor="middle" fill="#7f1d1d" font-size="14" font-weight="700">Effector</text>
+      <text x="615" y="164" text-anchor="middle" fill="#7f1d1d" font-size="11">muscle</text>
+      <path d="M165 150 H300" stroke="#0f766e" stroke-width="5" marker-end="url(#arrow4)"/>
+      <text x="230" y="140" text-anchor="middle" fill="#115e59" font-size="12" font-weight="700">sensory neuron</text>
+      <path d="M430 150 H555" stroke="#dc2626" stroke-width="5" marker-end="url(#arrow4)"/>
+      <text x="490" y="140" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="700">motor neuron</text>
+      <defs><marker id="arrow4" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+      <text x="360" y="250" text-anchor="middle" fill="#475569" font-size="13">The response is fast and automatic.</text>
+    </svg>
+    <figcaption>A reflex arc bypasses conscious decision-making in the brain.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>3. Human Brain</h3>
+    <p>The brain is protected by the skull and three membranes called meninges. It has three main parts:</p>
+    <ul>
+      <li><strong>Cerebrum:</strong> thinking, memory, voluntary movement, and senses.</li>
+      <li><strong>Cerebellum:</strong> balance, posture, and coordination of movement.</li>
+      <li><strong>Medulla oblongata:</strong> controls involuntary actions such as breathing, heartbeat, and blood pressure.</li>
+    </ul>
+    <div class="box imp"><strong>Common mistake:</strong> The spinal cord is not just a wire. It also coordinates reflex actions.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Human brain with cerebrum cerebellum and medulla">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Human Brain</text>
+      <path d="M220 170 C190 120 230 70 300 65 C380 60 450 95 455 160 C458 195 425 215 390 210 L325 210 L325 250 L285 250 L285 210 L245 205 C230 200 222 190 220 170 Z" fill="#fbcfe8" stroke="#db2777" stroke-width="3"/>
+      <text x="330" y="135" text-anchor="middle" fill="#831843" font-size="15" font-weight="700">Cerebrum</text>
+      <ellipse cx="390" cy="205" rx="42" ry="25" fill="#c4b5fd" stroke="#7c3aed" stroke-width="2"/>
+      <text x="390" y="210" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="700">Cerebellum</text>
+      <rect x="295" y="250" width="45" height="30" rx="8" fill="#fdba74" stroke="#ea580c" stroke-width="2"/>
+      <text x="370" y="272" fill="#9a3412" font-size="11" font-weight="700">Medulla</text>
+    </svg>
+    <figcaption>The cerebrum handles thinking; the cerebellum coordinates movement; the medulla controls involuntary actions.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>4. Hormones</h3>
+    <p>Hormones are chemical messengers secreted by endocrine glands. They travel through blood and act on target organs.</p>
+    <table>
+      <tr><th>Gland</th><th>Hormone</th><th>Main function</th></tr>
+      <tr><td>Pituitary</td><td>Growth hormone</td><td>Body growth</td></tr>
+      <tr><td>Thyroid</td><td>Thyroxine</td><td>Controls metabolism</td></tr>
+      <tr><td>Pancreas</td><td>Insulin</td><td>Lowers blood sugar</td></tr>
+      <tr><td>Adrenal</td><td>Adrenaline</td><td>Fight-or-flight response</td></tr>
+    </table>
+    <div class="box def"><strong>Diabetes:</strong> A condition in which insulin is not produced in sufficient quantity or does not work properly, causing high blood sugar.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Coordination in Plants</h3>
+    <p>Plants respond to light, gravity, water, and touch through growth movements called tropisms.</p>
+    <ul>
+      <li><strong>Phototropism:</strong> growth toward light.</li>
+      <li><strong>Geotropism:</strong> roots grow downward, shoots upward.</li>
+      <li><strong>Hydrotropism:</strong> roots grow toward water.</li>
+      <li><strong>Thigmotropism:</strong> tendrils coil around support.</li>
+    </ul>
+    <p>Plant hormones include auxin, gibberellin, cytokinin, and abscisic acid.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Neuron carries impulses; reflex arc gives quick responses; cerebrum thinks; cerebellum balances; medulla controls heartbeat and breathing; insulin lowers sugar.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is the functional unit of the nervous system?",a:"Neuron."},
+      {q:"Which part of the brain controls balance?",a:"Cerebellum."},
+      {q:"Which hormone lowers blood sugar?",a:"Insulin."},
+      {q:"What is a reflex action?",a:"A quick automatic response to a stimulus."},
+      {q:"Name one plant hormone.",a:"Auxin."}
+    ],
+    short2:[
+      {q:"What is a synapse?",a:"The junction between two neurons where neurotransmitters carry the signal."},
+      {q:"Why are reflex actions important?",a:"They provide quick protection from harm."},
+      {q:"Differentiate sensory and motor neurons.",a:"Sensory neurons carry impulses to the central nervous system; motor neurons carry impulses away to effectors."},
+      {q:"What is phototropism?",a:"Growth of a plant part toward or away from light."}
+    ],
+    short3:[
+      {q:"Explain the reflex arc with an example.",a:"Receptor detects heat, sensory neuron carries impulse to spinal cord, motor neuron carries response to muscle, hand withdraws."},
+      {q:"Describe the three main parts of the brain and their functions.",a:"Cerebrum: thinking and voluntary action. Cerebellum: balance and coordination. Medulla: involuntary actions like breathing."},
+      {q:"How do hormones differ from nerve impulses?",a:"Hormones are chemical messengers travelling in blood and acting slowly; nerve impulses are electrical and act quickly."}
+    ],
+    long5:[
+      {q:"Explain the structure and function of a neuron.",a:"Dendrites receive impulses, cell body maintains the neuron, axon conducts impulses, myelin insulates, and axon terminals release neurotransmitters."},
+      {q:"Describe the endocrine glands and their hormones.",a:"Pituitary growth hormone, thyroid thyroxine, pancreas insulin, adrenal adrenaline. These regulate growth, metabolism, sugar, and stress responses."}
+    ],
+    competency:[
+      {q:"A person cannot maintain balance while walking. Which brain part may be affected?",a:"The cerebellum, which controls balance and coordination."},
+      {q:"Why does a plant kept near a window bend toward light?",a:"Auxin accumulates on the shaded side, causing greater growth there and bending the shoot toward light."}
+    ],
+    caseBased:[
+      {q:"Case: A student touches a hot pan and immediately pulls back the hand. Name the pathway and the organ that coordinates it.",a:"It is a reflex action through the reflex arc, coordinated by the spinal cord."}
+    ],
+    assertion:[
+      {q:"Assertion: Reflex actions are faster than conscious actions. Reason: They are coordinated by the spinal cord.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: The medulla controls heartbeat. Reason: It is part of the brain.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Hormones act through blood. Reason: They are chemical messengers.",a:"Both are true, and the reason explains the assertion."}
+    ],
+    board:[
+      {q:"Draw and label a neuron.",a:"A neuron has dendrites, cell body, nucleus, axon, myelin sheath, and axon terminals."},
+      {q:"What is the role of the spinal cord in Reflex action?",a:"It acts as the relay centre for reflex arcs."},
+      {q:"Name the hormone secreted by the pancreas and state its function.",a:"Insulin; it lowers blood glucose."}
+    ]
+  },
+  quiz:[
+    {q:"The functional unit of the nervous system is the:",options:["Nephron","Neuron","Alveolus","Villus"],answer:1,explanation:"Neurons carry electrical impulses."},
+    {q:"Dendrites:",options:["Carry impulses toward the cell body","Form myelin","Produce hormones","Store memory"],answer:0,explanation:"Dendrites receive signals."},
+    {q:"The junction between two neurons is called a:",options:["Synapse","Reflex","Nephron","Tendon"],answer:0,explanation:"Neurotransmitters cross the synapse."},
+    {q:"A reflex action is coordinated by the:",options:["Cerebrum","Spinal cord","Cerebellum","Heart"],answer:1,explanation:"The spinal cord coordinates reflex arcs."},
+    {q:"Which part of the brain controls balance?",options:["Cerebrum","Cerebellum","Medulla","Hypothalamus"],answer:1,explanation:"The cerebellum maintains posture and balance."},
+    {q:"Which part controls heartbeat and breathing?",options:["Cerebrum","Cerebellum","Medulla","Spinal cord"],answer:2,explanation:"The medulla oblongata controls involuntary actions."},
+    {q:"Thinking and memory are functions of the:",options:["Cerebrum","Cerebellum","Medulla","Neuron"],answer:0,explanation:"The cerebrum handles thinking and memory."},
+    {q:"Insulin is secreted by the:",options:["Thyroid","Pancreas","Adrenal","Pituitary"],answer:1,explanation:"The pancreas secretes insulin."},
+    {q:"Insulin lowers:",options:["Blood pressure","Blood sugar","Body temperature","Heart rate"],answer:1,explanation:"Insulin helps cells take up glucose."},
+    {q:"Adrenaline prepares the body for:",options:["Sleep","Emergency action","Digestion","Growth"],answer:1,explanation:"It is the fight-or-flight hormone."},
+    {q:"Thyroxine controls:",options:["Metabolism","Balance","Vision","Hearing"],answer:0,explanation:"Thyroxine regulates metabolic rate."},
+    {q:"Growth hormone is secreted by the:",options:["Pituitary","Thyroid","Pancreas","Adrenal"],answer:0,explanation:"The pituitary secretes growth hormone."},
+    {q:"Plant growth toward light is called:",options:["Geotropism","Phototropism","Hydrotropism","Thigmotropism"],answer:1,explanation:"Phototropism is growth in response to light."},
+    {q:"Roots growing downward show:",options:["Positive geotropism","Negative geotropism","Phototropism","Thigmotropism"],answer:0,explanation:"Roots grow toward gravity."},
+    {q:"Auxin is a:",options:["Hormone","Enzyme","Vitamin","Mineral"],answer:0,explanation:"Auxin is a plant growth hormone."}
+  ]
+};
+
+CHAPTER_CONTENT[7] = {
+  title:"How Do Organisms Reproduce?",
+  subtitle:"Asexual and sexual reproduction in plants and humans.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 7 • Biology</div>
+    <h2>How Do Organisms Reproduce?</h2>
+    <p>Reproduction allows organisms to produce new individuals and continue their species.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> asexual reproduction, flower structure, pollination, fertilisation, human male and female reproductive systems, and reproductive health.</div>
+
+  <div class="note-block">
+    <h3>1. Asexual Reproduction</h3>
+    <p>Asexual reproduction involves a single parent and produces genetically similar offspring.</p>
+    <ul>
+      <li><strong>Fission:</strong> parent divides into two or more individuals. Example: Amoeba.</li>
+      <li><strong>Budding:</strong> a bud grows from the parent and detaches. Example: yeast.</li>
+      <li><strong>Fragmentation:</strong> body breaks into pieces that grow into new individuals. Example: Spirogyra.</li>
+      <li><strong>Regeneration:</strong> lost body parts regrow. Example: Planaria.</li>
+      <li><strong>Vegetative propagation:</strong> new plants grow from roots, stems, or leaves. Example: potato, sugarcane.</li>
+      <li><strong>Spore formation:</strong> spores germinate into new individuals. Example: Rhizopus.</li>
+    </ul>
+  </div>
+
+  <div class="note-block">
+    <h3>2. Sexual Reproduction in Flowering Plants</h3>
+    <p>A flower contains male and female reproductive parts. The stamen is the male part and consists of anther and filament. The carpel is the female part and consists of stigma, style, and ovary.</p>
+    <p>The ovary contains ovules. The anther produces pollen grains.</p>
+    <div class="box def"><strong>Pollination:</strong> Transfer of pollen from anther to stigma. It may be self-pollination or cross-pollination.</div>
+    <p>After pollination, a pollen tube grows through the style and carries the male gamete to the ovule. Fertilisation forms a zygote.</p>
+    <p>The ovule becomes the seed, the ovary becomes the fruit, and the zygote develops into the embryo.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 360" role="img" aria-label="Structure of a flower">
+      <rect width="680" height="360" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Structure of a Flower</text>
+      <path d="M340 320 V190" stroke="#15803d" stroke-width="10"/>
+      <path d="M340 280 C280 260 250 270 225 300" stroke="#16a34a" stroke-width="8" fill="none"/>
+      <ellipse cx="285" cy="210" rx="80" ry="42" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <ellipse cx="395" cy="210" rx="80" ry="42" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <ellipse cx="340" cy="180" rx="65" ry="38" fill="#f9a8d4" stroke="#be185d" stroke-width="2"/>
+      <circle cx="340" cy="180" r="18" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="340" y="184" text-anchor="middle" fill="#713f12" font-size="11" font-weight="700">Stigma</text>
+      <path d="M340 198 V250" stroke="#ca8a04" stroke-width="7"/>
+      <text x="365" y="235" fill="#713f12" font-size="12" font-weight="700">Style</text>
+      <ellipse cx="340" cy="280" rx="48" ry="30" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+      <text x="340" y="285" text-anchor="middle" fill="#166534" font-size="11" font-weight="700">Ovary</text>
+      <path d="M250 140 C270 105 300 95 320 115" stroke="#f59e0b" stroke-width="5" fill="none"/>
+      <text x="230" y="100" fill="#92400e" font-size="12" font-weight="700">Anther</text>
+      <path d="M255 145 L310 170" stroke="#f59e0b" stroke-width="3"/>
+      <text x="420" y="100" fill="#92400e" font-size="12" font-weight="700">Filament</text>
+      <text x="120" y="190" fill="#9d174d" font-size="12" font-weight="700">Petal</text>
+      <text x="500" y="260" fill="#166534" font-size="12" font-weight="700">Sepal</text>
+    </svg>
+    <figcaption>Stamen is the male part; carpel is the female part.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>3. Human Male Reproductive System</h3>
+    <p>The male reproductive system includes testes, scrotum, epididymis, vas deferens, seminal vesicles, prostate gland, and penis.</p>
+    <p>Testes produce sperm and the hormone testosterone. Sperm travel through the vas deferens and mix with seminal fluid to form semen.</p>
+    <div class="box def"><strong>Testosterone:</strong> The male sex hormone responsible for male secondary sexual characters.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 280" role="img" aria-label="Simplified human male reproductive system">
+      <rect width="680" height="280" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Male Reproductive System</text>
+      <ellipse cx="260" cy="160" rx="45" ry="32" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="260" y="165" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">Testis</text>
+      <path d="M305 160 C380 160 420 140 500 145" stroke="#0ea5e9" stroke-width="8" fill="none"/>
+      <text x="390" y="130" fill="#075985" font-size="12" font-weight="700">Vas deferens</text>
+      <ellipse cx="510" cy="150" rx="45" ry="28" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="510" y="154" text-anchor="middle" fill="#713f12" font-size="11" font-weight="700">Prostate</text>
+      <path d="M550 150 H615" stroke="#dc2626" stroke-width="12" stroke-linecap="round"/>
+      <text x="590" y="185" fill="#991b1b" font-size="12" font-weight="700">Penis</text>
+      <path d="M230 190 C210 220 215 240 240 250" stroke="#64748b" stroke-width="3" fill="none"/>
+      <text x="150" y="235" fill="#475569" font-size="12" font-weight="700">Scrotum</text>
+    </svg>
+    <figcaption>Testes produce sperm; semen is carried through the urethra.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>4. Human Female Reproductive System</h3>
+    <p>The female reproductive system includes ovaries, fallopian tubes, uterus, cervix, and vagina.</p>
+    <p>Ovaries produce eggs and the hormones oestrogen and progesterone. Fertilisation usually occurs in the fallopian tube.</p>
+    <p>The fertilised egg implants in the uterus and develops into an embryo, then a foetus. The placenta provides nutrition and oxygen to the foetus.</p>
+    <div class="box special"><strong>Menstruation:</strong> The breakdown and shedding of the uterine lining when fertilisation does not occur.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Simplified human female reproductive system">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Female Reproductive System</text>
+      <ellipse cx="210" cy="140" rx="36" ry="25" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <text x="210" y="145" text-anchor="middle" fill="#831843" font-size="11" font-weight="700">Ovary</text>
+      <ellipse cx="470" cy="140" rx="36" ry="25" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+      <text x="470" y="145" text-anchor="middle" fill="#831843" font-size="11" font-weight="700">Ovary</text>
+      <path d="M245 140 C300 120 330 110 340 150" stroke="#be185d" stroke-width="6" fill="none"/>
+      <path d="M435 140 C380 120 350 110 340 150" stroke="#be185d" stroke-width="6" fill="none"/>
+      <text x="340" y="100" text-anchor="middle" fill="#831843" font-size="12" font-weight="700">Fallopian tubes</text>
+      <path d="M300 175 C300 230 380 230 380 175 C380 150 300 150 300 175 Z" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+      <text x="340" y="200" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Uterus</text>
+      <path d="M340 230 V285" stroke="#dc2626" stroke-width="10"/>
+      <text x="390" y="270" fill="#7f1d1d" font-size="12" font-weight="700">Vagina</text>
+    </svg>
+    <figcaption>Fertilisation occurs in the fallopian tube; the embryo develops in the uterus.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>5. Reproductive Health</h3>
+    <p>Reproductive health means physical, mental, and social well-being related to reproduction.</p>
+    <ul>
+      <li>Personal hygiene prevents infections.</li>
+      <li>Balanced diet and exercise support reproductive health.</li>
+      <li>Avoiding tobacco, alcohol, and drugs protects gametes and the foetus.</li>
+      <li>Adolescents should seek correct information and medical guidance.</li>
+    </ul>
+    <div class="box imp"><strong>Important:</strong> Reproductive health topics should be discussed respectfully and with scientifically accurate information.</div>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Asexual reproduction uses one parent. Flowers contain stamen and carpel. Pollination precedes fertilisation. Ovaries produce eggs; testes produce sperm.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"Name the male reproductive part of a flower.",a:"Stamen."},
+      {q:"Where does fertilisation occur in humans?",a:"Usually in the fallopian tube."},
+      {q:"What is pollination?",a:"Transfer of pollen from anther to stigma."},
+      {q:"Which hormone is produced by the testes?",a:"Testosterone."},
+      {q:"What is vegetative propagation?",a:"Asexual reproduction using roots, stems, or leaves."}
+    ],
+    short2:[
+      {q:"Differentiate self-pollination and cross-pollination.",a:"Self-pollination occurs within the same flower or plant; cross-pollination occurs between different plants."},
+      {q:"What happens to the ovule and ovary after fertilisation?",a:"The ovule becomes the seed and the ovary becomes the fruit."},
+      {q:"Why is reproduction important?",a:"It ensures continuity of the species and introduces variation in sexual reproduction."},
+      {q:"Name two methods of asexual reproduction in plants.",a:"Vegetative propagation and spore formation."}
+    ],
+    short3:[
+      {q:"Describe the structure of a flower.",a:"A flower has sepals, petals, stamens, and carpels. Stamens produce pollen; carpels contain ovules."},
+      {q:"Explain the male reproductive system.",a:"Testes produce sperm and testosterone. Sperm travel through the vas deferens, mix with seminal fluid, and exit through the penis."},
+      {q:"Explain the female reproductive system.",a:"Ovaries produce eggs; fallopian tubes carry eggs; the uterus supports the embryo; the vagina is the birth canal."}
+    ],
+    long5:[
+      {q:"Explain reproduction in flowering plants from pollination to seed formation.",a:"Pollination transfers pollen to stigma. A pollen tube grows to the ovule. Fertilisation forms a zygote. The ovule becomes the seed and the ovary becomes the fruit."},
+      {q:"Describe the human male and female reproductive systems.",a:"Male: testes, vas deferens, glands, penis. Female: ovaries, fallopian tubes, uterus, cervix, vagina. Both produce gametes and sex hormones."}
+    ],
+    competency:[
+      {q:"A farmer wants to grow many identical potato plants quickly. Suggest a method.",a:"Vegetative propagation using potato tubers produces genetically similar plants quickly."},
+      {q:"Why is cross-pollination beneficial?",a:"It introduces genetic variation, which can improve disease resistance and adaptation."}
+    ],
+    caseBased:[
+      {q:"Case: A flower's anthers are removed before it opens. Will fertilisation occur? Explain.",a:"Fertilisation may not occur naturally because pollen is removed. Pollen from another flower would be needed for cross-pollination."}
+    ],
+    assertion:[
+      {q:"Assertion: Asexual reproduction produces genetically similar offspring. Reason: Only one parent is involved.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: The ovary becomes the fruit. Reason: The ovule becomes the seed.",a:"Both are true, but the reason does not directly explain the assertion."},
+      {q:"Assertion: Fertilisation occurs in the uterus. Reason: The uterus supports the embryo.",a:"Assertion is false; fertilisation usually occurs in the fallopian tube."}
+    ],
+    board:[
+      {q:"Draw a labelled diagram of a flower.",a:"Include sepal, petal, stamen (anther and filament), and carpel (stigma, style, ovary)."},
+      {q:"What is the placenta? State its function.",a:"It is the connection between the foetus and mother, providing oxygen and nutrients."},
+      {q:"List three methods of asexual reproduction.",a:"Fission, budding, and vegetative propagation."}
+    ]
+  },
+  quiz:[
+    {q:"Asexual reproduction involves:",options:["One parent","Two parents","Three parents","No parent"],answer:0,explanation:"A single parent produces offspring."},
+    {q:"Amoeba reproduces by:",options:["Budding","Fission","Fragmentation","Spore formation"],answer:1,explanation:"Amoeba divides into two by binary fission."},
+    {q:"Yeast reproduces by:",options:["Budding","Fission","Regeneration","Vegetative propagation"],answer:0,explanation:"Yeast forms buds."},
+    {q:"The male part of a flower is the:",options:["Carpel","Stamen","Ovary","Stigma"],answer:1,explanation:"Stamen contains anther and filament."},
+    {q:"Pollen grains are produced in the:",options:["Ovary","Anther","Stigma","Style"],answer:1,explanation:"The anther produces pollen."},
+    {q:"Transfer of pollen to stigma is called:",options:["Fertilisation","Pollination","Germination","Dispersal"],answer:1,explanation:"Pollination precedes fertilisation."},
+    {q:"After fertilisation, the ovule becomes the:",options:["Fruit","Seed","Flower","Leaf"],answer:1,explanation:"The ovule becomes the seed."},
+    {q:"The ovary after fertilisation becomes the:",options:["Seed","Fruit","Root","Stem"],answer:1,explanation:"The ovary develops into fruit."},
+    {q:"Human sperm are produced in the:",options:["Ovaries","Testes","Uterus","Prostate"],answer:1,explanation:"Testes produce sperm and testosterone."},
+    {q:"Human eggs are produced in the:",options:["Ovaries","Testes","Uterus","Fallopian tube"],answer:0,explanation:"Ovaries produce eggs."},
+    {q:"Fertilisation in humans usually occurs in the:",options:["Uterus","Vagina","Fallopian tube","Ovary"],answer:2,explanation:"The sperm meets the egg in the fallopian tube."},
+    {q:"The embryo develops in the:",options:["Ovary","Uterus","Vagina","Cervix"],answer:1,explanation:"The uterus supports the developing embryo."},
+    {q:"The placenta provides the foetus with:",options:["Only water","Oxygen and nutrients","Only hormones","Only antibodies"],answer:1,explanation:"The placenta exchanges oxygen, nutrients, and waste."},
+    {q:"Vegetative propagation in potato uses:",options:["Seeds","Tubers","Spores","Flowers"],answer:1,explanation:"Potato tubers have buds that grow into new plants."},
+    {q:"Which is a female sex hormone?",options:["Testosterone","Insulin","Oestrogen","Adrenaline"],answer:2,explanation:"Oestrogen is produced by the ovaries."}
+  ]
+};
+
+CHAPTER_CONTENT[8] = {
+  title:"Heredity",
+  subtitle:"How traits pass from parents to offspring.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 8 • Biology</div>
+    <h2>Heredity</h2>
+    <p>Heredity is the transmission of characters from parents to offspring. Variation makes individuals slightly different from one another.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> Mendel's experiments, monohybrid and dihybrid crosses, dominant and recessive traits, genotype, phenotype, and sex determination.</div>
+
+  <div class="note-block">
+    <h3>1. Heredity and Variation</h3>
+    <p><strong>Heredity</strong> is the passing of traits from parents to children. <strong>Variation</strong> is the difference in traits among individuals of the same species.</p>
+    <p>Variations may arise during reproduction, crossing over, or mutation. They are important for evolution and survival.</p>
+    <div class="box def"><strong>Gene:</strong> A segment of DNA that controls a particular trait.</div>
+    <div class="box def"><strong>Allele:</strong> Different forms of the same gene, such as tall and dwarf in pea plants.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>2. Mendel's Experiments</h3>
+    <p>Gregor Mendel studied pea plants and discovered the basic laws of inheritance.</p>
+    <p>He crossed pure tall pea plants with pure dwarf pea plants. All plants in the first filial generation, F₁, were tall. This showed that tallness was <strong>dominant</strong> and dwarfness was <strong>recessive</strong>.</p>
+    <p>When F₁ plants were self-pollinated, the F₂ generation had both tall and dwarf plants in a ratio of about 3:1.</p>
+    <div class="box special"><strong>Dominant trait:</strong> The trait that appears in the F₁ generation. <strong>Recessive trait:</strong> The trait that remains hidden in F₁ but reappears in F₂.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 330" role="img" aria-label="Monohybrid cross between tall and dwarf pea plants">
+      <rect width="680" height="330" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Monohybrid Cross — Tall × Dwarf</text>
+      <rect x="80" y="65" width="160" height="52" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+      <text x="160" y="88" text-anchor="middle" fill="#166534" font-size="14" font-weight="700">Pure tall</text>
+      <text x="160" y="106" text-anchor="middle" fill="#166534" font-size="13">TT</text>
+      <rect x="440" y="65" width="160" height="52" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+      <text x="520" y="88" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">Pure dwarf</text>
+      <text x="520" y="106" text-anchor="middle" fill="#92400e" font-size="13">tt</text>
+      <path d="M240 91 H440" stroke="#64748b" stroke-width="4" marker-end="url(#arrow5)"/>
+      <defs><marker id="arrow5" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+      <rect x="230" y="145" width="220" height="55" rx="14" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="340" y="168" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="700">F₁ generation</text>
+      <text x="340" y="187" text-anchor="middle" fill="#1e3a8a" font-size="13">All Tt — tall</text>
+      <path d="M340 200 V230" stroke="#64748b" stroke-width="4"/>
+      <rect x="160" y="230" width="360" height="68" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+      <text x="340" y="255" text-anchor="middle" fill="#831843" font-size="14" font-weight="700">F₂ generation</text>
+      <text x="340" y="278" text-anchor="middle" fill="#831843" font-size="13">TT : Tt : Tt : tt</text>
+      <text x="340" y="296" text-anchor="middle" fill="#831843" font-size="12">Tall : Dwarf = 3 : 1</text>
+    </svg>
+    <figcaption>Tallness is dominant; dwarfness reappears in the F₂ generation.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>3. Genotype and Phenotype</h3>
+    <p><strong>Genotype</strong> is the genetic makeup, such as TT, Tt, or tt. <strong>Phenotype</strong> is the observable trait, such as tall or dwarf.</p>
+    <p>TT and Tt both look tall, but TT is homozygous and Tt is heterozygous.</p>
+    <div class="box imp"><strong>Common mistake:</strong> A dominant allele does not mean it is more common. It means it is expressed when present.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Dihybrid Cross</h3>
+    <p>A dihybrid cross studies two traits at once, such as seed shape and seed colour.</p>
+    <p>Mendel crossed round-yellow seeds with wrinkled-green seeds. The F₂ generation showed four phenotypes in a ratio of about 9:3:3:1.</p>
+    <p>This showed that traits are inherited independently of one another.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Sex Determination</h3>
+    <p>Human beings have 23 pairs of chromosomes. One pair determines sex: XX in females and XY in males.</p>
+    <p>The mother always contributes an X chromosome. The father contributes either X or Y. Therefore, the father determines the sex of the child.</p>
+    <div class="formula">XX → female &nbsp;&nbsp; XY → male</div>
+    <div class="box special"><strong>Important:</strong> Social stereotypes about the mother being responsible for the child's sex are scientifically incorrect.</div>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Dominant traits appear in F₁; recessive traits reappear in F₂. Monohybrid ratio is 3:1. Dihybrid ratio is 9:3:3:1. Father determines the sex of the child.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is heredity?",a:"Transmission of traits from parents to offspring."},
+      {q:"Who is known as the father of genetics?",a:"Gregor Mendel."},
+      {q:"What is an allele?",a:"Different forms of the same gene."},
+      {q:"What is the phenotypic ratio of a monohybrid cross?",a:"3:1."},
+      {q:"Which chromosomes determine male sex in humans?",a:"XY."}
+    ],
+    short2:[
+      {q:"Differentiate genotype and phenotype.",a:"Genotype is genetic makeup; phenotype is the observable trait."},
+      {q:"Why did Mendel choose pea plants?",a:"They grow quickly, have clear contrasting traits, and can be self-pollinated."},
+      {q:"What is a dominant trait?",a:"A trait that is expressed when its allele is present."},
+      {q:"What is the significance of variation?",a:"Variation helps populations adapt and survive environmental changes."}
+    ],
+    short3:[
+      {q:"Explain a monohybrid cross with a Punnett square.",a:"TT × tt gives all Tt in F₁. Selfing Tt × Tt gives TT:Tt:tt = 1:2:1 and tall:dwarf = 3:1."},
+      {q:"How is sex determined in humans?",a:"Females are XX and males XY. The father contributes X or Y, so the father determines the child's sex."},
+      {q:"State Mendel's law of independent assortment.",a:"Two different traits are inherited independently of each other during gamete formation."}
+    ],
+    long5:[
+      {q:"Describe Mendel's monohybrid experiment and its results.",a:"Pure tall × pure dwarf gave all tall F₁. Selfing F₁ gave tall and dwarf in 3:1 ratio. This established dominance and segregation."},
+      {q:"Explain heredity, variation, and their importance.",a:"Heredity transmits traits; variation creates differences. Together they maintain species characters and drive evolution."}
+    ],
+    competency:[
+      {q:"A tall plant is crossed with a dwarf plant and all offspring are tall. What is the likely genotype of the tall parent?",a:"TT, because all offspring are tall and no dwarf trait appears."},
+      {q:"Two tall pea plants produce some dwarf offspring. Explain.",a:"Both parents must be heterozygous Tt. Each can pass t, giving tt dwarf offspring."}
+    ],
+    caseBased:[
+      {q:"Case: A couple has a daughter. Which sex chromosome came from the father?",a:"The father contributed an X chromosome; the mother contributed X, giving XX."}
+    ],
+    assertion:[
+      {q:"Assertion: The father determines the sex of the child. Reason: The father can contribute X or Y.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Recessive traits disappear completely in F₁. Reason: They are not expressed but remain present.",a:"Assertion is false; recessive traits are hidden but reappear in F₂."},
+      {q:"Assertion: Variation is important for evolution. Reason: It provides differences on which natural selection can act.",a:"Both are true, and the reason explains the assertion."}
+    ],
+    board:[
+      {q:"Draw a Punnett square for Tt × Tt.",a:"The square gives TT, Tt, Tt, tt — 3 tall : 1 dwarf."},
+      {q:"Why did Mendel's F₁ generation show only tall plants?",a:"Tallness is dominant over dwarfness."},
+      {q:"What is the dihybrid ratio?",a:"9:3:3:1."}
+    ]
+  },
+  quiz:[
+    {q:"Heredity is the transmission of:",options:["Diseases only","Traits from parents","Food habits","Learning"],answer:1,explanation:"Heredity passes genetic traits to offspring."},
+    {q:"Mendel worked with:",options:["Pea plants","Fruit flies","Maize","Rice"],answer:0,explanation:"Mendel used pea plants for inheritance experiments."},
+    {q:"Different forms of a gene are called:",options:["Chromosomes","Alleles","Nuclei","Traits"],answer:1,explanation:"Alleles are alternative forms of a gene."},
+    {q:"A dominant allele is one that:",options:["Is always recessive","Is expressed when present","Never appears","Only appears in males"],answer:1,explanation:"Dominant alleles are expressed in the phenotype."},
+    {q:"The F₁ of TT × tt is:",options:["TT","Tt","tt","T"],answer:1,explanation:"Each parent contributes one allele, giving Tt."},
+    {q:"The F₂ phenotypic ratio of a monohybrid cross is:",options:["1:1","3:1","9:3:3:1","1:2:1"],answer:1,explanation:"Tall to dwarf is 3:1."},
+    {q:"The genotypic ratio of Tt × Tt is:",options:["3:1","1:2:1","9:3:3:1","1:1"],answer:1,explanation:"TT:Tt:tt = 1:2:1."},
+    {q:"A tall plant with genotype Tt is:",options:["Homozygous","Heterozygous","Dwarf","Pure"],answer:1,explanation:"Tt has two different alleles."},
+    {q:"The observable trait of an organism is its:",options:["Genotype","Phenotype","Karyotype","Allele"],answer:1,explanation:"Phenotype is the visible characteristic."},
+    {q:"The dihybrid ratio is:",options:["3:1","1:2:1","9:3:3:1","1:1"],answer:2,explanation:"Two traits give four phenotypes in 9:3:3:1."},
+    {q:"Human females have:",options:["XX","XY","YY","XO"],answer:0,explanation:"Females have two X chromosomes."},
+    {q:"Human males have:",options:["XX","XY","YY","XO"],answer:1,explanation:"Males have one X and one Y chromosome."},
+    {q:"The sex of a child is determined by:",options:["Mother","Father","Both equally","Environment"],answer:1,explanation:"The father contributes X or Y."},
+    {q:"Variation is important for:",options:["Evolution","Digestion","Respiration","Excretion"],answer:0,explanation:"Variation provides raw material for natural selection."},
+    {q:"A recessive trait appears when the organism has:",options:["One dominant allele","Two recessive alleles","Two dominant alleles","No alleles"],answer:1,explanation:"Recessive traits are expressed only in homozygous recessive condition."}
+  ]
+};
+</script>
