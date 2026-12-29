@@ -4010,3 +4010,738 @@ CHAPTER_CONTENT[8] = {
   ]
 };
 </script>
+<script>
+/* ============================================================
+   PART 4 — CHAPTERS 9, 10, 11, 12 AND 13
+   Paste after CHAPTER_CONTENT[8] = { ... };
+   ============================================================ */
+
+CHAPTER_CONTENT[9] = {
+  title:"Light — Reflection and Refraction",
+  subtitle:"Mirrors, lenses, ray diagrams, and the bending of light.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 9 • Physics</div>
+    <h2>Light — Reflection and Refraction</h2>
+    <p>Light travels in straight lines, reflects from surfaces, and bends when it passes from one medium to another.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> laws of reflection, mirror formula, lens formula, magnification, refractive index, and ray diagrams.</div>
+
+  <div class="note-block">
+    <h3>1. Reflection of Light</h3>
+    <p>Reflection is the bouncing back of light from a surface. The incident ray, reflected ray, and normal all lie in the same plane.</p>
+    <div class="formula">Angle of incidence = Angle of reflection</div>
+    <p>A plane mirror forms a virtual, erect image of the same size, at the same distance behind the mirror.</p>
+    <p>Spherical mirrors are of two types: concave mirrors curve inward and can form real or virtual images; convex mirrors curve outward and always form virtual, erect, diminished images.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Reflection of light from a plane mirror">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Reflection from a Plane Mirror</text>
+      <rect x="310" y="70" width="14" height="180" fill="#94a3b8"/>
+      <line x1="150" y1="190" x2="310" y2="120" stroke="#dc2626" stroke-width="4" marker-end="url(#a9)"/>
+      <text x="190" y="140" fill="#991b1b" font-size="13" font-weight="700">Incident ray</text>
+      <line x1="310" y1="120" x2="470" y2="55" stroke="#2563eb" stroke-width="4" marker-end="url(#a9)"/>
+      <text x="390" y="75" fill="#1e3a8a" font-size="13" font-weight="700">Reflected ray</text>
+      <line x1="310" y1="120" x2="470" y2="120" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>
+      <text x="390" y="112" fill="#475569" font-size="12">Normal</text>
+      <text x="285" y="150" fill="#0f766e" font-size="13" font-weight="700">i</text>
+      <text x="325" y="100" fill="#0f766e" font-size="13" font-weight="700">r</text>
+      <defs><marker id="a9" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+    </svg>
+    <figcaption>The angle of incidence equals the angle of reflection.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Ray Diagram Rules for Spherical Mirrors</h3>
+    <ul>
+      <li>A ray parallel to the principal axis passes through the focus after reflection.</li>
+      <li>A ray through the focus becomes parallel to the principal axis after reflection.</li>
+      <li>A ray through the centre of curvature reflects back along the same path.</li>
+      <li>A ray striking the pole reflects at an equal angle.</li>
+    </ul>
+    <div class="box imp"><strong>Sign convention:</strong> Distances measured in the direction of incident light are positive; opposite distances are negative. Heights above the principal axis are positive.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>3. Mirror Formula and Magnification</h3>
+    <div class="formula">1/f = 1/v + 1/u</div>
+    <p>Here f is focal length, v is image distance, and u is object distance. For a concave mirror, f is negative; for a convex mirror, f is positive.</p>
+    <div class="formula">m = -v/u = hᵢ/hₒ</div>
+    <p>A negative magnification means a real inverted image. A positive magnification means a virtual erect image.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Refraction of Light</h3>
+    <p>Refraction is the bending of light when it travels from one transparent medium to another because its speed changes.</p>
+    <p>When light goes from air to glass, it bends toward the normal. When it goes from glass to air, it bends away from the normal.</p>
+    <div class="formula">n = c/v</div>
+    <p>n is refractive index, c is speed of light in vacuum, and v is speed in the medium. A higher refractive index means light travels slower in that medium.</p>
+    <div class="formula">n₁ sin i = n₂ sin r</div>
+    <p>This is Snell's law.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Refraction of light from air into glass">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="28" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Refraction from Air to Glass</text>
+      <rect x="40" y="150" width="600" height="110" fill="#dbeafe"/>
+      <line x1="40" y1="150" x2="640" y2="150" stroke="#1e3a8a" stroke-width="2"/>
+      <text x="90" y="140" fill="#334155" font-size="14" font-weight="700">Air (rarer)</text>
+      <text x="90" y="190" fill="#1e3a8a" font-size="14" font-weight="700">Glass (denser)</text>
+      <line x1="340" y1="40" x2="340" y2="260" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>
+      <line x1="230" y1="60" x2="340" y2="150" stroke="#dc2626" stroke-width="4" marker-end="url(#a10)"/>
+      <text x="220" y="72" fill="#991b1b" font-size="13" font-weight="700">Incident ray</text>
+      <line x1="340" y1="150" x2="410" y2="245" stroke="#dc2626" stroke-width="4" marker-end="url(#a10)"/>
+      <text x="415" y="235" fill="#991b1b" font-size="13" font-weight="700">Refracted ray</text>
+      <text x="325" y="115" fill="#0f766e" font-size="13" font-weight="700">i</text>
+      <text x="348" y="180" fill="#0f766e" font-size="13" font-weight="700">r</text>
+      <text x="460" y="110" fill="#334155" font-size="12">Light bends toward normal</text>
+      <defs><marker id="a10" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+    </svg>
+    <figcaption>Light slows down in glass and bends toward the normal.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>5. Lenses and Lens Formula</h3>
+    <p>A convex lens is thicker in the middle and converges light. A concave lens is thinner in the middle and diverges light.</p>
+    <div class="formula">1/f = 1/v - 1/u</div>
+    <div class="formula">m = v/u</div>
+    <p>Power of a lens is the reciprocal of focal length in metres.</p>
+    <div class="formula">P = 1/f (in metres), unit: dioptre (D)</div>
+    <div class="box tip"><strong>Power:</strong> Convex lens has positive power; concave lens has negative power.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>6. Solved Numerical Problems</h3>
+    <p><strong>Example 1:</strong> An object is placed 30 cm from a concave mirror of focal length 15 cm. Find the image distance.</p>
+    <p>Using 1/f = 1/v + 1/u: 1/(-15) = 1/v + 1/(-30). So 1/v = -1/15 + 1/30 = -1/30. Therefore v = -30 cm.</p>
+    <p>The image is formed 30 cm in front of the mirror, real and inverted.</p>
+
+    <p><strong>Example 2:</strong> A convex lens has focal length 20 cm. An object is placed 30 cm away. Find v.</p>
+    <p>1/f = 1/v - 1/u → 1/20 = 1/v - 1/(-30). Thus 1/v = 1/20 - 1/30 = 1/60. So v = 60 cm.</p>
+
+    <p><strong>Example 3:</strong> Find the power of a convex lens of focal length 50 cm.</p>
+    <p>f = 0.50 m, so P = 1/0.50 = +2.0 D.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Mirror: 1/f = 1/v + 1/u. Lens: 1/f = 1/v - 1/u. Magnification mirror: m = -v/u. Lens: m = v/u. Power: P = 1/f in metres.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"State the law of reflection.",a:"Angle of incidence equals angle of reflection."},
+      {q:"What is refraction?",a:"Bending of light when it passes from one medium to another."},
+      {q:"What is the SI unit of power of a lens?",a:"Dioptre (D)."},
+      {q:"Which mirror always forms a virtual erect image?",a:"Convex mirror."},
+      {q:"Write the mirror formula.",a:"1/f = 1/v + 1/u."}
+    ],
+    short2:[
+      {q:"Why does a pencil appear bent in water?",a:"Light from the pencil refracts at the water-air boundary, making it appear displaced."},
+      {q:"Define refractive index.",a:"The ratio of the speed of light in vacuum to its speed in a medium."},
+      {q:"Why is a convex mirror used as a rear-view mirror?",a:"It gives a wider field of view and always forms an erect, diminished image."},
+      {q:"What is magnification?",a:"The ratio of image height to object height."}
+    ],
+    short3:[
+      {q:"State the rules for drawing ray diagrams for a concave mirror.",a:"A parallel ray passes through focus; a focal ray becomes parallel; a centre-of-curvature ray reflects back; a pole ray reflects at equal angle."},
+      {q:"Derive the relation between focal length and radius of curvature.",a:"For a spherical mirror, f = R/2, where R is the radius of curvature."},
+      {q:"Explain why light bends when it enters glass.",a:"Its speed changes, causing refraction according to Snell's law."}
+    ],
+    long5:[
+      {q:"Explain reflection by spherical mirrors with ray diagrams.",a:"Concave mirrors converge light and can form real or virtual images. Convex mirrors diverge light and form virtual, erect, diminished images."},
+      {q:"State the mirror formula and solve a numerical.",a:"1/f = 1/v + 1/u. For u = -20 cm and f = -10 cm, v = -20 cm, giving a real inverted image at the same distance."}
+    ],
+    competency:[
+      {q:"A concave mirror forms a real image of the same size as the object. Where is the object?",a:"At the centre of curvature, because the image is formed at the centre of curvature and is real, inverted, and same size."},
+      {q:"Why does a convex lens converge light?",a:"It is thicker at the centre and bends rays toward the principal axis."}
+    ],
+    caseBased:[
+      {q:"Case: A student uses a concave mirror to focus sunlight on paper. Explain why the paper burns.",a:"The mirror converges parallel sunlight at the focus, concentrating energy and raising the temperature."}
+    ],
+    assertion:[
+      {q:"Assertion: A convex mirror always forms a virtual image. Reason: It diverges light.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Refractive index has no unit. Reason: It is a ratio of two speeds.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: A concave lens has positive power. Reason: It converges light.",a:"Both assertion and reason are false."}
+    ],
+    board:[
+      {q:"Write the lens formula and magnification formula.",a:"1/f = 1/v - 1/u and m = v/u."},
+      {q:"Why is the refractive index of glass greater than that of water?",a:"Light travels slower in glass than in water, so the ratio c/v is greater."},
+      {q:"Define principal focus.",a:"The point on the principal axis where rays parallel to the axis converge or appear to diverge after reflection or refraction."}
+    ]
+  },
+  quiz:[
+    {q:"The angle of incidence is equal to the:",options:["Angle of refraction","Angle of reflection","Critical angle","Focal angle"],answer:1,explanation:"This is the law of reflection."},
+    {q:"A concave mirror can form:",options:["Only virtual images","Only real images","Real or virtual images","No image"],answer:2,explanation:"Depending on object position, concave mirrors form real or virtual images."},
+    {q:"A convex mirror always forms a:",options:["Real inverted image","Virtual erect image","Real erect image","Virtual inverted image"],answer:1,explanation:"Convex mirrors always give virtual, erect, diminished images."},
+    {q:"The mirror formula is:",options:["1/f = 1/v + 1/u","1/f = 1/v - 1/u","f = uv","m = -u/v"],answer:0,explanation:"This is the standard mirror formula."},
+    {q:"Magnification for a mirror is:",options:["m = v/u","m = -v/u","m = uv","m = f/u"],answer:1,explanation:"m = -v/u = hᵢ/hₒ."},
+    {q:"Refraction occurs because light:",options:["Changes speed","Stops","Reflects","Scatters"],answer:0,explanation:"A change in speed at a boundary causes bending."},
+    {q:"When light goes from air to glass, it bends:",options:["Away from normal","Toward normal","Not at all","Backward"],answer:1,explanation:"Glass is denser, so light slows and bends toward the normal."},
+    {q:"Refractive index is:",options:["c/v","v/c","cv","c + v"],answer:0,explanation:"n = speed in vacuum / speed in medium."},
+    {q:"Snell's law is:",options:["n₁ sin i = n₂ sin r","n₁ cos i = n₂ cos r","i = r","n = c/v"],answer:0,explanation:"This relates angles and refractive indices."},
+    {q:"A convex lens is:",options:["Diverging","Converging","Plane","Concave"],answer:1,explanation:"A convex lens converges parallel rays."},
+    {q:"The lens formula is:",options:["1/f = 1/v + 1/u","1/f = 1/v - 1/u","f = uv","m = -v/u"],answer:1,explanation:"This is the thin lens formula."},
+    {q:"Power of a lens is measured in:",options:["Metre","Dioptre","Newton","Joule"],answer:1,explanation:"The SI unit of lens power is the dioptre."},
+    {q:"A concave lens has:",options:["Positive power","Negative power","Zero power","Infinite power"],answer:1,explanation:"It diverges light, so its power is negative."},
+    {q:"If f = 50 cm, power is:",options:["+2 D","-2 D","+0.5 D","+5 D"],answer:0,explanation:"P = 1/0.5 = +2 D."},
+    {q:"A real inverted image has magnification:",options:["Positive","Negative","Zero","Infinite"],answer:1,explanation:"Real inverted images have negative magnification."}
+  ]
+};
+
+CHAPTER_CONTENT[10] = {
+  title:"The Human Eye and the Colourful World",
+  subtitle:"How we see, why vision defects occur, and why the sky is blue.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 10 • Physics</div>
+    <h2>The Human Eye and the Colourful World</h2>
+    <p>The eye is a natural optical instrument. Light enters through the cornea, is focused by the lens, and forms an image on the retina.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> parts of the eye, accommodation, myopia, hypermetropia, presbyopia, dispersion, scattering, and rainbow formation.</div>
+
+  <div class="note-block">
+    <h3>1. Structure of the Human Eye</h3>
+    <p>The cornea is the transparent front covering. The iris controls the size of the pupil. The lens focuses light on the retina.</p>
+    <p>The retina contains rods and cones. Rods detect dim light; cones detect colour. The optic nerve carries signals to the brain.</p>
+    <div class="box def"><strong>Accommodation:</strong> The ability of the eye lens to change its focal length to focus on near and distant objects.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Structure of the human eye">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="28" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Human Eye</text>
+      <ellipse cx="360" cy="155" rx="150" ry="90" fill="#fef3c7" stroke="#ca8a04" stroke-width="3"/>
+      <path d="M220 155 C190 115 195 85 225 80" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+      <text x="150" y="75" fill="#1e3a8a" font-size="12" font-weight="700">Cornea</text>
+      <ellipse cx="265" cy="155" rx="22" ry="38" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+      <text x="240" y="220" fill="#1e3a8a" font-size="12" font-weight="700">Lens</text>
+      <circle cx="220" cy="125" r="14" fill="#78350f"/>
+      <text x="175" y="115" fill="#78350f" font-size="12" font-weight="700">Iris</text>
+      <circle cx="220" cy="155" r="9" fill="#111827"/>
+      <text x="185" y="180" fill="#111827" font-size="12" font-weight="700">Pupil</text>
+      <path d="M420 95 C470 115 480 195 420 215" stroke="#dc2626" stroke-width="8" fill="none"/>
+      <text x="470" y="240" fill="#991b1b" font-size="12" font-weight="700">Retina</text>
+      <path d="M470 170 C520 170 540 180 570 190" stroke="#7e22ce" stroke-width="5" fill="none"/>
+      <text x="520" y="215" fill="#581c87" font-size="12" font-weight="700">Optic nerve</text>
+    </svg>
+    <figcaption>The cornea and lens focus light onto the retina.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Defects of Vision</h3>
+    <p><strong>Myopia:</strong> Near-sightedness. Distant objects appear blurred. The image forms in front of the retina. It is corrected by a concave lens.</p>
+    <p><strong>Hypermetropia:</strong> Far-sightedness. Near objects appear blurred. The image forms behind the retina. It is corrected by a convex lens.</p>
+    <p><strong>Presbyopia:</strong> Age-related loss of near vision due to reduced flexibility of the lens. It is corrected by bifocal lenses.</p>
+    <div class="box special"><strong>Cataract:</strong> Clouding of the lens, treated by surgery and lens replacement.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>3. Dispersion of Light</h3>
+    <p>White light splits into its component colours when it passes through a prism. This is called dispersion.</p>
+    <p>The colours in order are violet, indigo, blue, green, yellow, orange, and red. Violet bends the most and red the least.</p>
+    <div class="box def"><strong>Spectrum:</strong> The band of colours obtained when white light is dispersed.</div>
+    <p>A rainbow forms when sunlight is dispersed by water droplets and then internally reflected.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Scattering of Light</h3>
+    <p>Light is scattered by tiny particles. Blue light is scattered more strongly than red because of its shorter wavelength.</p>
+    <p>This explains why the sky appears blue. At sunrise and sunset, sunlight travels through more atmosphere, so blue light is scattered away and red-orange light reaches us.</p>
+    <div class="box imp"><strong>Tyndall effect:</strong> Scattering of light by colloidal particles, making the beam visible.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Atmospheric Refraction</h3>
+    <p>Light bends as it passes through air layers of different densities. This causes twinkling of stars and the apparent flattening of the Sun at sunrise and sunset.</p>
+    <p>Advancing sunrise and delayed sunset are also due to atmospheric refraction.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Myopia → concave lens. Hypermetropia → convex lens. Presbyopia → bifocal. Blue sky → scattering. Rainbow → dispersion and internal reflection.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"Which part of the eye controls the amount of light entering?",a:"Iris."},
+      {q:"What is accommodation?",a:"The ability of the eye lens to change focal length."},
+      {q:"Which lens corrects myopia?",a:"Concave lens."},
+      {q:"What is dispersion?",a:"Splitting of white light into its component colours."},
+      {q:"Why is the sky blue?",a:"Blue light is scattered more strongly by air molecules."}
+    ],
+    short2:[
+      {q:"Differentiate rods and cones.",a:"Rods detect dim light; cones detect colour."},
+      {q:"Why does the Sun appear reddish at sunset?",a:"Blue light is scattered away over a longer path, leaving red-orange light."},
+      {q:"What is the Tyndall effect?",a:"Scattering of light by colloidal particles."},
+      {q:"Why is a convex lens used for hypermetropia?",a:"It converges light and shifts the image forward onto the retina."}
+    ],
+    short3:[
+      {q:"Explain myopia and its correction.",a:"Distant objects are blurred because the image forms in front of the retina. A concave lens diverges light to correct it."},
+      {q:"Explain dispersion with a prism.",a:"Different colours bend by different amounts, so white light splits into a spectrum."},
+      {q:"Why does a rainbow form after rain?",a:"Water droplets disperse sunlight and internally reflect it, producing a spectrum."}
+    ],
+    long5:[
+      {q:"Describe the structure and function of the human eye.",a:"Cornea refracts light; iris controls pupil; lens focuses; retina detects light; optic nerve sends signals to the brain."},
+      {q:"Explain the defects of vision and their corrections.",a:"Myopia is corrected by concave lenses; hypermetropia by convex lenses; presbyopia by bifocals; cataract by surgery."}
+    ],
+    competency:[
+      {q:"A person cannot see distant objects clearly. Name the defect and the lens used.",a:"Myopia; a concave lens is used."},
+      {q:"Why do stars twinkle but planets do not?",a:"Stars are point sources affected by atmospheric refraction; planets are extended sources, so the effect averages out."}
+    ],
+    caseBased:[
+      {q:"Case: A student observes a rainbow after rain. Explain the processes involved.",a:"Sunlight is refracted, dispersed by water droplets, internally reflected, and refracted again to form a rainbow."}
+    ],
+    assertion:[
+      {q:"Assertion: The sky appears blue. Reason: Blue light has a shorter wavelength and is scattered more.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Myopia is corrected by a convex lens. Reason: The image forms behind the retina.",a:"Assertion and reason are false for myopia; it is corrected by a concave lens."},
+      {q:"Assertion: A prism disperses white light. Reason: Different colours have different refractive indices.",a:"Both are true, and the reason explains the assertion."}
+    ],
+    board:[
+      {q:"Draw a labelled diagram of the human eye.",a:"Label cornea, iris, pupil, lens, retina, and optic nerve."},
+      {q:"What is presbyopia? How is it corrected?",a:"Age-related loss of near vision; corrected by bifocal lenses."},
+      {q:"Why does the Sun appear white at noon?",a:"Light travels a shorter atmospheric path, so scattering is less and all colours reach us."}
+    ]
+  },
+  quiz:[
+    {q:"The transparent front part of the eye is the:",options:["Retina","Cornea","Iris","Pupil"],answer:1,explanation:"The cornea is the clear front covering."},
+    {q:"The amount of light entering the eye is controlled by the:",options:["Retina","Iris","Optic nerve","Lens"],answer:1,explanation:"The iris adjusts pupil size."},
+    {q:"The image is formed on the:",options:["Cornea","Retina","Iris","Optic nerve"],answer:1,explanation:"The retina contains light-sensitive cells."},
+    {q:"Rods detect:",options:["Colour","Dim light","Ultraviolet","Infrared"],answer:1,explanation:"Rods work in low light."},
+    {q:"Cones detect:",options:["Colour","Only black","Only white","Heat"],answer:0,explanation:"Cones are responsible for colour vision."},
+    {q:"Myopia is corrected by a:",options:["Convex lens","Concave lens","Prism","Plane mirror"],answer:1,explanation:"A concave lens diverges light."},
+    {q:"Hypermetropia is corrected by a:",options:["Convex lens","Concave lens","Cylindrical lens","Plane mirror"],answer:0,explanation:"A convex lens converges light."},
+    {q:"Presbyopia is corrected by:",options:["Bifocal lenses","Concave lenses only","Prisms","Sunglasses"],answer:0,explanation:"Bifocals correct both near and far vision."},
+    {q:"Dispersion of light occurs in a:",options:["Plane mirror","Prism","Convex mirror","Concave lens"],answer:1,explanation:"A prism separates white light into colours."},
+    {q:"Which colour bends the most in a prism?",options:["Red","Violet","Green","Yellow"],answer:1,explanation:"Violet has the shortest wavelength and bends most."},
+    {q:"Which colour bends the least?",options:["Violet","Red","Blue","Indigo"],answer:1,explanation:"Red has the longest wavelength and bends least."},
+    {q:"The blue colour of the sky is due to:",options:["Reflection","Scattering","Dispersion","Absorption"],answer:1,explanation:"Blue light is scattered more by air molecules."},
+    {q:"At sunset, the Sun appears:",options:["Blue","Reddish","Green","Violet"],answer:1,explanation:"Blue light is scattered away, leaving red-orange."},
+    {q:"The Tyndall effect is:",options:["Scattering by particles","Reflection by mirrors","Dispersion by prism","Refraction by lens"],answer:0,explanation:"Colloidal particles scatter light."},
+    {q:"A rainbow is formed by:",options:["Dispersion and internal reflection","Only reflection","Only absorption","Only refraction"],answer:0,explanation:"Water droplets disperse and reflect sunlight."}
+  ]
+};
+
+CHAPTER_CONTENT[11] = {
+  title:"Electricity",
+  subtitle:"Current, potential difference, resistance, circuits, and power.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 11 • Physics</div>
+    <h2>Electricity</h2>
+    <p>Electricity is the flow of electric charge. Understanding current, voltage, and resistance helps us design safe circuits.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> Ohm's law, resistance, series and parallel circuits, electric power, and the heating effect of current.</div>
+
+  <div class="note-block">
+    <h3>1. Electric Current and Potential Difference</h3>
+    <p>Electric current is the rate of flow of charge.</p>
+    <div class="formula">I = Q/t</div>
+    <p>I is current in ampere (A), Q is charge in coulomb (C), and t is time in second (s).</p>
+    <p>Potential difference is the work done to move a unit charge between two points.</p>
+    <div class="formula">V = W/Q</div>
+    <p>V is in volt (V), W in joule (J), and Q in coulomb (C).</p>
+  </div>
+
+  <div class="note-block">
+    <h3>2. Ohm's Law</h3>
+    <p>At constant temperature, the current through a conductor is directly proportional to the potential difference across it.</p>
+    <div class="formula">V = IR</div>
+    <p>R is resistance in ohm (Ω). A V–I graph for a conductor is a straight line through the origin.</p>
+    <div class="box def"><strong>Resistance:</strong> The opposition to the flow of electric current. It depends on length, area of cross-section, material, and temperature.</div>
+    <div class="formula">R = ρL/A</div>
+    <p>ρ is resistivity, L is length, and A is area of cross-section.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Simple electric circuit with battery resistor and ammeter">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Simple Electric Circuit</text>
+      <rect x="100" y="120" width="480" height="100" rx="12" fill="none" stroke="#334155" stroke-width="4"/>
+      <rect x="300" y="95" width="80" height="50" rx="10" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+      <text x="340" y="126" text-anchor="middle" fill="#713f12" font-size="14" font-weight="700">Battery</text>
+      <rect x="145" y="145" width="80" height="50" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="185" y="175" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">Ammeter</text>
+      <rect x="455" y="145" width="80" height="50" rx="10" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+      <text x="495" y="175" text-anchor="middle" fill="#7f1d1d" font-size="12" font-weight="700">Resistor</text>
+      <path d="M180 145 V120 H300" stroke="#334155" stroke-width="4"/>
+      <path d="M380 120 H455 V145" stroke="#334155" stroke-width="4"/>
+      <path d="M535 170 H580 V220 H100 V170" stroke="#334155" stroke-width="4"/>
+      <text x="340" y="250" text-anchor="middle" fill="#475569" font-size="12">Current flows from positive to negative outside the cell.</text>
+    </svg>
+    <figcaption>Ammeter is connected in series; voltmeter is connected in parallel.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>3. Series and Parallel Circuits</h3>
+    <p>In a series circuit, components are connected one after another. The same current flows through each component.</p>
+    <div class="formula">Rₛ = R₁ + R₂ + R₃</div>
+    <p>In a parallel circuit, components are connected across the same potential difference.</p>
+    <div class="formula">1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃</div>
+    <div class="box imp"><strong>Important:</strong> In series, total resistance increases. In parallel, total resistance decreases.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 260" role="img" aria-label="Ohms law graph showing voltage versus current">
+      <rect width="680" height="260" rx="22" fill="#fffdf5"/>
+      <text x="340" y="28" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Ohm's Law Graph</text>
+      <line x1="120" y1="210" x2="580" y2="210" stroke="#334155" stroke-width="3"/>
+      <line x1="120" y1="210" x2="120" y2="50" stroke="#334155" stroke-width="3"/>
+      <text x="590" y="215" fill="#334155" font-size="13" font-weight="700">I (A)</text>
+      <text x="90" y="45" fill="#334155" font-size="13" font-weight="700">V (V)</text>
+      <line x1="120" y1="210" x2="520" y2="65" stroke="#dc2626" stroke-width="4"/>
+      <text x="370" y="110" fill="#991b1b" font-size="13" font-weight="700">Straight line through origin</text>
+      <text x="230" y="235" fill="#475569" font-size="12">Slope = V/I = R</text>
+    </svg>
+    <figcaption>A straight V–I graph shows that resistance is constant.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>4. Electric Power and Heating Effect</h3>
+    <div class="formula">P = VI = I²R = V²/R</div>
+    <p>Power is measured in watt (W). Electrical energy consumed is often measured in kilowatt-hour (kWh).</p>
+    <div class="formula">H = I²Rt</div>
+    <p>This is Joule's law of heating. It is used in electric heaters, irons, and fuses.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Solved Numerical Problems</h3>
+    <p><strong>Example 1:</strong> A current of 2 A flows through a 5 Ω resistor. Find the potential difference.</p>
+    <p>V = IR = 2 × 5 = 10 V.</p>
+
+    <p><strong>Example 2:</strong> Two resistors, 3 Ω and 6 Ω, are connected in parallel. Find the equivalent resistance.</p>
+    <p>1/Rₚ = 1/3 + 1/6 = 2/6 + 1/6 = 3/6. So Rₚ = 2 Ω.</p>
+
+    <p><strong>Example 3:</strong> An electric bulb draws 0.5 A at 220 V. Find its power.</p>
+    <p>P = VI = 220 × 0.5 = 110 W.</p>
+
+    <p><strong>Example 4:</strong> A 100 W bulb is used for 5 hours daily for 30 days. Find energy in kWh.</p>
+    <p>Energy = 100 × 5 × 30 / 1000 = 15 kWh.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> V = IR; series resistances add; parallel reciprocals add; P = VI; heat H = I²Rt.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"Define electric current.",a:"Rate of flow of electric charge."},
+      {q:"State Ohm's law.",a:"V = IR at constant temperature."},
+      {q:"What is the SI unit of resistance?",a:"Ohm (Ω)."},
+      {q:"How are resistances connected in a series circuit?",a:"End to end, so the same current flows through each."},
+      {q:"Write the formula for electric power.",a:"P = VI."}
+    ],
+    short2:[
+      {q:"Why is an ammeter connected in series?",a:"It measures the current flowing through the circuit, so it must be in the path."},
+      {q:"Why is a voltmeter connected in parallel?",a:"It measures potential difference across a component."},
+      {q:"What is the heating effect of current?",a:"Production of heat when current flows through a resistor."},
+      {q:"Why does the resistance of a wire increase with length?",a:"Longer wires offer more opposition to current flow."}
+    ],
+    short3:[
+      {q:"Derive the equivalent resistance of resistors in series.",a:"The same current flows through each. Total V = V₁ + V₂ + V₃, so IRₛ = IR₁ + IR₂ + IR₃, giving Rₛ = R₁ + R₂ + R₃."},
+      {q:"Explain the working of an electric fuse.",a:"A fuse wire has low melting point. Excess current heats and melts it, breaking the circuit."},
+      {q:"Compare series and parallel circuits.",a:"Series: same current, total resistance increases. Parallel: same voltage, total resistance decreases."}
+    ],
+    long5:[
+      {q:"State Ohm's law and describe an experiment to verify it.",a:"V = IR. Connect a resistor, ammeter, and voltmeter. Vary voltage, measure current, plot V–I; a straight line through the origin is obtained."},
+      {q:"Explain electric power and the heating effect with formulas.",a:"P = VI = I²R = V²/R. Heat H = I²Rt. These explain bulbs, heaters, and fuses."}
+    ],
+    competency:[
+      {q:"Why do bulbs in a house glow equally even when connected in parallel?",a:"Each bulb receives the same full supply voltage."},
+      {q:"A wire is doubled in length and halved in area. What happens to resistance?",a:"R = ρL/A. Doubling L doubles R; halving A doubles R again, so resistance becomes four times."}
+    ],
+    caseBased:[
+      {q:"Case: A 60 W bulb and a 100 W bulb are connected in parallel to 220 V. Which draws more current?",a:"The 100 W bulb draws more current because P = VI, so I = P/V."}
+    ],
+    assertion:[
+      {q:"Assertion: Resistance increases in series. Reason: Resistances add directly.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: In parallel, voltage is the same across each branch. Reason: Each branch is connected across the same two points.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: A fuse is connected in series. Reason: It must carry the circuit current.",a:"Both are true, and the reason explains the assertion."}
+    ],
+    board:[
+      {q:"Write the relation between resistance, length, and area.",a:"R = ρL/A."},
+      {q:"Calculate the equivalent resistance of 2 Ω and 4 Ω in series.",a:"R = 2 + 4 = 6 Ω."},
+      {q:"What is the commercial unit of electrical energy?",a:"Kilowatt-hour (kWh)."}
+    ]
+  },
+  quiz:[
+    {q:"Electric current is the rate of flow of:",options:["Voltage","Charge","Resistance","Power"],answer:1,explanation:"I = Q/t."},
+    {q:"The SI unit of current is:",options:["Volt","Ampere","Ohm","Watt"],answer:1,explanation:"Current is measured in amperes."},
+    {q:"Potential difference is measured in:",options:["Ampere","Volt","Ohm","Joule"],answer:1,explanation:"Volt is the unit of potential difference."},
+    {q:"Ohm's law is:",options:["V = IR","P = VI","H = I²Rt","R = ρL/A"],answer:0,explanation:"Voltage equals current times resistance."},
+    {q:"The SI unit of resistance is:",options:["Ohm","Volt","Ampere","Watt"],answer:0,explanation:"Resistance is measured in ohms."},
+    {q:"In a series circuit, the current is:",options:["Different in each part","Same throughout","Zero","Infinite"],answer:1,explanation:"There is only one path, so current is the same."},
+    {q:"Equivalent resistance in series is:",options:["R₁ + R₂","R₁R₂","1/R₁ + 1/R₂","R₁ - R₂"],answer:0,explanation:"Series resistances add directly."},
+    {q:"In parallel, the total resistance is:",options:["Greater than the largest","Less than the smallest","Equal to the largest","Zero"],answer:1,explanation:"Parallel resistance is less than the smallest branch."},
+    {q:"Electric power is:",options:["VI","V/I","I/V","Q/t"],answer:0,explanation:"P = VI."},
+    {q:"The unit of electric power is:",options:["Joule","Watt","Volt","Ampere"],answer:1,explanation:"Power is measured in watts."},
+    {q:"Joule's law of heating is:",options:["H = I²Rt","H = VI","H = V/I","H = IR"],answer:0,explanation:"Heat depends on current squared, resistance, and time."},
+    {q:"An ammeter is connected in:",options:["Series","Parallel","Both","Neither"],answer:0,explanation:"An ammeter is placed in the current path."},
+    {q:"A voltmeter is connected in:",options:["Series","Parallel","Both","Neither"],answer:1,explanation:"It measures potential difference across a component."},
+    {q:"A 2 Ω and 3 Ω resistor in series give:",options:["5 Ω","1.2 Ω","6 Ω","2.5 Ω"],answer:0,explanation:"Series: 2 + 3 = 5 Ω."},
+    {q:"A 6 Ω and 3 Ω resistor in parallel give:",options:["9 Ω","2 Ω","3 Ω","18 Ω"],answer:1,explanation:"1/R = 1/6 + 1/3 = 1/2, so R = 2 Ω."}
+  ]
+};
+
+CHAPTER_CONTENT[12] = {
+  title:"Magnetic Effects of Electric Current",
+  subtitle:"Magnetic fields, electromagnets, motors, and generators.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 12 • Physics</div>
+    <h2>Magnetic Effects of Electric Current</h2>
+    <p>Electric current produces a magnetic field. This connection between electricity and magnetism powers motors, generators, and electromagnets.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> magnetic field lines, straight conductor, solenoid, electromagnet, electric motor, generator, and Fleming's rules.</div>
+
+  <div class="note-block">
+    <h3>1. Magnetic Field and Field Lines</h3>
+    <p>A magnetic field is the region around a magnet or current-carrying conductor where magnetic force is felt.</p>
+    <p>Field lines run from the north pole to the south pole outside a magnet. They never intersect.</p>
+    <div class="box def"><strong>Magnetic field line:</strong> The path along which a free north pole would move.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Magnetic field lines around a bar magnet">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">Magnetic Field Lines</text>
+      <rect x="280" y="115" width="120" height="60" rx="8" fill="#dc2626"/>
+      <rect x="280" y="115" width="60" height="60" rx="8" fill="#2563eb"/>
+      <text x="310" y="150" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">N</text>
+      <text x="370" y="150" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">S</text>
+      <path d="M300 115 C260 60 420 60 380 115" fill="none" stroke="#0f766e" stroke-width="3"/>
+      <path d="M290 115 C220 30 480 30 390 115" fill="none" stroke="#0f766e" stroke-width="3"/>
+      <path d="M300 175 C260 230 420 230 380 175" fill="none" stroke="#0f766e" stroke-width="3"/>
+      <path d="M290 175 C220 260 480 260 390 175" fill="none" stroke="#0f766e" stroke-width="3"/>
+      <text x="340" y="285" text-anchor="middle" fill="#115e59" font-size="12">Field lines go from N to S outside the magnet.</text>
+    </svg>
+    <figcaption>Magnetic field lines form closed loops and never cross.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Magnetic Field Due to a Straight Conductor</h3>
+    <p>A current-carrying straight wire produces concentric circular field lines around it.</p>
+    <p>The direction is given by the right-hand thumb rule: hold the wire with the right thumb pointing along the current; the curled fingers show the field direction.</p>
+    <div class="box special"><strong>Strength:</strong> The field is stronger nearer the wire and weaker farther away.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>3. Solenoid and Electromagnet</h3>
+    <p>A solenoid is a coil of many turns of insulated wire. It behaves like a bar magnet when current flows.</p>
+    <p>An electromagnet is a temporary magnet made by winding wire around a soft iron core. It becomes magnetic only while current flows.</p>
+    <div class="box imp"><strong>Advantage:</strong> Electromagnets can be switched on and off and their strength can be changed.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Force on a Current-Carrying Conductor</h3>
+    <p>A current-carrying conductor placed in a magnetic field experiences a force. The direction is given by Fleming's left-hand rule.</p>
+    <p>Thumb: force; forefinger: magnetic field; middle finger: current.</p>
+    <div class="formula">F = BIL sin θ</div>
+    <p>F is force, B is magnetic field, I is current, L is length, and θ is the angle between the conductor and the field.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Electric Motor and Generator</h3>
+    <p>An electric motor converts electrical energy into mechanical energy. A current-carrying coil in a magnetic field experiences a torque and rotates.</p>
+    <p>An electric generator converts mechanical energy into electrical energy. It works on electromagnetic induction.</p>
+    <div class="box def"><strong>Electromagnetic induction:</strong> Production of an electric current by changing the magnetic field linked with a conductor.</div>
+    <p>Fleming's right-hand rule gives the direction of induced current: thumb — motion; forefinger — field; middle finger — current.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Current creates a magnetic field. Right-hand thumb rule for a wire. Fleming's left-hand rule for motor force. Fleming's right-hand rule for generator current.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is a magnetic field?",a:"The region around a magnet or current where magnetic force acts."},
+      {q:"Who discovered the magnetic effect of current?",a:"Hans Christian Oersted."},
+      {q:"What is a solenoid?",a:"A coil of many turns of insulated wire."},
+      {q:"Which rule gives the direction of force on a current-carrying conductor?",a:"Fleming's left-hand rule."},
+      {q:"What is electromagnetic induction?",a:"Production of current by a changing magnetic field."}
+    ],
+    short2:[
+      {q:"Why do magnetic field lines not intersect?",a:"If they did, a compass needle would point in two directions at one point, which is impossible."},
+      {q:"What is an electromagnet?",a:"A temporary magnet made by passing current through a coil around a soft iron core."},
+      {q:"State Fleming's left-hand rule.",a:"Thumb shows force, forefinger field, and middle finger current."},
+      {q:"How does a generator work?",a:"A coil rotates in a magnetic field, changing flux and inducing current."}
+    ],
+    short3:[
+      {q:"Describe the magnetic field around a straight current-carrying conductor.",a:"Concentric circular field lines around the wire; direction by right-hand thumb rule; stronger near the wire."},
+      {q:"Explain the working of an electric motor.",a:"A current-carrying coil in a magnetic field experiences force on its sides, producing rotation."},
+      {q:"Differentiate a motor and a generator.",a:"Motor converts electrical to mechanical energy; generator converts mechanical to electrical energy."}
+    ],
+    long5:[
+      {q:"Explain the magnetic effect of current and the right-hand thumb rule.",a:"Current produces a magnetic field. Point the right thumb along current; curled fingers give field direction."},
+      {q:"Describe the construction and working of an electric generator.",a:"A coil rotates in a magnetic field. Changing flux induces current. Slip rings connect the coil to the external circuit."}
+    ],
+    competency:[
+      {q:"Why is soft iron used as the core of an electromagnet?",a:"It becomes strongly magnetised when current flows and loses magnetism when current stops."},
+      {q:"A current-carrying wire is placed parallel to a magnetic field. What is the force?",a:"The force is zero because sin 0° = 0."}
+    ],
+    caseBased:[
+      {q:"Case: A student makes an electromagnet by winding wire around an iron nail. How can the strength be increased?",a:"Increase current, increase number of turns, or use a stronger magnetic core."}
+    ],
+    assertion:[
+      {q:"Assertion: A current-carrying conductor produces a magnetic field. Reason: Moving charges create magnetism.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: An electromagnet is permanent. Reason: It uses a soft iron core.",a:"Assertion is false; an electromagnet is temporary."},
+      {q:"Assertion: A generator works on electromagnetic induction.",a:"Both assertion and reason are true."}
+    ],
+    board:[
+      {q:"State the right-hand thumb rule.",a:"Thumb along current; curled fingers give magnetic field direction."},
+      {q:"What is the function of a split ring in a motor?",a:"It reverses current direction every half rotation so the coil keeps rotating."},
+      {q:"Name two devices based on the magnetic effect of current.",a:"Electric motor and electromagnet."}
+    ]
+  },
+  quiz:[
+    {q:"A current-carrying wire produces:",options:["Only heat","A magnetic field","Only light","No effect"],answer:1,explanation:"Moving charges create a magnetic field."},
+    {q:"Magnetic field lines outside a magnet go from:",options:["S to N","N to S","East to west","Up to down"],answer:1,explanation:"Field lines emerge from N and enter S."},
+    {q:"Magnetic field lines:",options:["Intersect","Never intersect","Are straight only","Are always circular"],answer:1,explanation:"They never cross."},
+    {q:"The right-hand thumb rule gives:",options:["Field direction around a wire","Motor force","Generator current","Resistance"],answer:0,explanation:"It relates current and field direction."},
+    {q:"A solenoid behaves like a:",options:["Bar magnet","Resistor","Battery","Capacitor"],answer:0,explanation:"A current-carrying solenoid has north and south poles."},
+    {q:"An electromagnet uses a core of:",options:["Soft iron","Copper","Wood","Plastic"],answer:0,explanation:"Soft iron becomes strongly magnetised."},
+    {q:"Fleming's left-hand rule gives the direction of:",options:["Force on a conductor","Induced current","Magnetic field","Resistance"],answer:0,explanation:"It is used for motor force."},
+    {q:"Fleming's right-hand rule gives the direction of:",options:["Induced current","Force","Field","Voltage"],answer:0,explanation:"It is used for generators."},
+    {q:"An electric motor converts:",options:["Electrical to mechanical","Mechanical to electrical","Heat to light","Light to heat"],answer:0,explanation:"A motor produces motion."},
+    {q:"A generator converts:",options:["Mechanical to electrical","Electrical to mechanical","Chemical to heat","Light to sound"],answer:0,explanation:"It generates electricity from motion."},
+    {q:"Electromagnetic induction was discovered by:",options:["Faraday","Newton","Ohm","Ampere"],answer:0,explanation:"Michael Faraday discovered induction."},
+    {q:"The force on a conductor is maximum when the angle is:",options:["0°","45°","90°","180°"],answer:2,explanation:"F = BIL sin θ is maximum at 90°."},
+    {q:"The force on a conductor parallel to the field is:",options:["Maximum","Zero","Infinite","Half"],answer:1,explanation:"sin 0° = 0, so force is zero."},
+    {q:"A split ring in a motor:",options:["Reverses current","Increases resistance","Stores charge","Cools the coil"],answer:0,explanation:"It reverses current every half turn."},
+    {q:"The magnetic field is strongest:",options:["Far from the wire","Near the wire","At infinity","At the centre of a straight wire"],answer:1,explanation:"Field strength decreases with distance."}
+  ]
+};
+
+CHAPTER_CONTENT[13] = {
+  title:"Our Environment",
+  subtitle:"Ecosystems, food chains, waste, and protecting the environment.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 13 • Biology</div>
+    <h2>Our Environment</h2>
+    <p>Living organisms interact with one another and with their surroundings. These interactions form ecosystems that support life.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> ecosystem, food chain, food web, trophic levels, 10% law, biomagnification, ozone depletion, and waste management.</div>
+
+  <div class="note-block">
+    <h3>1. Ecosystem</h3>
+    <p>An ecosystem includes all living organisms in an area and the non-living components around them.</p>
+    <p><strong>Biotic components:</strong> producers, consumers, and decomposers.</p>
+    <p><strong>Abiotic components:</strong> sunlight, water, air, temperature, and soil.</p>
+    <div class="box def"><strong>Producers:</strong> Organisms that make their own food, such as green plants. <strong>Consumers:</strong> Organisms that depend on others for food. <strong>Decomposers:</strong> Organisms that break down dead matter.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 300" role="img" aria-label="Food chain showing grass grasshopper frog snake">
+      <rect width="680" height="300" rx="22" fill="#fffdf5"/>
+      <text x="340" y="30" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">A Simple Food Chain</text>
+      <rect x="40" y="110" width="120" height="70" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+      <text x="100" y="140" text-anchor="middle" fill="#166534" font-size="14" font-weight="700">Grass</text>
+      <text x="100" y="160" text-anchor="middle" fill="#166534" font-size="11">Producer</text>
+      <rect x="200" y="110" width="120" height="70" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+      <text x="260" y="140" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">Grasshopper</text>
+      <text x="260" y="160" text-anchor="middle" fill="#92400e" font-size="11">Primary consumer</text>
+      <rect x="360" y="110" width="120" height="70" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <text x="420" y="140" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="700">Frog</text>
+      <text x="420" y="160" text-anchor="middle" fill="#1e3a8a" font-size="11">Secondary consumer</text>
+      <rect x="520" y="110" width="120" height="70" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+      <text x="580" y="140" text-anchor="middle" fill="#831843" font-size="14" font-weight="700">Snake</text>
+      <text x="580" y="160" text-anchor="middle" fill="#831843" font-size="11">Tertiary consumer</text>
+      <path d="M160 145 H200 M320 145 H360 M480 145 H520" stroke="#334155" stroke-width="4" marker-end="url(#a13)"/>
+      <defs><marker id="a13" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+      <text x="340" y="230" text-anchor="middle" fill="#475569" font-size="12">Energy moves from one trophic level to the next.</text>
+    </svg>
+    <figcaption>Arrows point in the direction of energy flow.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Food Chain and Food Web</h3>
+    <p>A food chain shows a single path of energy transfer. A food web shows many interconnected food chains.</p>
+    <p>Each step in a food chain is a trophic level. Producers are the first trophic level, herbivores the second, and carnivores the third or higher.</p>
+    <div class="box special"><strong>10% law:</strong> Only about 10% of energy passes from one trophic level to the next. Most energy is lost as heat.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>3. Biomagnification</h3>
+    <p>Harmful chemicals such as pesticides may accumulate in organisms and increase in concentration at higher trophic levels.</p>
+    <div class="box imp"><strong>Why it matters:</strong> Top consumers, including humans, can receive dangerous doses of pollutants.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Waste Management</h3>
+    <p>Biodegradable waste can be broken down by microorganisms, such as vegetable peels and paper. Non-biodegradable waste cannot be decomposed easily, such as plastics and metals.</p>
+    <ul>
+      <li>Reduce, reuse, and recycle waste.</li>
+      <li>Segregate biodegradable and non-biodegradable waste.</li>
+      <li>Compost kitchen waste.</li>
+      <li>Avoid single-use plastics.</li>
+    </ul>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Ozone Layer</h3>
+    <p>The ozone layer in the stratosphere protects us from harmful ultraviolet radiation.</p>
+    <p>Chlorofluorocarbons, or CFCs, destroy ozone molecules. The Montreal Protocol was made to phase out ozone-depleting substances.</p>
+    <div class="formula">O₃ + UV → O₂ + O</div>
+    <p>Ozone depletion increases the risk of skin cancer and eye damage.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Producers → consumers → decomposers. Energy decreases at each trophic level. 10% law. CFCs damage ozone. Reduce, reuse, recycle.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is an ecosystem?",a:"A system of living organisms interacting with their physical environment."},
+      {q:"What are producers?",a:"Organisms that make their own food, such as green plants."},
+      {q:"What is a food chain?",a:"A series showing the transfer of energy from one organism to another."},
+      {q:"Which gas protects us from UV rays?",a:"Ozone."},
+      {q:"Name one biodegradable waste.",a:"Vegetable peels."}
+    ],
+    short2:[
+      {q:"Differentiate biodegradable and non-biodegradable waste.",a:"Biodegradable waste is broken down by microorganisms; non-biodegradable waste is not."},
+      {q:"State the 10% law.",a:"Only about 10% of energy passes from one trophic level to the next."},
+      {q:"What is biomagnification?",a:"Increase in concentration of harmful chemicals at higher trophic levels."},
+      {q:"Why is the ozone layer important?",a:"It absorbs harmful ultraviolet radiation."}
+    ],
+    short3:[
+      {q:"Explain a food web with an example.",a:"A food web is a network of interconnected food chains. Example: grass is eaten by grasshoppers and rabbits; both are eaten by frogs and foxes."},
+      {q:"How do CFCs damage the ozone layer?",a:"CFCs release chlorine atoms that break ozone molecules into oxygen."},
+      {q:"Describe three ways to manage waste.",a:"Reduce, reuse, and recycle; segregate waste; compost biodegradable waste."}
+    ],
+    long5:[
+      {q:"Explain the components of an ecosystem and energy flow.",a:"Biotic components include producers, consumers, and decomposers; abiotic components include sunlight, water, and soil. Energy flows through food chains, with loss at each level."},
+      {q:"What is ozone depletion? State its causes and effects.",a:"CFCs destroy ozone. This allows more UV radiation to reach Earth, causing skin cancer, eye damage, and harm to crops."}
+    ],
+    competency:[
+      {q:"Why are food chains usually short?",a:"Energy is lost at each trophic level, so very little energy remains after a few levels."},
+      {q:"Why is plastic a serious environmental problem?",a:"It is non-biodegradable and persists for a long time, harming wildlife and ecosystems."}
+    ],
+    caseBased:[
+      {q:"Case: A pond has algae, small fish, and large fish. A pesticide enters the water. Which organism will have the highest concentration?",a:"The large fish, because biomagnification increases pollutant concentration at higher trophic levels."}
+    ],
+    assertion:[
+      {q:"Assertion: Energy decreases at higher trophic levels. Reason: Energy is lost as heat.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Ozone protects us from UV radiation. Reason: Ozone absorbs UV rays.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: All waste is biodegradable. Reason: Microorganisms decompose all materials.",a:"Both assertion and reason are false."}
+    ],
+    board:[
+      {q:"Draw a food chain with four trophic levels.",a:"Grass → grasshopper → frog → snake."},
+      {q:"Why is the ozone layer called a shield?",a:"It absorbs harmful UV radiation from the Sun."},
+      {q:"State two effects of ozone depletion.",a:"Increased skin cancer and eye damage."}
+    ]
+  },
+  quiz:[
+    {q:"An ecosystem includes:",options:["Only plants","Only animals","Living and non-living components","Only water"],answer:2,explanation:"Ecosystems include biotic and abiotic components."},
+    {q:"Green plants are:",options:["Producers","Consumers","Decomposers","Predators"],answer:0,explanation:"They make their own food."},
+    {q:"Animals that eat plants are:",options:["Producers","Herbivores","Decomposers","Carnivores"],answer:1,explanation:"Herbivores are primary consumers."},
+    {q:"A food chain shows:",options:["Energy transfer","Water cycle","Rock cycle","Nitrogen fixation"],answer:0,explanation:"Arrows show energy flow."},
+    {q:"A food web is:",options:["A single chain","Many interconnected chains","A type of decomposer","A trophic level"],answer:1,explanation:"Food webs link many chains."},
+    {q:"The 10% law describes:",options:["Energy transfer","Water loss","Ozone formation","Waste decay"],answer:0,explanation:"Only about 10% of energy passes to the next level."},
+    {q:"Biomagnification means:",options:["Pollutants decrease","Pollutants increase at higher levels","Energy increases","Water increases"],answer:1,explanation:"Harmful chemicals concentrate up the food chain."},
+    {q:"Which is biodegradable?",options:["Plastic","Vegetable peel","Glass","Aluminium can"],answer:1,explanation:"Microorganisms decompose vegetable peels."},
+    {q:"Which is non-biodegradable?",options:["Paper","Plastic","Cotton","Leaves"],answer:1,explanation:"Plastic resists decomposition."},
+    {q:"The ozone layer is in the:",options:["Troposphere","Stratosphere","Mesosphere","Thermosphere"],answer:1,explanation:"Ozone is concentrated in the stratosphere."},
+    {q:"Ozone protects against:",options:["Infrared","Ultraviolet","X-rays","Microwaves"],answer:1,explanation:"Ozone absorbs UV radiation."},
+    {q:"CFCs damage the:",options:["Ozone layer","Soil","Water table","Wind"],answer:0,explanation:"CFCs release chlorine that destroys ozone."},
+    {q:"The Montreal Protocol aims to:",options:["Protect ozone","Increase CFCs","Promote plastic","Cut forests"],answer:0,explanation:"It phases out ozone-depleting substances."},
+    {q:"Which is a decomposer?",options:["Grass","Fungus","Frog","Snake"],answer:1,explanation:"Fungi break down dead matter."},
+    {q:"The best waste-management order is:",options:["Recycle, reduce, reuse","Reduce, reuse, recycle","Burn, bury, dump","Use, waste, discard"],answer:1,explanation:"Reducing waste at source is best."}
+  ]
+};
+</script>
