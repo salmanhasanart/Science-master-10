@@ -4755,3 +4755,51 @@ CHAPTER_CONTENT[13] = {
   ]
 };
 </script>
+<script>
+/* ============================================================
+   FINAL REVISION NOTES — ALL 13 CHAPTERS
+   Paste after Chapter 13 data.
+   ============================================================ */
+
+const REVISION_SHEET = [
+  {id:1, title:"Chemical Reactions and Equations", points:["Balance equations by changing coefficients.","Combination joins; decomposition splits; displacement replaces; double displacement exchanges.","Rusting needs oxygen and moisture; rancidity is oxidation of fats."]},
+  {id:2, title:"Acids, Bases and Salts", points:["Acid → H⁺; base → OH⁻; neutralisation → salt + water.","pH below 7 acidic, 7 neutral, above 7 basic.","Learn NaHCO₃, Na₂CO₃·10H₂O, Ca(OCl)Cl, and CaSO₄·½H₂O."]},
+  {id:3, title:"Metals and Non-metals", points:["More reactive metals displace less reactive metals.","Ionic compounds conduct when molten or dissolved.","Roasting uses sulphide ores; calcination uses carbonate ores."]},
+  {id:4, title:"Carbon and Its Compounds", points:["Carbon is tetravalent and shows catenation.","Functional group decides chemical properties.","Soap forms micelles; detergents work in hard water."]},
+  {id:5, title:"Life Processes", points:["Photosynthesis makes food; digestion breaks it down.","Aerobic respiration gives more energy than anaerobic.","Nephron filters blood and forms urine."]},
+  {id:6, title:"Control and Coordination", points:["Neuron carries impulses; reflex arc gives quick responses.","Cerebrum thinks; cerebellum balances; medulla controls involuntary actions.","Insulin lowers blood sugar; adrenaline prepares for emergency."]},
+  {id:7, title:"How Do Organisms Reproduce?", points:["Asexual reproduction uses one parent.","Pollination transfers pollen; fertilisation forms zygote.","Ovule → seed; ovary → fruit."]},
+  {id:8, title:"Heredity", points:["Dominant trait appears in F₁; recessive reappears in F₂.","Monohybrid ratio 3:1; dihybrid ratio 9:3:3:1.","Father determines sex: XX female, XY male."]},
+  {id:9, title:"Light — Reflection and Refraction", points:["Mirror formula: 1/f = 1/v + 1/u.","Lens formula: 1/f = 1/v - 1/u.","Power P = 1/f (metres), unit dioptre."]},
+  {id:10, title:"The Human Eye and the Colourful World", points:["Myopia → concave lens; hypermetropia → convex lens.","Dispersion splits white light into seven colours.","Blue sky is due to scattering of shorter wavelengths."]},
+  {id:11, title:"Electricity", points:["V = IR; series resistances add.","Parallel: 1/R = 1/R₁ + 1/R₂.","P = VI; heat H = I²Rt."]},
+  {id:12, title:"Magnetic Effects of Electric Current", points:["Current produces a magnetic field.","Right-hand thumb rule for a straight wire.","Motor: electrical → mechanical; generator: mechanical → electrical."]},
+  {id:13, title:"Our Environment", points:["Producers → consumers → decomposers.","Only about 10% energy passes to the next trophic level.","CFCs damage the ozone layer; reduce, reuse, recycle."]}
+];
+
+function renderRevision(app){
+  setActiveNav("Revision Notes");
+  app.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h3>Complete Science Revision</h3>
+        <p>Five-minute revision points for all 13 chapters.</p>
+      </div>
+    </div>
+    <div class="chapter-grid">
+      ${REVISION_SHEET.map(item => `
+        <article class="chapter-card">
+          <div class="chapter-no">${item.id}</div>
+          <h4>${item.title}</h4>
+          <ul style="margin:8px 0 0 18px;padding:0;font-size:.82rem;color:var(--muted)">
+            ${item.points.map(p => `<li>${p}</li>`).join("")}
+          </ul>
+          <div class="card-foot">
+            <button class="open-btn" onclick="openChapter(${item.id})">Read Chapter</button>
+          </div>
+        </article>
+      `).join("")}
+    </div>
+  `;
+}
+</script>
