@@ -1317,3 +1317,600 @@ render();
 </script>
 </body>
 </html>
+<script>
+/* ============================================================
+   PART 2 — CHAPTERS 2, 3 AND 4
+   Paste after CHAPTER_CONTENT[1] = { ... };
+   ============================================================ */
+
+CHAPTER_CONTENT[2] = {
+  title:"Acids, Bases and Salts",
+  subtitle:"The chemistry of sour, bitter, soapy, and salty substances.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 2 • Chemistry</div>
+    <h2>Acids, Bases and Salts</h2>
+    <p>Acids, bases, and salts are everywhere — in lemon juice, soap, baking soda, and the soil around us.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> pH scale, indicators, neutralisation, baking soda, washing soda, bleaching powder, plaster of Paris, and water of crystallisation.</div>
+
+  <div class="note-block">
+    <h3>1. Acids and Bases</h3>
+    <p><strong>Acids</strong> are substances that produce hydrogen ions, H⁺, in water. They taste sour and turn blue litmus red. Lemon juice contains citric acid, curd contains lactic acid, and vinegar contains ethanoic acid.</p>
+    <p><strong>Bases</strong> are substances that produce hydroxide ions, OH⁻, in water. They taste bitter, feel soapy, and turn red litmus blue. Sodium hydroxide and potassium hydroxide are common bases.</p>
+    <div class="box def"><strong>Alkali:</strong> A base that dissolves in water is called an alkali. All alkalis are bases, but not all bases dissolve in water.</div>
+    <p><strong>Indicators</strong> are substances that change colour in acidic or basic solutions. Litmus, methyl orange, phenolphthalein, and turmeric are common indicators.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 280" role="img" aria-label="Colourful pH scale from acidic to basic">
+      <rect width="720" height="280" rx="22" fill="#fffdf5"/>
+      <text x="360" y="35" text-anchor="middle" fill="#0f172a" font-size="21" font-weight="700">The pH Scale</text>
+      <rect x="55" y="90" width="76" height="54" fill="#dc2626"/>
+      <rect x="131" y="90" width="76" height="54" fill="#f97316"/>
+      <rect x="207" y="90" width="76" height="54" fill="#facc15"/>
+      <rect x="283" y="90" width="76" height="54" fill="#a3e635"/>
+      <rect x="359" y="90" width="76" height="54" fill="#22c55e"/>
+      <rect x="435" y="90" width="76" height="54" fill="#14b8a6"/>
+      <rect x="511" y="90" width="76" height="54" fill="#3b82f6"/>
+      <rect x="587" y="90" width="76" height="54" fill="#6366f1"/>
+      <text x="93" y="124" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">1</text>
+      <text x="169" y="124" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">3</text>
+      <text x="245" y="124" text-anchor="middle" fill="#713f12" font-size="18" font-weight="700">5</text>
+      <text x="321" y="124" text-anchor="middle" fill="#365314" font-size="18" font-weight="700">6</text>
+      <text x="397" y="124" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">7</text>
+      <text x="473" y="124" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">9</text>
+      <text x="549" y="124" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">11</text>
+      <text x="625" y="124" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">13</text>
+      <text x="240" y="180" text-anchor="middle" fill="#b91c1c" font-size="17" font-weight="700">Acidic</text>
+      <text x="397" y="180" text-anchor="middle" fill="#15803d" font-size="17" font-weight="700">Neutral</text>
+      <text x="565" y="180" text-anchor="middle" fill="#1d4ed8" font-size="17" font-weight="700">Basic</text>
+      <text x="120" y="220" text-anchor="middle" fill="#334155" font-size="13">Stomach acid</text>
+      <text x="260" y="220" text-anchor="middle" fill="#334155" font-size="13">Lemon juice</text>
+      <text x="397" y="220" text-anchor="middle" fill="#334155" font-size="13">Pure water</text>
+      <text x="535" y="220" text-anchor="middle" fill="#334155" font-size="13">Soap solution</text>
+      <text x="650" y="220" text-anchor="middle" fill="#334155" font-size="13">Drain cleaner</text>
+      <path d="M55 246 H665" stroke="#94a3b8" stroke-width="2"/>
+    </svg>
+    <figcaption>pH below 7 is acidic, pH 7 is neutral, and pH above 7 is basic.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Properties of Acids and Bases</h3>
+    <ul>
+      <li>Acids react with metals to produce hydrogen gas: Zn + 2HCl → ZnCl₂ + H₂.</li>
+      <li>Acids react with metal carbonates and hydrogencarbonates to release carbon dioxide.</li>
+      <li>Acids react with metal oxides to form salt and water.</li>
+      <li>Bases react with acids in neutralisation reactions.</li>
+      <li>Bases react with some metals such as aluminium and zinc to produce hydrogen.</li>
+    </ul>
+    <div class="formula">Acid + Base → Salt + Water</div>
+    <p>This is called <strong>neutralisation</strong>. For example, HCl + NaOH → NaCl + H₂O.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>3. Importance of pH</h3>
+    <p>pH measures how acidic or basic a solution is. A pH below 7 is acidic, 7 is neutral, and above 7 is basic.</p>
+    <ul>
+      <li>Our stomach produces hydrochloric acid for digestion.</li>
+      <li>Tooth decay begins when mouth pH falls below about 5.5.</li>
+      <li>Plants grow best in a particular soil pH range.</li>
+      <li>Acid rain has pH less than about 5.6 and damages buildings and crops.</li>
+    </ul>
+    <div class="box imp"><strong>Common mistake:</strong> pH is not the same as acidity strength in a simple way. A change of one pH unit means a tenfold change in hydrogen-ion concentration.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Important Salts</h3>
+    <p><strong>Common salt:</strong> Sodium chloride, NaCl. It is obtained from seawater and used to make many chemicals.</p>
+    <p><strong>Sodium hydroxide:</strong> NaOH, made by electrolysis of concentrated brine. It is used in soap and paper making.</p>
+    <p><strong>Bleaching powder:</strong> Calcium oxychloride, Ca(OCl)Cl. It is used to disinfect water and bleach cloth.</p>
+    <p><strong>Baking soda:</strong> Sodium hydrogencarbonate, NaHCO₃. It is used in cooking and as an antacid.</p>
+    <p><strong>Washing soda:</strong> Sodium carbonate decahydrate, Na₂CO₃·10H₂O. It removes permanent hardness of water.</p>
+    <p><strong>Plaster of Paris:</strong> Calcium sulphate hemihydrate, CaSO₄·½H₂O. It sets hard with water and is used for casts and moulds.</p>
+    <div class="box special"><strong>Water of crystallisation:</strong> The fixed number of water molecules present in one formula unit of a salt. Example: CuSO₄·5H₂O is blue vitriol.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Solved Examples</h3>
+    <p><strong>Example 1:</strong> Why does baking soda fizz with vinegar?</p>
+    <p>Baking soda is a hydrogencarbonate. It reacts with ethanoic acid in vinegar to release carbon dioxide gas.</p>
+    <div class="formula">NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂</div>
+    <p><strong>Example 2:</strong> A solution has pH 3. Is it acidic or basic?</p>
+    <p>Since pH is below 7, the solution is acidic.</p>
+    <p><strong>Example 3:</strong> Why is plaster of Paris stored in a moisture-proof container?</p>
+    <p>It absorbs moisture and sets into hard gypsum, becoming unusable.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Acid → H⁺, base → OH⁻, neutralisation → salt + water. Learn the formulae of baking soda, washing soda, bleaching powder, and plaster of Paris.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is the pH of a neutral solution?",a:"pH 7."},
+      {q:"Which gas is released when an acid reacts with a metal carbonate?",a:"Carbon dioxide."},
+      {q:"Write the formula of baking soda.",a:"NaHCO₃."},
+      {q:"What is an indicator?",a:"A substance that changes colour in acidic or basic solutions."},
+      {q:"Name the acid present in lemon.",a:"Citric acid."}
+    ],
+    short2:[
+      {q:"Why does an antacid relieve stomach pain?",a:"It neutralises excess hydrochloric acid in the stomach."},
+      {q:"What happens when dilute sulphuric acid is added to zinc?",a:"Zinc sulphate and hydrogen gas are formed: Zn + H₂SO₄ → ZnSO₄ + H₂."},
+      {q:"Define neutralisation with an example.",a:"The reaction of an acid with a base to form salt and water. HCl + NaOH → NaCl + H₂O."},
+      {q:"Why is washing soda used in laundry?",a:"It removes permanent hardness of water and helps soap lather better."}
+    ],
+    short3:[
+      {q:"Explain the importance of pH in daily life with three examples.",a:"pH is important in digestion, tooth care, agriculture, and water treatment. Stomach acid helps digestion; low mouth pH causes tooth decay; soil pH affects crop growth."},
+      {q:"How is plaster of Paris prepared and why is it stored carefully?",a:"Gypsum is heated to about 373 K to form plaster of Paris. It is stored in moisture-proof containers because moisture makes it set prematurely."},
+      {q:"Compare acids and bases in three points.",a:"Acids taste sour, turn blue litmus red, and produce H⁺ ions. Bases taste bitter, feel soapy, turn red litmus blue, and produce OH⁻ ions."}
+    ],
+    long5:[
+      {q:"Describe the preparation and uses of baking soda, washing soda, and bleaching powder.",a:"Baking soda is NaHCO₃, used in cooking and antacids. Washing soda is Na₂CO₃·10H₂O, used for softening water. Bleaching powder is Ca(OCl)Cl, used for disinfecting water and bleaching."},
+      {q:"What is pH? Explain its significance in soil, digestion, and tooth decay.",a:"pH measures hydrogen-ion concentration on a 0–14 scale. Plants need suitable soil pH; stomach acid aids digestion; below pH 5.5 tooth enamel begins to decay."}
+    ],
+    competency:[
+      {q:"A farmer finds that his soil is too acidic. Suggest a safe remedy and explain it.",a:"Add lime or slaked lime, which is basic and neutralises excess soil acid."},
+      {q:"Why should acids not be stored in metal containers?",a:"Acids react with metals to produce hydrogen gas and corrode the container."}
+    ],
+    caseBased:[
+      {q:"Case: A student tests three solutions with pH paper and obtains pH 2, pH 7, and pH 11. Identify each as acidic, neutral, or basic and give one example.",a:"pH 2 is acidic, like lemon juice. pH 7 is neutral, like pure water. pH 11 is basic, like soap solution."}
+    ],
+    assertion:[
+      {q:"Assertion: All bases are alkalis. Reason: Bases soluble in water are called alkalis.",a:"Assertion is false, but reason is true. All alkalis are bases, not all bases are alkalis."},
+      {q:"Assertion: Baking soda is used as an antacid. Reason: It is basic and neutralises stomach acid.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: pH of acid rain is less than 7. Reason: Acid rain contains dissolved acidic gases.",a:"Both are true, and the reason explains the assertion."}
+    ],
+    board:[
+      {q:"Write the chemical name and formula of bleaching powder.",a:"Calcium oxychloride, Ca(OCl)Cl."},
+      {q:"What is water of crystallisation? Give an example.",a:"Fixed water molecules in a salt formula. Example: CuSO₄·5H₂O."},
+      {q:"Explain why curd should not be stored in copper vessels.",a:"Curd is acidic and reacts with copper, producing harmful compounds."}
+    ]
+  },
+  quiz:[
+    {q:"Acids taste:",options:["Sweet","Sour","Bitter","Salty"],answer:1,explanation:"Acids are generally sour, such as lemon juice."},
+    {q:"Bases turn red litmus:",options:["Red","Blue","Colourless","Yellow"],answer:1,explanation:"Bases turn red litmus blue."},
+    {q:"A solution with pH 3 is:",options:["Acidic","Neutral","Basic","Salt"],answer:0,explanation:"pH below 7 is acidic."},
+    {q:"Pure water has pH:",options:["0","7","10","14"],answer:1,explanation:"Pure water is neutral with pH 7."},
+    {q:"Metal + acid generally gives:",options:["Oxygen","Hydrogen","Nitrogen","Chlorine"],answer:1,explanation:"Metals react with dilute acids to release hydrogen."},
+    {q:"Acid + metal carbonate gives:",options:["Hydrogen","Carbon dioxide","Oxygen","Ammonia"],answer:1,explanation:"Carbon dioxide is released and turns lime water milky."},
+    {q:"Neutralisation produces:",options:["Acid and base","Salt and water","Metal and gas","Only gas"],answer:1,explanation:"Acid and base react to form salt and water."},
+    {q:"Baking soda is:",options:["NaCl","NaHCO₃","Na₂CO₃","CaO"],answer:1,explanation:"Baking soda is sodium hydrogencarbonate."},
+    {q:"Washing soda is:",options:["NaHCO₃","Na₂CO₃·10H₂O","CaSO₄","Ca(OCl)Cl"],answer:1,explanation:"Washing soda is sodium carbonate decahydrate."},
+    {q:"Plaster of Paris is:",options:["CaSO₄·2H₂O","CaSO₄·½H₂O","CaCO₃","CaO"],answer:1,explanation:"It is calcium sulphate hemihydrate."},
+    {q:"Bleaching powder is:",options:["Ca(OCl)Cl","NaCl","NaOH","NaHCO₃"],answer:0,explanation:"Bleaching powder is calcium oxychloride."},
+    {q:"Acid rain has pH generally:",options:["Above 7","Exactly 7","Below 5.6","Above 10"],answer:2,explanation:"Acid rain is more acidic than normal rain, usually below pH 5.6."},
+    {q:"An antacid contains a:",options:["Strong acid","Base","Neutral salt","Metal"],answer:1,explanation:"An antacid is basic and neutralises excess stomach acid."},
+    {q:"Which acid is present in vinegar?",options:["Citric acid","Lactic acid","Ethanoic acid","Sulphuric acid"],answer:2,explanation:"Vinegar contains ethanoic acid."},
+    {q:"Tooth decay begins when mouth pH falls below about:",options:["7.5","6.5","5.5","4.0"],answer:2,explanation:"Enamel begins to corrode below pH 5.5."}
+  ]
+};
+
+CHAPTER_CONTENT[3] = {
+  title:"Metals and Non-metals",
+  subtitle:"Properties, reactivity, ionic compounds, metallurgy, and corrosion.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 3 • Chemistry</div>
+    <h2>Metals and Non-metals</h2>
+    <p>Metals build bridges and wires; non-metals sustain life and form acids. Their properties depend on how their electrons behave.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> reactivity series, ionic compounds, extraction of metals, corrosion, alloys, and the difference between metals and non-metals.</div>
+
+  <div class="note-block">
+    <h3>1. Physical Properties</h3>
+    <p>Metals are generally lustrous, malleable, ductile, sonorous, and good conductors of heat and electricity. Non-metals are generally brittle, poor conductors, and non-sonorous.</p>
+    <div class="box special"><strong>Exceptions:</strong> Mercury is a liquid metal. Graphite is a non-metal that conducts electricity. Iodine is a lustrous non-metal.</div>
+    <p>Metals lose electrons to form positive ions, while non-metals gain electrons to form negative ions.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 330" role="img" aria-label="Reactivity series of metals from most reactive to least reactive">
+      <rect width="720" height="330" rx="22" fill="#fffdf5"/>
+      <text x="360" y="32" text-anchor="middle" fill="#0f172a" font-size="21" font-weight="700">Reactivity Series</text>
+      <rect x="210" y="54" width="300" height="34" rx="10" fill="#dc2626"/>
+      <text x="360" y="77" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">Potassium (K) — most reactive</text>
+      <rect x="210" y="94" width="300" height="30" rx="10" fill="#f97316"/>
+      <text x="360" y="115" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Sodium (Na)</text>
+      <rect x="210" y="130" width="300" height="30" rx="10" fill="#f59e0b"/>
+      <text x="360" y="151" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Calcium (Ca)</text>
+      <rect x="210" y="166" width="300" height="30" rx="10" fill="#eab308"/>
+      <text x="360" y="187" text-anchor="middle" fill="#422006" font-size="14" font-weight="700">Magnesium (Mg)</text>
+      <rect x="210" y="202" width="300" height="30" rx="10" fill="#84cc16"/>
+      <text x="360" y="223" text-anchor="middle" fill="#1a2e05" font-size="14" font-weight="700">Aluminium (Al)</text>
+      <rect x="210" y="238" width="300" height="30" rx="10" fill="#22c55e"/>
+      <text x="360" y="259" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Zinc (Zn)</text>
+      <rect x="210" y="274" width="300" height="30" rx="10" fill="#0ea5e9"/>
+      <text x="360" y="295" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Iron (Fe) → Lead → Copper → Gold</text>
+    </svg>
+    <figcaption>Reactivity decreases as we move down the series.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Chemical Properties and Displacement</h3>
+    <p>Metals react with oxygen to form metal oxides. Some oxides are basic, some are amphoteric, and some are neutral.</p>
+    <p>A more reactive metal displaces a less reactive metal from its salt solution.</p>
+    <div class="formula">Fe + CuSO₄ → FeSO₄ + Cu</div>
+    <p>Iron is more reactive than copper, so it displaces copper and the blue colour fades.</p>
+    <div class="box imp"><strong>Common mistake:</strong> Copper cannot displace iron because copper is less reactive than iron.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>3. Ionic Compounds</h3>
+    <p>Metals lose electrons and non-metals gain electrons. The oppositely charged ions attract each other and form an ionic bond.</p>
+    <div class="formula">Na → Na⁺ + e⁻ &nbsp;&nbsp; Cl + e⁻ → Cl⁻</div>
+    <p>Ionic compounds have high melting points, are usually soluble in water, and conduct electricity when molten or dissolved.</p>
+    <div class="box def"><strong>Ionic bond:</strong> The strong electrostatic force of attraction between oppositely charged ions.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 240" role="img" aria-label="Formation of sodium chloride ionic bond">
+      <rect width="680" height="240" rx="22" fill="#fffdf5"/>
+      <circle cx="160" cy="120" r="55" fill="#fca5a5" stroke="#dc2626" stroke-width="3"/>
+      <text x="160" y="114" text-anchor="middle" fill="#7f1d1d" font-size="26" font-weight="700">Na</text>
+      <text x="160" y="140" text-anchor="middle" fill="#7f1d1d" font-size="14">loses 1 e⁻</text>
+      <circle cx="520" cy="120" r="55" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+      <text x="520" y="114" text-anchor="middle" fill="#1e3a8a" font-size="26" font-weight="700">Cl</text>
+      <text x="520" y="140" text-anchor="middle" fill="#1e3a8a" font-size="14">gains 1 e⁻</text>
+      <path d="M235 120 H445" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow3)"/>
+      <defs><marker id="arrow3" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/></marker></defs>
+      <text x="340" y="105" text-anchor="middle" fill="#0f766e" font-size="16" font-weight="700">electron transfer</text>
+      <rect x="235" y="170" width="210" height="42" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+      <text x="340" y="197" text-anchor="middle" fill="#166534" font-size="17" font-weight="700">Na⁺ Cl⁻ (NaCl)</text>
+    </svg>
+    <figcaption>Sodium loses an electron; chlorine gains it. The ions attract each other.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>4. Extraction of Metals</h3>
+    <p>Metals are extracted from ores. The method depends on the reactivity of the metal.</p>
+    <ul>
+      <li><strong>Concentration:</strong> Removing unwanted rocky material from the ore.</li>
+      <li><strong>Roasting:</strong> Heating a sulphide ore strongly in air to form an oxide.</li>
+      <li><strong>Calcination:</strong> Heating a carbonate ore strongly in limited air to form an oxide.</li>
+      <li><strong>Reduction:</strong> Converting metal oxide to metal using carbon, aluminium, or electrolysis.</li>
+      <li><strong>Refining:</strong> Purifying the crude metal, often by electrolytic refining.</li>
+    </ul>
+    <div class="formula">Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat</div>
+    <p>This is the thermite reaction, used to weld railway tracks.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Corrosion and Alloys</h3>
+    <p>Corrosion damages metals by reaction with moisture, air, or chemicals. Rusting of iron, tarnishing of silver, and green coating on copper are examples.</p>
+    <p>Prevention methods include painting, oiling, greasing, galvanising, electroplating, and alloying.</p>
+    <div class="box def"><strong>Alloy:</strong> A homogeneous mixture of a metal with one or more metals or non-metals. Brass is copper and zinc; bronze is copper and tin; steel is iron with carbon.</div>
+    <div class="box special"><strong>Why alloys are useful:</strong> They often have better strength, resistance to corrosion, or electrical properties than pure metals.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>6. Solved Examples</h3>
+    <p><strong>Example 1:</strong> Why is sodium stored in kerosene?</p>
+    <p>Sodium is very reactive and catches fire in air or water. Kerosene prevents contact with moisture and oxygen.</p>
+    <p><strong>Example 2:</strong> Which metal can displace zinc from zinc sulphate?</p>
+    <p>Any metal above zinc in the reactivity series, such as magnesium or aluminium.</p>
+    <p><strong>Example 3:</strong> Why does an ionic compound conduct electricity when molten?</p>
+    <p>Its ions become free to move when melted, so they carry charge.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> More reactive metals displace less reactive ones. Ionic compounds conduct when molten or dissolved. Roasting uses sulphide ores; calcination uses carbonate ores.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"Which metal is liquid at room temperature?",a:"Mercury."},
+      {q:"Name a non-metal that conducts electricity.",a:"Graphite."},
+      {q:"What is an alloy?",a:"A homogeneous mixture of a metal with other elements."},
+      {q:"Which gas is produced when a metal reacts with a dilute acid?",a:"Hydrogen."},
+      {q:"What is corrosion?",a:"The gradual damage of a metal by air, moisture, or chemicals."}
+    ],
+    short2:[
+      {q:"Why is galvanisation used?",a:"A zinc coating protects iron from rusting because zinc is more reactive and corrodes instead of iron."},
+      {q:"Why do ionic compounds have high melting points?",a:"Strong electrostatic forces between oppositely charged ions require a lot of energy to break."},
+      {q:"What is roasting? Give an example.",a:"Heating a sulphide ore in air to form an oxide. Example: 2ZnS + 3O₂ → 2ZnO + 2SO₂."},
+      {q:"Why is copper used for electrical wiring?",a:"Copper is an excellent conductor and is ductile, so it can be drawn into wires."}
+    ],
+    short3:[
+      {q:"Explain the extraction of a metal from its oxide with an example.",a:"Metal oxides are reduced to metals using carbon or a more reactive metal. Example: ZnO + C → Zn + CO."},
+      {q:"Compare metals and non-metals with three properties.",a:"Metals are lustrous, malleable, ductile, and conduct electricity. Non-metals are generally brittle, non-lustrous, and poor conductors."},
+      {q:"What is an alloy? Give two examples and one advantage.",a:"An alloy is a mixture of metals or a metal with a non-metal. Brass and steel are examples. Alloys often resist corrosion better."}
+    ],
+    long5:[
+      {q:"Describe the steps involved in metallurgy.",a:"Ore concentration removes gangue. Roasting or calcination converts ore to oxide. Reduction gives crude metal. Refining purifies the metal, often by electrolysis."},
+      {q:"Explain corrosion of iron and four methods to prevent it.",a:"Iron rusts in oxygen and moisture, forming hydrated iron(III) oxide. Prevention: painting, oiling, galvanising, electroplating, and alloying."}
+    ],
+    competency:[
+      {q:"A piece of iron is left in moist air and another is painted. Compare what happens.",a:"The unpainted iron rusts because oxygen and moisture reach it. The painted iron is protected because the coating blocks contact."},
+      {q:"Why can aluminium displace iron from iron oxide but copper cannot?",a:"Aluminium is more reactive than iron, while copper is less reactive."}
+    ],
+    caseBased:[
+      {q:"Case: A metal M reacts with dilute acid to give hydrogen and forms a sulphate salt. It is also used in galvanisation. Identify M and explain.",a:"M is zinc. It is above hydrogen in the reactivity series and is used to coat iron."}
+    ],
+    assertion:[
+      {q:"Assertion: Ionic compounds conduct electricity in molten state. Reason: Ions become mobile when melted.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Copper cannot displace zinc from zinc sulphate. Reason: Copper is less reactive than zinc.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Alloys are always weaker than pure metals. Reason: Alloys contain only metals.",a:"Both assertion and reason are false."}
+    ],
+    board:[
+      {q:"Write the equation for the thermite reaction and state one use.",a:"Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat. It is used for welding railway tracks."},
+      {q:"Why is sodium kept under kerosene?",a:"It is highly reactive and would react with air or moisture."},
+      {q:"Name two alloys and their constituents.",a:"Brass: copper and zinc. Bronze: copper and tin."}
+    ]
+  },
+  quiz:[
+    {q:"Which metal is liquid at room temperature?",options:["Mercury","Iron","Copper","Zinc"],answer:0,explanation:"Mercury is the only metal liquid at ordinary room temperature."},
+    {q:"Which non-metal conducts electricity?",options:["Sulphur","Graphite","Iodine","Phosphorus"],answer:1,explanation:"Graphite has free electrons and conducts electricity."},
+    {q:"The most reactive metal in the given list is:",options:["Gold","Copper","Potassium","Iron"],answer:2,explanation:"Potassium is near the top of the reactivity series."},
+    {q:"Which metal is least reactive?",options:["Gold","Zinc","Iron","Magnesium"],answer:0,explanation:"Gold is very unreactive and occurs in the free state."},
+    {q:"Ionic compounds generally have:",options:["Low melting points","High melting points","No ions","Only covalent bonds"],answer:1,explanation:"Strong electrostatic forces give high melting points."},
+    {q:"Ionic compounds conduct electricity when:",options:["Solid","Molten or dissolved","Dry","Frozen"],answer:1,explanation:"Ions become mobile in molten or aqueous states."},
+    {q:"Galvanisation coats iron with:",options:["Copper","Zinc","Silver","Gold"],answer:1,explanation:"Zinc protects iron from rusting."},
+    {q:"Brass is an alloy of:",options:["Copper and zinc","Copper and tin","Iron and carbon","Aluminium and copper"],answer:0,explanation:"Brass contains copper and zinc."},
+    {q:"Which oxide is amphoteric?",options:["Na₂O","MgO","Al₂O₃","CO"],answer:2,explanation:"Aluminium oxide reacts with both acids and bases."},
+    {q:"A more reactive metal can:",options:["Displace a less reactive metal","Never react","Only form alloys","Only corrode"],answer:0,explanation:"More reactive metals displace less reactive ones from salt solutions."},
+    {q:"Roasting is used for:",options:["Carbonate ores","Sulphide ores","Pure metals","Alloys"],answer:1,explanation:"Sulphide ores are heated in air to form oxides."},
+    {q:"Calcination is used for:",options:["Sulphide ores","Carbonate ores","Chloride salts","Alloys"],answer:1,explanation:"Carbonate ores are heated to form oxides."},
+    {q:"The thermite reaction uses:",options:["Iron oxide and aluminium","Copper and zinc","Sodium and water","Carbon and oxygen"],answer:0,explanation:"Aluminium reduces iron oxide in a highly exothermic reaction."},
+    {q:"Rusting of iron is an example of:",options:["Corrosion","Neutralisation","Decomposition","Sublimation"],answer:0,explanation:"Rusting is corrosion of iron."},
+    {q:"Non-metals are generally:",options:["Malleable","Ductile","Brittle","Sonorous"],answer:2,explanation:"Solid non-metals are usually brittle."}
+  ]
+};
+
+CHAPTER_CONTENT[4] = {
+  title:"Carbon and Its Compounds",
+  subtitle:"The versatile element behind fuels, plastics, soaps, and life itself.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 4 • Chemistry</div>
+    <h2>Carbon and Its Compounds</h2>
+    <p>Carbon forms millions of compounds because it can bond with itself and with many other elements.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> covalent bonding, catenation, homologous series, functional groups, ethanol, ethanoic acid, soaps, and detergents.</div>
+
+  <div class="note-block">
+    <h3>1. Why Carbon is Unique</h3>
+    <p>Carbon has four valence electrons, so it forms four covalent bonds. This property is called <strong>tetravalency</strong>.</p>
+    <p>Carbon atoms can link with one another to form long chains, branched chains, and rings. This is called <strong>catenation</strong>.</p>
+    <div class="box def"><strong>Covalent bond:</strong> A bond formed by the sharing of electrons between two atoms.</div>
+    <p>Carbon exists in different forms called allotropes: diamond, graphite, and fullerene. Diamond is very hard; graphite is soft and conducts electricity.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 250" role="img" aria-label="Covalent bonding in methane">
+      <rect width="680" height="250" rx="22" fill="#fffdf5"/>
+      <circle cx="340" cy="120" r="42" fill="#334155"/>
+      <text x="340" y="128" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">C</text>
+      <circle cx="340" cy="35" r="24" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="340" y="42" text-anchor="middle" fill="#1e3a8a" font-size="17" font-weight="700">H</text>
+      <circle cx="340" cy="205" r="24" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="340" y="212" text-anchor="middle" fill="#1e3a8a" font-size="17" font-weight="700">H</text>
+      <circle cx="255" cy="120" r="24" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="255" y="127" text-anchor="middle" fill="#1e3a8a" font-size="17" font-weight="700">H</text>
+      <circle cx="425" cy="120" r="24" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <text x="425" y="127" text-anchor="middle" fill="#1e3a8a" font-size="17" font-weight="700">H</text>
+      <path d="M340 78 V58 M340 162 V182 M298 120 H280 M382 120 H400" stroke="#0f766e" stroke-width="4"/>
+      <text x="340" y="240" text-anchor="middle" fill="#475569" font-size="13">Four shared electron pairs — methane, CH₄</text>
+    </svg>
+    <figcaption>Carbon shares four pairs of electrons in methane.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>2. Homologous Series and Functional Groups</h3>
+    <p>A homologous series is a family of carbon compounds with the same functional group and similar chemical properties. Successive members differ by one CH₂ unit.</p>
+    <table>
+      <tr><th>Functional group</th><th>Formula</th><th>Example</th></tr>
+      <tr><td>Alcohol</td><td>—OH</td><td>Ethanol, C₂H₅OH</td></tr>
+      <tr><td>Aldehyde</td><td>—CHO</td><td>Ethanal</td></tr>
+      <tr><td>Ketone</td><td>—CO—</td><td>Propanone</td></tr>
+      <tr><td>Carboxylic acid</td><td>—COOH</td><td>Ethanoic acid</td></tr>
+      <tr><td>Halide</td><td>—X</td><td>Chloroethane</td></tr>
+    </table>
+    <div class="box special"><strong>Remember:</strong> The functional group decides the characteristic chemical properties of a carbon compound.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>3. Chemical Properties of Carbon Compounds</h3>
+    <p><strong>Combustion:</strong> Carbon compounds burn in oxygen to give carbon dioxide, water, and heat.</p>
+    <div class="formula">CH₄ + 2O₂ → CO₂ + 2H₂O + heat</div>
+    <p><strong>Oxidation:</strong> Alcohols can be oxidised to carboxylic acids using oxidising agents.</p>
+    <p><strong>Addition:</strong> Unsaturated compounds add hydrogen in the presence of nickel to become saturated.</p>
+    <p><strong>Substitution:</strong> In saturated compounds, hydrogen can be replaced by another atom. Example: CH₄ + Cl₂ → CH₃Cl + HCl in sunlight.</p>
+  </div>
+
+  <div class="note-block">
+    <h3>4. Ethanol and Ethanoic Acid</h3>
+    <p><strong>Ethanol, C₂H₅OH:</strong> A colourless liquid used in alcoholic drinks, sanitizers, and as a fuel. It is oxidised in the body and can damage the liver if consumed excessively.</p>
+    <p><strong>Ethanoic acid, CH₃COOH:</strong> A weak acid that gives vinegar its sour taste. It reacts with bases and carbonates.</p>
+    <div class="formula">CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂</div>
+    <div class="box imp"><strong>Safety:</strong> Ethanol is flammable and must be kept away from flames. Ethanoic acid is corrosive in concentrated form.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Soaps and Detergents</h3>
+    <p>Soap is a sodium or potassium salt of a long-chain fatty acid. Its molecule has a hydrophilic head and a hydrophobic tail.</p>
+    <p>In water, soap molecules form clusters called <strong>micelles</strong>. The tails trap oil and dirt, while the heads stay in water, allowing dirt to be washed away.</p>
+    <div class="box def"><strong>Micelle:</strong> A spherical cluster of soap molecules with hydrophobic tails inside and hydrophilic heads outside.</div>
+    <p>Detergents are synthetic cleansing agents. They work even in hard water because they do not form insoluble scum with calcium and magnesium ions.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 260" role="img" aria-label="Soap micelle trapping oil and dirt in water">
+      <rect width="680" height="260" rx="22" fill="#fffdf5"/>
+      <circle cx="340" cy="125" r="88" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" stroke-dasharray="6 5"/>
+      <circle cx="340" cy="125" r="38" fill="#f59e0b"/>
+      <text x="340" y="131" text-anchor="middle" fill="#78350f" font-size="14" font-weight="700">Oil / dirt</text>
+      <g stroke="#0f766e" stroke-width="4">
+        <line x1="340" y1="87" x2="340" y2="52"/>
+        <line x1="378" y1="108" x2="410" y2="80"/>
+        <line x1="378" y1="142" x2="410" y2="170"/>
+        <line x1="340" y1="163" x2="340" y2="198"/>
+        <line x1="302" y1="142" x2="270" y2="170"/>
+        <line x1="302" y1="108" x2="270" y2="80"/>
+      </g>
+      <g fill="#1d4ed8">
+        <circle cx="340" cy="48" r="7"/>
+        <circle cx="414" cy="76" r="7"/>
+        <circle cx="414" cy="174" r="7"/>
+        <circle cx="340" cy="202" r="7"/>
+        <circle cx="266" cy="174" r="7"/>
+        <circle cx="266" cy="76" r="7"/>
+      </g>
+      <text x="340" y="238" text-anchor="middle" fill="#475569" font-size="13">Hydrophilic heads outside; hydrophobic tails inside the oil droplet.</text>
+    </svg>
+    <figcaption>A soap micelle traps oily dirt and lifts it into water.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>6. Solved Examples</h3>
+    <p><strong>Example 1:</strong> Why is carbon tetravalent?</p>
+    <p>Carbon has four valence electrons and needs four more to complete its octet, so it forms four covalent bonds.</p>
+    <p><strong>Example 2:</strong> Write the product when ethanol is oxidised.</p>
+    <p>Ethanol is oxidised to ethanoic acid using an oxidising agent.</p>
+    <p><strong>Example 3:</strong> Why does soap not work well in hard water?</p>
+    <p>It forms insoluble calcium and magnesium salts called scum, wasting soap.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> Carbon is tetravalent and shows catenation. Functional groups decide properties. Soap forms micelles; detergents work in hard water.</div>
+  `,
+  questions:{
+    veryShort:[
+      {q:"What is tetravalency?",a:"The ability of an atom to form four covalent bonds."},
+      {q:"Name the functional group in ethanol.",a:"Alcohol group, —OH."},
+      {q:"What is a homologous series?",a:"A family of compounds with the same functional group and similar properties."},
+      {q:"What is vinegar?",a:"A dilute solution of ethanoic acid."},
+      {q:"What is a micelle?",a:"A cluster of soap molecules that traps oily dirt."}
+    ],
+    short2:[
+      {q:"Why does carbon form a large number of compounds?",a:"Carbon shows tetravalency and catenation, allowing chains, branches, and rings with many elements."},
+      {q:"What happens when ethanoic acid reacts with sodium hydrogencarbonate?",a:"Sodium ethanoate, water, and carbon dioxide are formed."},
+      {q:"Why are detergents better than soaps in hard water?",a:"Detergents do not form insoluble scum with calcium and magnesium ions."},
+      {q:"Distinguish between saturated and unsaturated compounds.",a:"Saturated compounds have only single bonds; unsaturated compounds have double or triple bonds."}
+    ],
+    short3:[
+      {q:"Explain the cleansing action of soap.",a:"Soap has a hydrophilic head and hydrophobic tail. The tail traps oil, the head stays in water, and the micelle is washed away."},
+      {q:"Describe two chemical properties of ethanol.",a:"It burns in oxygen to give carbon dioxide and water. It is oxidised to ethanoic acid by oxidising agents."},
+      {q:"What are functional groups? Give three examples.",a:"Groups that determine the properties of carbon compounds. Examples: —OH alcohol, —COOH carboxylic acid, —CHO aldehyde."}
+    ],
+    long5:[
+      {q:"Explain covalent bonding in carbon with the example of methane.",a:"Carbon shares its four valence electrons with four hydrogen atoms, forming four single covalent bonds. The molecule is CH₄."},
+      {q:"Compare soaps and detergents in five points.",a:"Soaps are fatty-acid salts; detergents are synthetic. Soaps form scum in hard water; detergents do not. Detergents are often stronger and used in shampoos and washing powders."}
+    ],
+    competency:[
+      {q:"A student adds dilute ethanoic acid to baking soda. Predict the observation.",a:"Brisk effervescence of carbon dioxide gas is seen."},
+      {q:"Why should ethanol not be heated over a direct flame?",a:"Ethanol is highly flammable and can catch fire."}
+    ],
+    caseBased:[
+      {q:"Case: A compound X has the formula C₂H₅OH. Identify X and name its functional group. State one use.",a:"X is ethanol. Its functional group is alcohol (—OH). It is used in sanitizers and as a fuel."}
+    ],
+    assertion:[
+      {q:"Assertion: Carbon forms covalent bonds. Reason: Carbon shares electrons rather than transferring them.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Soap forms scum in hard water. Reason: Calcium and magnesium salts of soap are insoluble.",a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: All carbon compounds are ionic. Reason: Carbon has four valence electrons.",a:"Assertion is false; reason is true. Most carbon compounds are covalent."}
+    ],
+    board:[
+      {q:"Write the equation for the combustion of methane.",a:"CH₄ + 2O₂ → CO₂ + 2H₂O + heat."},
+      {q:"What is catenation?",a:"The ability of carbon atoms to bond with one another to form chains and rings."},
+      {q:"Why is ethanoic acid called a weak acid?",a:"It ionises only partially in water."}
+    ]
+  },
+  quiz:[
+    {q:"Carbon has a valency of:",options:["1","2","3","4"],answer:3,explanation:"Carbon has four valence electrons and forms four bonds."},
+    {q:"The ability of carbon to form long chains is called:",options:["Catenation","Isomerism","Allotropy","Combustion"],answer:0,explanation:"Catenation is self-linking of carbon atoms."},
+    {q:"A covalent bond is formed by:",options:["Transfer of electrons","Sharing of electrons","Loss of protons","Gain of neutrons"],answer:1,explanation:"Covalent bonds involve shared electron pairs."},
+    {q:"The formula of methane is:",options:["CH₄","C₂H₆","C₂H₄","CH₃OH"],answer:0,explanation:"Methane has one carbon and four hydrogen atoms."},
+    {q:"Ethanol is:",options:["CH₃COOH","C₂H₅OH","CH₄","C₂H₄"],answer:1,explanation:"Ethanol is C₂H₅OH."},
+    {q:"Ethanoic acid is:",options:["CH₃COOH","C₂H₅OH","CH₄","C₂H₆"],answer:0,explanation:"Ethanoic acid is CH₃COOH."},
+    {q:"The functional group —OH represents:",options:["Aldehyde","Alcohol","Ketone","Carboxylic acid"],answer:1,explanation:"—OH is the alcohol group."},
+    {q:"The functional group —CHO represents:",options:["Alcohol","Aldehyde","Ketone","Acid"],answer:1,explanation:"—CHO is the aldehyde group."},
+    {q:"Successive members of a homologous series differ by:",options:["CH₂","CO₂","H₂O","O₂"],answer:0,explanation:"They differ by one CH₂ unit."},
+    {q:"Ethene is:",options:["Saturated","Unsaturated","Ionic","An acid"],answer:1,explanation:"Ethene contains a carbon–carbon double bond."},
+    {q:"Hydrogen adds to ethene in the presence of:",options:["Nickel","Sodium","Chlorine","Copper"],answer:0,explanation:"Nickel catalyses hydrogenation."},
+    {q:"Methane reacts with chlorine in sunlight by:",options:["Addition","Substitution","Neutralisation","Reduction"],answer:1,explanation:"Hydrogen atoms are replaced by chlorine."},
+    {q:"Soap molecules form:",options:["Micelles","Crystals","Ions","Precipitates"],answer:0,explanation:"Soap forms micelles around oily dirt."},
+    {q:"Detergents work in hard water because they:",options:["Form scum","Do not form scum","Are acids","Are ionic"],answer:1,explanation:"They do not form insoluble salts with hard-water ions."},
+    {q:"Vinegar contains about 5–8% of:",options:["Ethanol","Ethanoic acid","Citric acid","Sulphuric acid"],answer:1,explanation:"Vinegar is a dilute solution of ethanoic acid."}
+  ]
+};
+
+/* ============================================================
+   UPDATE QUIZ HUB TO SHOW CHAPTERS 1–4
+   Replace the existing renderQuizHub function with this one.
+   ============================================================ */
+
+function renderQuizHub(app){
+  setActiveNav("Quiz & Tests");
+  const available = Object.keys(CHAPTER_CONTENT).map(Number).sort((a,b) => a-b);
+  app.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h3>Quiz & Chapter Tests</h3>
+        <p>Check your understanding with instant feedback and explanations.</p>
+      </div>
+    </div>
+    <div class="chapter-grid">
+      ${available.map(id => {
+        const ch = CHAPTERS.find(c => c.id === id);
+        const score = quizScores[id];
+        if(!ch) return "";
+        return `
+          <article class="chapter-card" style="--c1:${ch.color};--c2:${ch.color2}">
+            <div class="card-top">
+              <div class="chapter-no">${ch.id}</div>
+              <span class="tag">${categoryLabel(ch.cat)}</span>
+            </div>
+            <h4>${ch.name}</h4>
+            <p>${CHAPTER_CONTENT[id].quiz.length} MCQs with instant checking and explanations.</p>
+            <div class="card-foot">
+              <span class="tag">${score ? "Best: " + score.percent + "%" : "Not attempted"}</span>
+              <button class="open-btn" onclick="openChapter(${id})">Start Test</button>
+            </div>
+          </article>
+        `;
+      }).join("")}
+    </div>
+    <div class="box exam" style="margin-top:18px">
+      <strong>How to use quizzes:</strong> Attempt without looking at the notes. Submit once. Read every explanation, then revise only the questions you missed.
+    </div>
+  `;
+}
+
+/* ============================================================
+   UPDATE IMPORTANT QUESTIONS TO SHOW CHAPTERS 1–4
+   Replace the existing renderQuestions function with this one.
+   ============================================================ */
+
+function renderQuestions(app){
+  setActiveNav("Important Questions");
+  const available = Object.keys(CHAPTER_CONTENT).map(Number).sort((a,b) => a-b);
+  app.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h3>Important Questions</h3>
+        <p>Chapter-wise board-pattern questions with answers.</p>
+      </div>
+    </div>
+    ${available.map(id => {
+      const ch = CHAPTERS.find(c => c.id === id);
+      const c = CHAPTER_CONTENT[id];
+      if(!ch || !c) return "";
+      return `
+        <div class="notebook" style="margin-bottom:18px">
+          <div class="chapter-hero">
+            <div class="kicker">Chapter ${ch.id} • ${categoryLabel(ch.cat)}</div>
+            <h2>${ch.name}</h2>
+            <p>${ch.desc}</p>
+          </div>
+          ${renderQuestionGroup("Very Short Answer Questions", c.questions.veryShort)}
+          ${renderQuestionGroup("Short Answer Questions — 2 marks", c.questions.short2)}
+          ${renderQuestionGroup("Short Answer Questions — 3 marks", c.questions.short3)}
+          ${renderQuestionGroup("Long Answer Questions — 5 marks", c.questions.long5)}
+          ${renderQuestionGroup("Competency-Based Questions", c.questions.competency)}
+          ${renderQuestionGroup("Case-Based Question", c.questions.caseBased)}
+          ${renderQuestionGroup("Assertion and Reason", c.questions.assertion)}
+          ${renderQuestionGroup("Board-Pattern Questions", c.questions.board)}
+        </div>
+      `;
+    }).join("")}
+  `;
+}
+</script>
