@@ -39,7 +39,17 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  margin:0;
+  
+<nav class="main-navigation">
+  <button onclick="showSection('longNotes')">
+    📖 Long Notes
+  </button>
+
+  <button onclick="showSection('shortNotes')">
+    📘 Short Notes / Quick Revision
+  </button>
+</nav>
+margin:0;
   font-family:"Nunito","Segoe UI",system-ui,-apple-system,sans-serif;
   background:
     radial-gradient(circle at 12% 4%, rgba(20,184,166,.14), transparent 26rem),
