@@ -1,259 +1,1319 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CBSE CLASS 10 SCIENCE • All 13 Chapters (2026–27)</title>
-  <style>
-    :root {
-      --bg: #eef3fb;
-      --paper: #fffdf7;
-      --line: rgba(59, 130, 246, 0.14);
-      --margin: rgba(239, 68, 68, 0.35);
-      --surface: #ffffff;
-      --surface-2: #f1f5f9;
-      --border: #cbd5e1;
-      --ink: #111827;
-      --blue: #1d4ed8;
-      --red: #dc2626;
-      --green: #047857;
-      --purple: #6d28d9;
-      --orange: #ea580c;
-    }
-    [data-theme="dark"] {
-      --bg: #0b1120;
-      --paper: #131c31;
-      --line: rgba(148, 163, 184, 0.12);
-      --margin: rgba(248, 113, 113, 0.32);
-      --surface: #182238;
-      --surface-2: #22304d;
-      --border: #334155;
-      --ink: #e2e8f0;
-      --blue: #60a5fa;
-      --red: #f87171;
-      --green: #34d399;
-      --purple: #c084fc;
-      --orange: #fb923c;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-      background: linear-gradient(135deg, #fce7f3 0%, var(--bg) 45%, #dcfce7 100%);
-      color: var(--ink);
-      line-height: 1.7;
-    }
-    [data-theme="dark"] body { background: var(--bg); }
-    header {
-      position: sticky; top: 0; z-index: 40;
-      background: var(--surface); border-bottom: 1px solid var(--border);
-      padding: 10px 12px;
-    }
-    .head-in { max-width: 1120px; margin: 0 auto; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-    .brand { font-weight: 800; color: var(--blue); margin-right: auto; font-size: 1.05rem; }
-    .btn {
-      border: 1px solid var(--border); background: var(--surface-2); color: var(--ink);
-      padding: 6px 10px; border-radius: 9px; font-weight: 700; font-size: 0.84rem; cursor: pointer;
-    }
-    .btn.primary { background: var(--blue); color: #fff; border-color: var(--blue); }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 14px 12px 60px; }
-    .hero {
-      background: linear-gradient(135deg, #0f172a, #1e3a8a 55%, #0f766e);
-      color: #fff; border-radius: 20px; padding: 20px 16px; margin-bottom: 14px;
-    }
-    .hero h1 { margin: 4px 0; font-size: clamp(1.65rem, 4vw, 2.45rem); }
-    .search { width: 100%; max-width: 520px; padding: 10px 12px; border-radius: 11px; border: none; margin-top: 8px; font-size: 0.95rem; }
-    .chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 12px; }
-    .card {
-      background: var(--surface); border: 1px solid var(--border); border-top: 5px solid var(--blue);
-      border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 8px;
-    }
-    .card h3 { margin: 0; font-size: 1.12rem; color: var(--blue); }
-    .notebook {
-      background-color: var(--paper);
-      background-image:
-        linear-gradient(90deg, transparent 34px, var(--margin) 34px, var(--margin) 36px, transparent 36px),
-        repeating-linear-gradient(to bottom, transparent 0, transparent 30px, var(--line) 30px, var(--line) 31px);
-      border: 1.5px solid var(--border); border-radius: 18px; padding: 18px 14px 24px 46px;
-    }
-    .ch-h { margin: 6px 0; font-size: 1.65rem; color: var(--purple); font-style: italic; }
-    .sec-h { margin: 16px 0 6px; font-size: 1.12rem; color: var(--blue); border-bottom: 2px dashed var(--border); padding-bottom: 4px; }
-    .box { background: var(--surface); border: 1px solid var(--border); border-left: 5px solid var(--green); border-radius: 12px; padding: 12px; margin: 10px 0; }
-    .formula { font-family: ui-monospace, Consolas, monospace; color: var(--orange); font-weight: 700; border-left-color: var(--orange); }
-    .svg-box { background: #fff; color: #0f172a; border: 1px solid var(--border); border-radius: 12px; padding: 10px; margin: 10px 0; text-align: center; }
-    .qa { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--blue); border-radius: 10px; padding: 10px 12px; margin: 8px 0; }
-    .opt { display: block; width: 100%; text-align: left; margin-top: 6px; padding: 9px 11px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface-2); color: var(--ink); font-weight: 600; cursor: pointer; }
-    .opt.ok { background: rgba(22,163,74,.22); border-color: #16a34a; }
-    .opt.bad { background: rgba(220,38,38,.2); border-color: #dc2626; }
-    .row { display: flex; gap: 8px; justify-content: space-between; flex-wrap: wrap; margin-top: 12px; }
-    @media print { header, .btn, .search, .chips { display: none !important; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f766e">
+<title>CBSE Class 10 Science — Learn • Understand • Practise • Succeed</title>
+<style>
+:root{
+  --bg:#f8f5ec;
+  --paper:#fffdf7;
+  --paper-2:#fffaf0;
+  --ink:#172033;
+  --muted:#5f6b7a;
+  --line:rgba(59,130,246,.22);
+  --brand:#0f766e;
+  --brand-2:#0d9488;
+  --accent:#f59e0b;
+  --red:#dc2626;
+  --green:#15803d;
+  --purple:#7e22ce;
+  --blue:#1d4ed8;
+  --card:#ffffff;
+  --shadow:0 14px 40px rgba(15,23,42,.10);
+  --shadow-sm:0 8px 22px rgba(15,23,42,.08);
+  --radius:22px;
+}
+[data-theme="dark"]{
+  --bg:#0b1220;
+  --paper:#111a2b;
+  --paper-2:#0f172a;
+  --ink:#e8eef8;
+  --muted:#a9b6c8;
+  --line:rgba(96,165,250,.16);
+  --card:#111a2b;
+  --shadow:0 16px 44px rgba(0,0,0,.36);
+  --shadow-sm:0 8px 24px rgba(0,0,0,.28);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Nunito","Segoe UI",system-ui,-apple-system,sans-serif;
+  background:
+    radial-gradient(circle at 12% 4%, rgba(20,184,166,.14), transparent 26rem),
+    radial-gradient(circle at 88% 10%, rgba(245,158,11,.12), transparent 24rem),
+    var(--bg);
+  color:var(--ink);
+  line-height:1.7;
+  transition:background .25s,color .25s;
+}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:var(--brand)}
+.topbar{
+  position:sticky;top:0;z-index:40;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:12px 18px;
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(148,163,184,.18);
+}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-badge{
+  width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#0f766e,#0ea5e9);
+  color:white;font-size:22px;box-shadow:0 8px 20px rgba(14,116,144,.28);
+  flex:none;
+}
+.brand h1{font-size:1rem;line-height:1.15;margin:0;letter-spacing:.2px}
+.brand small{display:block;color:var(--muted);font-size:.7rem;font-weight:700}
+.icon-btn{
+  border:1px solid rgba(148,163,184,.35);background:var(--card);color:var(--ink);
+  width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+  font-size:1.05rem;box-shadow:var(--shadow-sm);
+}
+.nav-wrap{
+  position:sticky;top:67px;z-index:35;
+  background:color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(148,163,184,.12);
+}
+.main-nav{
+  display:flex;gap:8px;overflow-x:auto;padding:10px 14px;scrollbar-width:none;
+}
+.main-nav::-webkit-scrollbar{display:none}
+.nav-btn{
+  flex:0 0 auto;border:1px solid rgba(148,163,184,.28);
+  background:var(--card);color:var(--muted);border-radius:999px;
+  padding:8px 14px;font-weight:800;font-size:.78rem;white-space:nowrap;
+}
+.nav-btn.active{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border-color:transparent;box-shadow:0 6px 18px rgba(13,148,136,.24);
+}
+#readbar{
+  position:fixed;top:0;left:0;height:3px;width:0;
+  background:linear-gradient(90deg,#0ea5e9,#14b8a6,#f59e0b);
+  z-index:100;transition:width .1s linear;
+}
+main{max-width:1180px;margin:0 auto;padding:18px 14px 56px}
+.hero{
+  position:relative;overflow:hidden;border-radius:30px;
+  padding:28px 22px;color:#fff;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(255,255,255,.22), transparent 14rem),
+    radial-gradient(circle at 12% 110%, rgba(250,204,21,.30), transparent 16rem),
+    linear-gradient(135deg,#0f766e 0%,#0e7490 55%,#1d4ed8 100%);
+  box-shadow:0 22px 54px rgba(13,89,128,.26);
+}
+.hero::after{
+  content:"";position:absolute;right:-32px;bottom:-60px;width:210px;height:210px;
+  border:2px solid rgba(255,255,255,.18);border-radius:50%;
+  box-shadow:0 0 0 28px rgba(255,255,255,.05),0 0 0 58px rgba(255,255,255,.035);
+}
+.hero .pill{
+  display:inline-flex;align-items:center;gap:8px;padding:6px 12px;
+  border-radius:999px;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.24);font-weight:800;font-size:.72rem;
+}
+.hero h2{
+  font-size:clamp(1.6rem,5vw,2.65rem);line-height:1.12;
+  margin:14px 0 8px;letter-spacing:-.7px;max-width:780px;
+}
+.hero p{margin:0;color:rgba(255,255,255,.9);max-width:650px;font-weight:600}
+.hero-sub{
+  display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;
+}
+.hero-sub span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);
+  padding:7px 12px;border-radius:999px;font-size:.75rem;font-weight:800;
+}
+.search-box{
+  margin:18px 0 0;display:flex;align-items:center;gap:10px;
+  background:var(--card);border:1px solid rgba(148,163,184,.28);
+  border-radius:18px;padding:11px 14px;box-shadow:var(--shadow-sm);
+}
+.search-box input{
+  border:0;outline:0;background:transparent;color:var(--ink);width:100%;
+  font-weight:700;
+}
+.section-head{
+  display:flex;align-items:end;justify-content:space-between;gap:12px;
+  margin:28px 0 14px;flex-wrap:wrap;
+}
+.section-head h3{margin:0;font-size:1.3rem;letter-spacing:-.3px}
+.section-head p{margin:2px 0 0;color:var(--muted);font-size:.88rem}
+.chip-row{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.chip{
+  border:1px solid rgba(148,163,184,.28);background:var(--card);color:var(--ink);
+  border-radius:999px;padding:8px 14px;font-weight:900;font-size:.78rem;
+}
+.chip.chem{background:rgba(14,165,233,.10);border-color:rgba(14,165,233,.28)}
+.chip.bio{background:rgba(34,197,94,.10);border-color:rgba(34,197,94,.28)}
+.chip.phy{background:rgba(245,158,11,.12);border-color:rgba(245,158,11,.30)}
+.chapter-grid{
+  display:grid;grid-template-columns:1fr;gap:14px;
+}
+.chapter-card{
+  position:relative;overflow:hidden;
+  background:var(--card);border:1px solid rgba(148,163,184,.22);
+  border-radius:24px;padding:18px;box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.chapter-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.chapter-card::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:5px;
+  background:linear-gradient(90deg,var(--c1,#0ea5e9),var(--c2,#14b8a6));
+}
+.card-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.chapter-no{
+  min-width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+  font-weight:950;background:rgba(15,118,110,.10);color:var(--brand);
+}
+.chapter-card h4{margin:10px 0 4px;font-size:1.02rem;line-height:1.35}
+.chapter-card p{margin:0;color:var(--muted);font-size:.83rem}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;
+}
+.tag{
+  font-size:.67rem;font-weight:950;letter-spacing:.7px;text-transform:uppercase;
+  padding:5px 9px;border-radius:999px;background:rgba(148,163,184,.14);color:var(--muted);
+}
+.open-btn{
+  border:0;border-radius:12px;padding:9px 13px;font-weight:900;font-size:.76rem;
+  color:#fff;background:linear-gradient(135deg,var(--c1,#0f766e),var(--c2,#0ea5e9));
+  box-shadow:0 6px 16px rgba(15,118,110,.2);
+}
+.open-btn.done{background:linear-gradient(135deg,#16a34a,#22c55e)}
+.notebook{
+  position:relative;background-color:var(--paper);
+  background-image:repeating-linear-gradient(
+    to bottom,transparent 0 31px,var(--line) 31px 32px
+  );
+  border:1px solid rgba(148,163,184,.25);
+  border-radius:26px;padding:22px 18px 26px;box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.notebook::before{
+  content:"";position:absolute;top:0;bottom:0;left:13px;width:2px;
+  background:rgba(244,63,94,.18);
+}
+.notebook h1,.notebook h2,.notebook h3{
+  font-family:"Segoe Script","Bradley Hand","Comic Sans MS",cursive;
+  line-height:1.25;letter-spacing:.1px;
+}
+.chapter-hero{
+  background:linear-gradient(135deg,rgba(15,118,110,.10),rgba(14,165,233,.08));
+  border:1px solid rgba(15,118,110,.16);border-radius:22px;padding:18px;margin-bottom:18px;
+}
+.chapter-hero .kicker{
+  font-size:.7rem;font-weight:950;text-transform:uppercase;letter-spacing:1.2px;color:var(--brand);
+}
+.chapter-hero h2{margin:5px 0 4px;font-size:clamp(1.35rem,4.7vw,2rem);color:var(--brand)}
+.chapter-hero p{margin:0;color:var(--muted);font-size:.9rem}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.btn{
+  border:1px solid rgba(148,163,184,.32);background:var(--card);color:var(--ink);
+  border-radius:12px;padding:9px 12px;font-weight:900;font-size:.76rem;
+}
+.btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0}
+.btn.danger{background:#fee2e2;color:#991b1b;border-color:#fecaca}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.note-block{margin:20px 0}
+.note-block h3{font-size:1.18rem;color:var(--blue);margin:0 0 8px}
+.note-block p{margin:9px 0;font-size:.94rem}
+.note-block ul,.note-block ol{margin:8px 0 8px 20px;padding:0;font-size:.92rem}
+.note-block li{margin:5px 0}
+.box{
+  border-radius:16px;padding:13px 14px;margin:14px 0;font-size:.9rem;
+  border-left:5px solid;
+}
+.box.def{background:rgba(34,197,94,.10);border-color:var(--green);color:var(--ink)}
+.box.imp{background:rgba(239,68,68,.09);border-color:var(--red)}
+.box.exam{background:rgba(245,158,11,.12);border-color:var(--accent)}
+.box.special{background:rgba(126,34,206,.09);border-color:var(--purple)}
+.box.tip{background:rgba(14,165,233,.09);border-color:#0284c7}
+.box strong{font-weight:950}
+.formula{
+  text-align:center;background:linear-gradient(135deg,rgba(14,165,233,.10),rgba(20,184,166,.09));
+  border:1px dashed rgba(14,116,144,.38);border-radius:18px;padding:14px;margin:14px 0;
+  font-size:1.05rem;font-weight:950;color:var(--brand);
+}
+.diagram{
+  background:var(--paper-2);border:1px solid rgba(148,163,184,.24);
+  border-radius:20px;padding:12px;margin:16px 0;box-shadow:var(--shadow-sm);
+}
+.diagram svg{display:block;width:100%;height:auto}
+.diagram figcaption{
+  text-align:center;color:var(--muted);font-size:.76rem;font-weight:800;margin-top:7px;
+}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.84rem}
+th,td{padding:9px;border:1px solid rgba(148,163,184,.28);text-align:left}
+th{background:rgba(14,165,233,.09);font-weight:950}
+.qa{
+  border:1px solid rgba(148,163,184,.24);border-radius:16px;
+  padding:13px;margin:10px 0;background:rgba(255,255,255,.52);
+}
+[data-theme="dark"] .qa{background:rgba(255,255,255,.035)}
+.qa h5{margin:0 0 5px;font-size:.9rem}
+.qa p{margin:6px 0 0;font-size:.86rem;color:var(--muted)}
+.qa .ans{color:var(--ink)}
+.quiz-shell{
+  background:var(--card);border:1px solid rgba(148,163,184,.25);
+  border-radius:24px;padding:16px;box-shadow:var(--shadow-sm);margin-top:20px;
+}
+.quiz-q{padding:14px 0;border-bottom:1px dashed rgba(148,163,184,.28)}
+.quiz-q:last-of-type{border-bottom:0}
+.quiz-q h5{font-size:.9rem;margin:0 0 9px;line-height:1.55}
+.option{
+  display:flex;align-items:flex-start;gap:9px;padding:9px 11px;margin:7px 0;
+  border:1px solid rgba(148,163,184,.28);border-radius:12px;
+  font-size:.85rem;cursor:pointer;
+}
+.option input{margin-top:4px}
+.option.correct{border-color:#16a34a;background:rgba(34,197,94,.13)}
+.option.wrong{border-color:#dc2626;background:rgba(239,68,68,.12)}
+.explanation{
+  display:none;margin-top:8px;padding:9px 11px;border-radius:12px;
+  background:rgba(245,158,11,.12);font-size:.8rem;color:var(--ink);
+}
+.explanation.show{display:block}
+.result{
+  display:none;margin:14px 0;padding:18px;border-radius:18px;text-align:center;
+  background:linear-gradient(135deg,rgba(15,118,110,.12),rgba(14,165,233,.11));
+  border:1px solid rgba(15,118,110,.2);
+}
+.result.show{display:block}
+.result strong{font-size:2rem;color:var(--brand)}
+.progress-track{
+  height:10px;border-radius:999px;background:rgba(148,163,184,.18);overflow:hidden;
+}
+.progress-track > i{
+  display:block;height:100%;width:0;border-radius:999px;
+  background:linear-gradient(90deg,#0ea5e9,#14b8a6,#f59e0b);
+  transition:width .35s;
+}
+.stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:14px 0}
+.stat{
+  background:var(--card);border:1px solid rgba(148,163,184,.22);
+  padding:13px;border-radius:16px;box-shadow:var(--shadow-sm);
+}
+.stat b{display:block;font-size:1.3rem;color:var(--brand)}
+.stat span{font-size:.74rem;color:var(--muted);font-weight:800}
+.formula-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.formula-card{
+  background:var(--card);border:1px solid rgba(148,163,184,.24);
+  border-radius:18px;padding:15px;box-shadow:var(--shadow-sm);
+}
+.formula-card h4{margin:0 0 6px;font-size:.92rem;color:var(--brand)}
+.formula-card .eq{
+  font-size:1.08rem;font-weight:950;color:var(--blue);margin:7px 0;
+}
+.formula-card p{margin:3px 0;color:var(--muted);font-size:.78rem}
+.empty{
+  padding:26px;text-align:center;background:var(--card);border-radius:22px;
+  border:1px dashed rgba(148,163,184,.4);color:var(--muted);font-weight:700;
+}
+.to-top{
+  position:fixed;right:16px;bottom:18px;z-index:60;
+  width:44px;height:44px;border-radius:15px;border:0;color:#fff;
+  background:linear-gradient(135deg,var(--brand),#0ea5e9);
+  box-shadow:0 12px 28px rgba(13,148,136,.34);
+  display:none;place-items:center;font-size:1.15rem;
+}
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);
+  background:#0f172a;color:#fff;padding:11px 16px;border-radius:999px;
+  font-size:.8rem;font-weight:800;opacity:0;pointer-events:none;
+  transition:.25s;z-index:100;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.footer{
+  text-align:center;color:var(--muted);font-size:.72rem;padding:20px 14px 40px;
+}
+@media(min-width:640px){
+  .chapter-grid{grid-template-columns:repeat(2,1fr)}
+  .formula-grid{grid-template-columns:repeat(2,1fr)}
+  main{padding:22px 20px 64px}
+  .hero{padding:38px 34px}
+  .notebook{padding:28px 28px 34px}
+  .stat-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media(min-width:980px){
+  .chapter-grid{grid-template-columns:repeat(3,1fr)}
+  .formula-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media print{
+  .topbar,.nav-wrap,.to-top,.toolbar,.quiz-shell,.footer,.hero .chip-row{display:none!important}
+  body{background:#fff}
+  .notebook{box-shadow:none;border:0}
+  .chapter-card{break-inside:avoid}
+}
+</style>
 </head>
 <body>
-  <header>
-    <div class="head-in">
-      <span class="brand">CBSE CLASS 10 SCIENCE</span>
-      <button class="btn" onclick="view='home';subj='All';render()">Home</button>
-      <button class="btn" onclick="view='home';subj='Chemistry';render()">Chem</button>
-      <button class="btn" onclick="view='home';subj='Biology';render()">Bio</button>
-      <button class="btn" onclick="view='home';subj='Physics';render()">Phy</button>
-      <button class="btn" onclick="view='formulas';render()">Formulas</button>
-      <button class="btn" onclick="view='revision';render()">Revision</button>
-      <button class="btn" onclick="toggleTheme()">🌓</button>
-      <button class="btn" onclick="window.print()">🖨️</button>
+<div id="readbar"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-badge">⚛</div>
+    <div>
+      <h1>CBSE CLASS 10 SCIENCE</h1>
+      <small>Learn • Understand • Practise • Succeed</small>
     </div>
-  </header>
+  </div>
+  <button class="icon-btn" onclick="toggleTheme()" aria-label="Toggle theme" id="themeBtn">🌙</button>
+</header>
 
-  <main class="wrap" id="app"></main>
+<div class="nav-wrap">
+  <nav class="main-nav" id="mainNav">
+    <button class="nav-btn active" onclick="go('home')">Home</button>
+    <button class="nav-btn" onclick="go('all')">All Chapters</button>
+    <button class="nav-btn" onclick="showCategory('chemistry')">Chemistry</button>
+    <button class="nav-btn" onclick="showCategory('biology')">Biology</button>
+    <button class="nav-btn" onclick="showCategory('physics')">Physics</button>
+    <button class="nav-btn" onclick="go('questions')">Important Questions</button>
+    <button class="nav-btn" onclick="go('formulas')">Formula Book</button>
+    <button class="nav-btn" onclick="go('quiz')">Quiz & Tests</button>
+    <button class="nav-btn" onclick="go('revision')">Revision Notes</button>
+    <button class="nav-btn" onclick="go('progress')">My Progress</button>
+  </nav>
+</div>
 
-  <script>
-    const KEY = "cbse10_sci_all13_v2";
-    const state = JSON.parse(localStorage.getItem(KEY) || '{"bm":[],"scores":{}}');
-    let view = "home", subj = "All", cur = 1, q = "";
+<main id="app"></main>
 
-    const CHS = [
-      { id:1, s:"Chemistry", n:"Chemical Reactions and Equations", f:"3Fe + 4H₂O → Fe₃O₄ + 4H₂ | 2AgCl --(hv)--> 2Ag + Cl₂",
-        intro:"Chemical reactions rearrange atoms into new substances while conserving total mass.",
-        notes:"Key clues: state change, colour change, gas evolution, temperature change, precipitate. Types: combination, decomposition (thermal, electrolytic, photolytic), displacement, double displacement. Redox combines oxidation (+O/-H) and reduction (-O/+H). N₂ gas prevents rancidity.",
-        tip:"Rub Mg ribbon with sandpaper before burning.",
-        qa:[["1M","Why balance equations?","Law of Conservation of Mass."],["2M","CuSO₄ + Fe observation?","Pale green FeSO₄; brown Cu on nail."],["3M","Photolytic decomposition?","Sunlight breaks AgCl into Ag + Cl₂."],["5M","Redox in CuO + H₂?","CuO reduced, H₂ oxidised."],["Case","Chips packet gas?","N₂ prevents oxidation/rancidity."]],
-        mcq:[["Cathode gas in water electrolysis?",["Hydrogen","Oxygen","Chlorine","Nitrogen"],0],["Thermal decomposition of FeSO₄ gives?",["Fe₂O₃+SO₂+SO₃","FeO+O₂","FeCl₂+H₂","Fe(OH)₃"],0]],
-        d:["Reactants","Reaction","Products"] },
-      { id:2, s:"Chemistry", n:"Acids, Bases and Salts", f:"NaCl + H₂O → NaOH + Cl₂ + H₂ | POP: CaSO₄·½H₂O",
-        intro:"Acids yield H⁺/H₃O⁺ in water; bases yield OH⁻; neutralisation gives salt + water.",
-        notes:"pH < 7 acidic, 7 neutral, > 7 basic; tooth decay below 5.5. Chlor-alkali gives NaOH, Cl₂, H₂. Baking soda (NaHCO₃), washing soda (Na₂CO₃·10H₂O), bleaching powder (CaOCl₂), Plaster of Paris sets with water into gypsum.",
-        tip:"Always add acid slowly to water, not water to acid.",
-        qa:[["1M","Ant sting acid?","Methanoic acid; baking soda relieves."],["2M","Dry HCl litmus test?","Needs water for H⁺ ions."],["3M","Bleaching powder use?","Disinfecting drinking water."],["5M","Chlor-alkali products?","NaOH, Cl₂, H₂ uses."],["Case","Cast powder hardens?","POP to gypsum."]],
-        mcq:[["Neutral pH value?",["0","5","7","14"],2],["Formula of POP?",["CaSO₄·2H₂O","CaSO₄·½H₂O","CaCO₃","NaHCO₃"],1]],
-        d:["Acid (pH<7)","Neutral (7)","Base (pH>7)"] },
-      { id:3, s:"Chemistry", n:"Metals and Non-metals", f:"Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + Heat",
-        intro:"Metals are malleable, ductile conductors; reactivity series guides extraction.",
-        notes:"Amphoteric oxides (Al₂O₃, ZnO) react with acids and bases. Roasting heats sulphide ores in air; calcination heats carbonate ores in limited air. Galvanisation coats iron with zinc; alloys improve properties.",
-        tip:"Sodium and potassium are stored in kerosene.",
-        qa:[["1M","Amphoteric oxides?","Al₂O₃ and ZnO."],["2M","Roasting vs calcination?","Air vs limited air."],["3M","Thermite reaction?","Molten Fe welds rails."],["5M","Galvanisation & alloys?","Rust protection & strength."],["Case","Bronze composition?","Copper + tin."]],
-        mcq:[["Stored in kerosene?",["Copper","Gold","Sodium","Zinc"],2],["Galvanisation uses?",["Zinc","Lead","Silver","Carbon"],0]],
-        d:["Ore","Extraction","Refined Metal"] },
-      { id:4, s:"Chemistry", n:"Carbon and Its Compounds", f:"CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O",
-        intro:"Catenation and tetravalency allow carbon to form chains, branches, and rings.",
-        notes:"Homologous series shares functional groups with CH₂ step. Ethanol reacts with Na (H₂); ethanoic acid forms esters. Soaps form micelles with hydrophobic tails trapping grease; detergents work in hard water.",
-        tip:"Covalent compounds usually have low melting/boiling points.",
-        qa:[["1M","Carboxylic group?","-COOH."],["2M","Esterification?","Acid + alcohol → ester."],["3M","Saponification?","Ester + base → soap."],["5M","Micelle cleaning?","Hydrophobic core + ionic shell."],["Case","Scum in hard water?","Insoluble Ca/Mg soaps."]],
-        mcq:[["Functional group of alcohol?",["-CHO","-OH","-COOH","-CO-"],1],["Micelles trap?",["Oil/grease","Sand","Salt","Air"],0]],
-        d:["Hydrophobic Tail","Micelle","Soap Cleaning"] },
-      { id:5, s:"Biology", n:"Life Processes", f:"6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ | Double Circulation",
-        intro:"Essential maintenance processes: nutrition, respiration, transport, and excretion.",
-        notes:"Small intestine completes digestion with villi. Aerobic respiration yields more ATP than anaerobic. Heart pumps oxygenated blood on left, deoxygenated on right. Xylem transports water; phloem translocates food. Nephron filters blood.",
-        tip:"Alveoli and villi maximize surface area for exchange.",
-        qa:[["1M","Complete digestion site?","Small intestine."],["2M","Xylem vs phloem?","Water vs food."],["3M","Double circulation?","Two heart passes per cycle."],["5M","Nephron steps?","Filtration, reabsorption, secretion."],["Case","Muscle cramps?","Lactic acid buildup."]],
-        mcq:[["Left atrium receives?",["Aorta","Pulmonary vein","Vena cava","Pulmonary artery"],1],["Filtration unit of kidney?",["Neuron","Nephron","Alveolus","Axon"],1]],
-        d:["Alveoli (O₂)","Heart Pump","Nephron"] },
-      { id:6, s:"Biology", n:"Control and Coordination", f:"CNS = Brain + Spinal Cord | Reflex Arc",
-        intro:"Nervous and endocrine systems coordinate rapid and sustained responses.",
-        notes:"Neurons pass impulses across synapses. Reflex arc bypasses conscious brain delay. Brain has forebrain, midbrain, hindbrain (cerebellum controls posture). Plants show tropisms; hormones include auxin, insulin, thyroxine, adrenaline.",
-        tip:"Chemical hormones travel via blood; nerve impulses are electrical.",
-        qa:[["1M","Balance centre?","Cerebellum."],["2M","Reflex arc path?","Receptor→Cord→Effector."],["3M","Phototropism?","Auxin bends shoot to light."],["5M","Insulin & adrenaline?","Glucose vs fight-or-flight."],["Case","Goitre cause?","Iodine deficiency."]],
-        mcq:[["Reflex arc centre?",["Brain","Spinal cord","Heart","Liver"],1],["Blood sugar hormone?",["Insulin","Auxin","Pepsin","Bile"],0]],
-        d:["Receptor","Spinal Cord","Effector"] },
-      { id:7, s:"Biology", n:"How Do Organisms Reproduce?", f:"DNA Copying + Variation | Sexual & Asexual",
-        intro:"Reproduction preserves species and introduces variations for adaptation.",
-        notes:"Asexual modes: binary/multiple fission, budding, fragmentation, spore formation, vegetative propagation. Sexual reproduction involves gametes, fertilisation, pollen tube in plants, and placenta nourishment in humans.",
-        tip:"DNA copying is accurate enough for heredity yet allows variation.",
-        qa:[["1M","Plant male gamete?","Pollen grain."],["2M","Why variation?","Survival in change."],["3M","Pollination vs fertilisation?","Transfer vs fusion."],["5M","Placenta functions?","O₂, nutrients, waste."],["Case","Planaria cut pieces?","Regeneration."]],
-        mcq:[["Male gamete in plant is in?",["Ovary","Stigma","Pollen grain","Style"],2],["Asexual budding seen in?",["Hydra","Frog","Mango","Cow"],0]],
-        d:["Pollination","Fertilisation","Embryo"] },
-      { id:8, s:"Biology", n:"Heredity", f:"Monohybrid F2 = 3:1 | XX (Female), XY (Male)",
-        intro:"Traits pass across generations via genes on chromosomes.",
-        notes:"Dominant alleles express in heterozygotes; recessive need homozygous state. Mendel's monohybrid F2 shows 3:1 phenotype. In humans, father's sperm (X or Y) determines child's sex.",
-        tip:"Acquired traits do not alter germline DNA.",
-        qa:[["1M","Sex determiner in humans?","Father (X or Y)."],["2M","Dominant vs recessive?","Expressed vs masked."],["3M","F2 phenotypic ratio?","3:1 tall to dwarf."],["5M","Monohybrid cross?","TT×tt → Tt → 3:1."],["Case","Why siblings differ?","Recombination & crossing over."]],
-        mcq:[["Monohybrid F2 phenotypic ratio?",["1:1","3:1","9:3:3:1","1:2:1"],1],["Human male chromosomes?",["XX","XY","XO","YY"],1]],
-        d:["TT × tt","F1 (Tt)","3 Tall : 1 Dwarf"] },
-      { id:9, s:"Physics", n:"Light – Reflection and Refraction", f:"1/f = 1/v + 1/u | n = c/v | P = 1/f",
-        intro:"Light reflects from mirrors and refracts when changing speed across media.",
-        notes:"Laws of reflection hold for all surfaces. Sign convention sets pole/optical centre as origin. Mirror formula uses + for 1/v; lens formula uses - for 1/v. Power P = 1/f (f in metres, unit dioptre D).",
-        tip:"Check signs of u, v, and f before substituting in numericals.",
-        qa:[["1M","Power SI unit?","Dioptre (D)."],["2M","Concave mirror shaving use?","Magnified upright image."],["3M","Snell's law?","n = sin i / sin r."],["5M","Numerical: f=-15cm, u=-30cm.","v = -30cm, m = -1."],["Case","Refractive index 2.42?","Diamond bends light strongly."]],
-        mcq:[["SI unit of lens power?",["Watt","Dioptre","Joule","Lux"],1],["Magnification formula?",["v/u","-v/u","f/u","u/v"],1]],
-        d:["Incident Ray","Lens / Mirror","Refracted Ray"] },
-      { id:10, s:"Physics", n:"The Human Eye and the Colourful World", f:"Near Point = 25 cm | P = 1/f (m)",
-        intro:"Eye lens adjusts focal length (accommodation); prisms disperse white light.",
-        notes:"Myopia (far point near) uses concave lens; hypermetropia (near point > 25 cm) uses convex lens. Glass prism splits sunlight into VIBGYOR. Atmospheric scattering makes sky blue and sunsets red.",
-        tip:"Red scatters least, so danger signals use red light.",
-        qa:[["1M","Normal near point?","25 cm."],["2M","Myopia correction?","Concave lens."],["3M","Dispersion?","Wavelength-dependent bending."],["5M","Blue sky & red sunset?","Rayleigh scattering."],["Case","Presbyopia?","Aging accommodation loss."]],
-        mcq:[["Concave lens corrects?",["Hypermetropia","Myopia","Presbyopia","Cataract"],1],["Least scattered colour?",["Violet","Blue","Green","Red"],3]],
-        d:["White Light","Prism","VIBGYOR"] },
-      { id:11, s:"Physics", n:"Electricity", f:"V = IR | R_s = ΣR | 1/R_p = Σ(1/R) | H = I²Rt",
-        intro:"Charge flow creates current; resistance opposes it; circuits distribute power.",
-        notes:"Ohm's law relates V and I at constant temperature. R = ρL/A. Series keeps current same; parallel keeps voltage same. Joule heating powers heaters/fuses. Commercial energy: 1 kWh = 3.6×10⁶ J.",
-        tip:"Ammeter connects in series; voltmeter connects in parallel.",
-        qa:[["1M","Current SI unit?","Ampere (A)."],["2M","Parallel home wiring?","Same V & switches."],["3M","Joule's law?","H = I²Rt."],["5M","Numerical: 12V, 6Ω.","I = 2A, P = 24W."],["Case","Fuse wire property?","Low m.p., high R."]],
-        mcq:[["SI unit of electric current?",["Volt","Ohm","Ampere","Coulomb"],2],["1 kWh equals?",["3.6×10⁶ J","1000 J","3600 J","6×10⁵ J"],0]],
-        d:["Battery (V)","Resistor (R)","Ammeter / Volt"] },
-      { id:12, s:"Physics", n:"Magnetic Effects of Electric Current", f:"F = BIL sinθ | Right-Hand Thumb Rule",
-        intro:"Moving charges produce magnetic fields; fields exert forces on currents.",
-        notes:"Magnetic field lines never intersect; closer lines mean stronger field. Solenoid acts like a bar magnet. Domestic AC uses live (red/brown), neutral (blue/black), and earth (green) wires with MCB/fuse safety.",
-        tip:"Thumb = current direction; curled fingers = magnetic field.",
-        qa:[["1M","Earth wire role?","Prevents electric shock."],["2M","Field lines never cross?","Unique direction at a point."],["3M","Solenoid field?","Uniform inside."],["5M","Domestic circuit safety?","Fuse, earthing, short-circuit."],["Case","Overloading cause?","Too many appliances."]],
-        mcq:[["Inside solenoid field is?",["Random","Uniform & parallel","Zero","Circular"],1],["Earth wire colour?",["Red","Blue","Green","Yellow-blue"],2]],
-        d:["North Pole","Field Lines","South Pole"] },
-      { id:13, s:"Physics", n:"Our Environment", f:"10% Energy Law | O₃ shields UV",
-        intro:"Biotic and abiotic components interact via food chains and nutrient cycles.",
-        notes:"Producers → consumers → decomposers. Only ~10% energy transfers to the next trophic level. Biomagnification concentrates non-degradable toxins like DDT. CFCs deplete ozone; segregate biodegradable and plastic waste.",
-        tip:"Shorter food chains leave more usable energy for top consumers.",
-        qa:[["1M","Ozone depleter?","CFCs."],["2M","10% law?","10% energy passes up."],["3M","Biomagnification?","Toxin rise in food chain."],["5M","Waste management?","Reduce, reuse, recycle."],["Case","Decomposers role?","Nutrient recycling."]],
-        mcq:[["Energy passed to next level?",["1%","10%","50%","90%"],1],["Ozone absorbs?",["IR","UV","Radio","X-rays"],1]],
-        d:["Producer (100%)","Consumer (10%)","Top (1%)"] }
-    ];
+<button class="to-top" id="toTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+<div class="toast" id="toast"></div>
 
-    function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
-    function toggleTheme() { const d = document.documentElement; d.dataset.theme = d.dataset.theme === "dark" ? "light" : "dark"; }
-    function openCh(id) { cur = id; view = "ch"; render(); scrollTo({top:0,behavior:"smooth"}); }
-    function bm(id) { const i = state.bm.indexOf(id); if (i>=0) state.bm.splice(i,1); else state.bm.push(id); save(); render(); }
+<script>
+/* ============================================================
+   CBSE CLASS 10 SCIENCE — PART 1
+   Foundation + Chapter 1 complete learning module
+   ============================================================ */
 
-    function check(btn, id, i, ans) {
-      btn.parentElement.querySelectorAll(".opt").forEach((b,k)=>{ b.disabled=true; if(k===ans)b.classList.add("ok"); else if(k===i)b.classList.add("bad"); });
-      state.scores[id] = i===ans ? 1 : 0; save();
-      btn.parentElement.querySelector(".fb").textContent = i===ans ? "Correct! Progress saved." : "Wrong — green option is correct.";
+const CHAPTERS = [
+  {id:1, name:"Chemical Reactions and Equations", cat:"chemistry", desc:"Learn how substances change, how to balance equations, and the main types of reactions.", topics:"chemical change balanced equation combination decomposition displacement double displacement redox corrosion rancidity", color:"#0ea5e9", color2:"#14b8a6"},
+  {id:2, name:"Acids, Bases and Salts", cat:"chemistry", desc:"Understand pH, indicators, neutralisation, and important salts used in daily life.", topics:"acid base salt pH indicator neutralisation baking soda washing soda bleaching powder plaster of paris", color:"#06b6d4", color2:"#3b82f6"},
+  {id:3, name:"Metals and Non-metals", cat:"chemistry", desc:"Compare metals and non-metals, study reactivity, ionic compounds, and corrosion.", topics:"metal non-metal reactivity series ionic bond metallurgy corrosion prevention", color:"#64748b", color2:"#0ea5e9"},
+  {id:4, name:"Carbon and Its Compounds", cat:"chemistry", desc:"Explore carbon bonding, homologous series, functional groups, and important compounds.", topics:"carbon covalent bond allotropes hydrocarbon functional group ethanol ethanoic acid soap detergent", color:"#7c3aed", color2:"#ec4899"},
+  {id:5, name:"Life Processes", cat:"biology", desc:"Study nutrition, respiration, transportation, and excretion in plants and humans.", topics:"nutrition respiration transportation heart blood nephron photosynthesis digestion", color:"#22c55e", color2:"#84cc16"},
+  {id:6, name:"Control and Coordination", cat:"biology", desc:"Learn how the nervous system and hormones coordinate body activities.", topics:"neuron reflex arc brain spinal cord hormone plant hormone auxin", color:"#10b981", color2:"#06b6d4"},
+  {id:7, name:"How Do Organisms Reproduce?", cat:"biology", desc:"Understand asexual and sexual reproduction, flowers, and human reproductive systems.", topics:"asexual sexual reproduction flower pollination fertilisation male female reproductive system", color:"#ec4899", color2:"#f97316"},
+  {id:8, name:"Heredity", cat:"biology", desc:"Study inheritance, Mendel's experiments, traits, and how characters pass to offspring.", topics:"heredity variation Mendel monohybrid dihybrid dominant recessive genotype phenotype", color:"#8b5cf6", color2:"#ec4899"},
+  {id:9, name:"Light — Reflection and Refraction", cat:"physics", desc:"Master mirrors, lenses, ray diagrams, mirror formula, and refraction.", topics:"reflection refraction mirror lens ray diagram focal length magnification refractive index", color:"#f59e0b", color2:"#f97316"},
+  {id:10, name:"The Human Eye and the Colourful World", cat:"physics", desc:"Learn the eye, vision defects, dispersion, scattering, and atmospheric refraction.", topics:"human eye myopia hypermetropia presbyopia prism dispersion scattering rainbow", color:"#f97316", color2:"#eab308"},
+  {id:11, name:"Electricity", cat:"physics", desc:"Understand current, potential difference, Ohm's law, resistance, and circuits.", topics:"electric current potential difference Ohm law resistance series parallel power heating effect", color:"#eab308", color2:"#f59e0b"},
+  {id:12, name:"Magnetic Effects of Electric Current", cat:"physics", desc:"Study magnetic fields, solenoids, electromagnets, motors, and generators.", topics:"magnetic field solenoid electromagnet electric motor generator Fleming rule", color:"#3b82f6", color2:"#8b5cf6"},
+  {id:13, name:"Our Environment", cat:"biology", desc:"Explore ecosystems, food chains, food webs, waste management, and ozone depletion.", topics:"ecosystem food chain food web biodegradable non-biodegradable ozone waste", color:"#16a34a", color2:"#0d9488"}
+];
+
+const CHAPTER_CONTENT = {};
+
+/* ============================================================
+   CHAPTER 1 — COMPLETE CONTENT
+   ============================================================ */
+
+CHAPTER_CONTENT[1] = {
+  title:"Chemical Reactions and Equations",
+  subtitle:"How substances change into new substances — and how we write that change in science.",
+  notes: `
+  <div class="chapter-hero">
+    <div class="kicker">Chapter 1 • Chemistry</div>
+    <h2>Chemical Reactions and Equations</h2>
+    <p>A chemical reaction is a process in which one or more substances change into new substances with different properties.</p>
+  </div>
+
+  <div class="box exam"><strong>Exam focus:</strong> balancing equations, types of reactions, oxidation and reduction, corrosion, and rancidity.</div>
+
+  <div class="note-block">
+    <h3>1. What is a Chemical Reaction?</h3>
+    <p>When a chemical change takes place, the original substances disappear and new substances form. The starting substances are called <strong>reactants</strong>, and the new substances formed are called <strong>products</strong>.</p>
+    <div class="box def"><strong>Definition:</strong> A chemical reaction is a process in which reactants are converted into products by the breaking and forming of chemical bonds.</div>
+    <p>We recognise a chemical reaction by observing one or more changes:</p>
+    <ul>
+      <li>Change in colour, such as iron turning reddish-brown when rusting.</li>
+      <li>Evolution of a gas, such as bubbles when zinc reacts with dilute acid.</li>
+      <li>Formation of a precipitate, such as silver chloride forming in a reaction.</li>
+      <li>Change in temperature, such as heat released during burning.</li>
+      <li>Change in state, such as a solid forming a gas.</li>
+    </ul>
+  </div>
+
+  <div class="note-block">
+    <h3>2. Writing a Chemical Equation</h3>
+    <p>A chemical equation is a shorthand way of representing a chemical reaction using symbols and formulae.</p>
+    <p><strong>Word equation:</strong> Magnesium + Oxygen → Magnesium oxide</p>
+    <p><strong>Chemical equation:</strong> Mg + O₂ → MgO</p>
+    <p>This equation is not balanced because the number of oxygen atoms is different on the two sides. A correct equation must obey the <strong>law of conservation of mass</strong>.</p>
+    <div class="box def"><strong>Law of conservation of mass:</strong> Mass is neither created nor destroyed in a chemical reaction. Therefore, the number of atoms of each element must be equal on both sides.</div>
+    <p>To make an equation balanced, we place small whole numbers called <strong>coefficients</strong> before formulae. We never change the subscripts inside a formula, because that changes the substance itself.</p>
+    <div class="formula">2Mg + O₂ → 2MgO</div>
+    <p>Here, both sides contain 2 magnesium atoms and 2 oxygen atoms.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 300" role="img" aria-label="Flowchart showing types of chemical reactions">
+      <rect width="720" height="300" rx="22" fill="#fffdf5"/>
+      <rect x="250" y="18" width="220" height="52" rx="15" fill="#0f766e"/>
+      <text x="360" y="50" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">Chemical Reactions</text>
+      <path d="M360 70 V94" stroke="#64748b" stroke-width="3"/>
+      <path d="M120 94 H600" stroke="#64748b" stroke-width="3"/>
+      <path d="M120 94 V122 M270 94 V122 M450 94 V122 M600 94 V122" stroke="#64748b" stroke-width="3"/>
+      <rect x="30" y="122" width="180" height="66" rx="14" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+      <text x="120" y="148" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">Combination</text>
+      <text x="120" y="170" text-anchor="middle" fill="#334155" font-size="13">A + B → AB</text>
+      <rect x="220" y="122" width="180" height="66" rx="14" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+      <text x="310" y="148" text-anchor="middle" fill="#166534" font-size="16" font-weight="700">Decomposition</text>
+      <text x="310" y="170" text-anchor="middle" fill="#334155" font-size="13">AB → A + B</text>
+      <rect x="410" y="122" width="180" height="66" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+      <text x="500" y="148" text-anchor="middle" fill="#92400e" font-size="16" font-weight="700">Displacement</text>
+      <text x="500" y="170" text-anchor="middle" fill="#334155" font-size="13">A + BC → AC + B</text>
+      <rect x="600" y="122" width="100" height="66" rx="14" fill="#fce7f3" stroke="#ec4899" stroke-width="2"/>
+      <text x="650" y="148" text-anchor="middle" fill="#9d174d" font-size="14" font-weight="700">Double</text>
+      <text x="650" y="166" text-anchor="middle" fill="#9d174d" font-size="14" font-weight="700">displace.</text>
+      <rect x="210" y="218" width="300" height="52" rx="14" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+      <text x="360" y="249" text-anchor="middle" fill="#5b21b6" font-size="16" font-weight="700">Oxidation–Reduction (Redox)</text>
+    </svg>
+    <figcaption>Main types of chemical reactions in Class 10 Science.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>3. Types of Chemical Reactions</h3>
+    <h3>Combination Reaction</h3>
+    <p>Two or more reactants combine to form a single product.</p>
+    <div class="formula">CaO + H₂O → Ca(OH)₂</div>
+    <p>Quicklime reacts with water to form slaked lime. This reaction releases heat, so it is exothermic.</p>
+
+    <h3>Decomposition Reaction</h3>
+    <p>A single compound breaks down into two or more simpler substances. Energy is needed, so decomposition reactions are usually endothermic.</p>
+    <ul>
+      <li><strong>Thermal decomposition:</strong> heating breaks the compound. Example: CaCO₃ → CaO + CO₂.</li>
+      <li><strong>Electrolytic decomposition:</strong> electricity breaks the compound. Example: water splits into hydrogen and oxygen.</li>
+      <li><strong>Photolytic decomposition:</strong> light breaks the compound. Example: silver chloride turns grey in sunlight.</li>
+    </ul>
+    <div class="box imp"><strong>Common mistake:</strong> Do not write decomposition as a combination reaction. In decomposition, there is one reactant and more than one product.</div>
+
+    <h3>Displacement Reaction</h3>
+    <p>A more reactive element displaces a less reactive element from its compound.</p>
+    <div class="formula">Zn + CuSO₄ → ZnSO₄ + Cu</div>
+    <p>Zinc is more reactive than copper, so zinc takes the place of copper in copper sulphate. The blue colour of copper sulphate fades and a reddish-brown deposit of copper appears.</p>
+
+    <h3>Double Displacement Reaction</h3>
+    <p>Two compounds exchange ions to form two new compounds. If an insoluble solid forms, it is called a precipitation reaction.</p>
+    <div class="formula">Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl</div>
+    <p>Barium sulphate is the white precipitate. The downward arrow shows that the solid settles out.</p>
+
+    <h3>Oxidation and Reduction</h3>
+    <p><strong>Oxidation</strong> is the gain of oxygen or the loss of hydrogen or electrons. <strong>Reduction</strong> is the loss of oxygen or the gain of hydrogen or electrons. Both occur together in a redox reaction.</p>
+    <div class="formula">CuO + H₂ → Cu + H₂O</div>
+    <p>Copper(II) oxide is reduced to copper, while hydrogen is oxidised to water.</p>
+    <div class="box special"><strong>Memory tip:</strong> OIL RIG — Oxidation Is Loss of electrons, Reduction Is Gain of electrons.</div>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 680 220" role="img" aria-label="Diagram showing oxidation and reduction in copper oxide and hydrogen reaction">
+      <rect width="680" height="220" rx="22" fill="#fffdf5"/>
+      <rect x="55" y="70" width="150" height="78" rx="14" fill="#1f2937"/>
+      <text x="130" y="104" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">CuO</text>
+      <text x="130" y="126" text-anchor="middle" fill="#cbd5e1" font-size="13">Copper(II) oxide</text>
+      <rect x="475" y="70" width="150" height="78" rx="14" fill="#b45309"/>
+      <text x="550" y="104" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">Cu</text>
+      <text x="550" y="126" text-anchor="middle" fill="#fde68a" font-size="13">Copper</text>
+      <path d="M215 108 H455" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow1)"/>
+      <defs><marker id="arrow1" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/></marker></defs>
+      <text x="335" y="88" text-anchor="middle" fill="#0f766e" font-size="15" font-weight="700">H₂ removes oxygen</text>
+      <text x="335" y="135" text-anchor="middle" fill="#dc2626" font-size="15" font-weight="700">Reduction of CuO</text>
+      <text x="340" y="178" text-anchor="middle" fill="#334155" font-size="14">Hydrogen is oxidised to water at the same time.</text>
+    </svg>
+    <figcaption>Reduction of copper(II) oxide by hydrogen — a redox reaction.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>4. Exothermic and Endothermic Reactions</h3>
+    <p>An <strong>exothermic reaction</strong> releases heat. Burning of magnesium and respiration are examples. An <strong>endothermic reaction</strong> absorbs heat. Decomposition of calcium carbonate and photosynthesis are examples.</p>
+    <div class="box exam"><strong>Exam point:</strong> In the equation, heat may be written above the arrow. For example, CaCO₃ —heat→ CaO + CO₂.</div>
+  </div>
+
+  <div class="note-block">
+    <h3>5. Corrosion and Rancidity</h3>
+    <p><strong>Corrosion</strong> is the gradual eating away of a metal by substances around it. Rusting of iron needs both oxygen and moisture.</p>
+    <div class="formula">4Fe + 3O₂ + xH₂O → 2Fe₂O₃·xH₂O</div>
+    <p>Rust is hydrated iron(III) oxide. It is reddish-brown and flaky. Painting, oiling, galvanising, and alloying help prevent corrosion.</p>
+    <p><strong>Rancidity</strong> is the oxidation of fats and oils in food, producing unpleasant smell and taste. Antioxidants, airtight packaging, refrigeration, and nitrogen flushing help prevent it.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 640 230" role="img" aria-label="Diagram showing conditions needed for rusting of iron">
+      <rect width="640" height="230" rx="22" fill="#fffdf5"/>
+      <rect x="55" y="55" width="140" height="105" rx="14" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+      <text x="125" y="95" text-anchor="middle" fill="#334155" font-size="17" font-weight="700">Iron nail</text>
+      <text x="125" y="120" text-anchor="middle" fill="#64748b" font-size="13">exposed to air</text>
+      <circle cx="320" cy="107" r="50" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
+      <text x="320" y="102" text-anchor="middle" fill="#075985" font-size="16" font-weight="700">Oxygen</text>
+      <text x="320" y="124" text-anchor="middle" fill="#075985" font-size="13">from air</text>
+      <circle cx="510" cy="107" r="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <text x="510" y="102" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">Water</text>
+      <text x="510" y="124" text-anchor="middle" fill="#1e3a8a" font-size="13">moisture</text>
+      <path d="M205 107 H260" stroke="#64748b" stroke-width="3" marker-end="url(#arrow2)"/>
+      <path d="M380 107 H450" stroke="#64748b" stroke-width="3" marker-end="url(#arrow2)"/>
+      <defs><marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+      <rect x="210" y="178" width="250" height="38" rx="12" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+      <text x="335" y="203" text-anchor="middle" fill="#991b1b" font-size="15" font-weight="700">Both needed → Rusting</text>
+    </svg>
+    <figcaption>Rusting requires both oxygen and moisture.</figcaption>
+  </figure>
+
+  <div class="note-block">
+    <h3>6. Solved Examples</h3>
+    <p><strong>Example 1 — Balance:</strong> Fe + H₂O → Fe₃O₄ + H₂</p>
+    <p>Step 1: Balance iron: 3Fe on the left. Step 2: Balance oxygen: 4H₂O on the left. Step 3: Balance hydrogen: 4H₂ on the right.</p>
+    <div class="formula">3Fe + 4H₂O → Fe₃O₄ + 4H₂</div>
+
+    <p><strong>Example 2 — Identify the type:</strong> CaCO₃ → CaO + CO₂</p>
+    <p>One reactant breaks into two products, so it is a decomposition reaction. Because heat is required, it is thermal decomposition.</p>
+
+    <p><strong>Example 3 — Identify redox:</strong> ZnO + C → Zn + CO</p>
+    <p>ZnO loses oxygen and is reduced to Zn. Carbon gains oxygen and is oxidised to CO. Therefore, it is a redox reaction.</p>
+  </div>
+
+  <div class="box tip"><strong>Quick revision:</strong> A balanced equation has equal atoms on both sides. Combination joins, decomposition splits, displacement replaces, double displacement exchanges, and redox transfers oxygen or electrons.</div>
+
+  <div class="box imp"><strong>Common mistakes:</strong> Changing subscripts instead of coefficients; forgetting state symbols; writing an unbalanced equation; confusing decomposition with displacement; and saying rusting needs only water.</div>
+  `
+  ,
+  questions: {
+    veryShort: [
+      {q:"What is a chemical equation?", a:"It is a symbolic representation of a chemical reaction using formulae of reactants and products."},
+      {q:"Why should a chemical equation be balanced?", a:"To obey the law of conservation of mass, because atoms are neither created nor destroyed."},
+      {q:"Name the product formed when calcium oxide reacts with water.", a:"Calcium hydroxide, Ca(OH)₂."},
+      {q:"What is a redox reaction?", a:"A reaction in which oxidation and reduction occur together."},
+      {q:"Which two conditions are necessary for rusting of iron?", a:"Oxygen and moisture."}
+    ],
+    short2: [
+      {q:"Write a balanced equation for the reaction of zinc with dilute hydrochloric acid.", a:"Zn + 2HCl → ZnCl₂ + H₂. Zinc displaces hydrogen from the acid and hydrogen gas is evolved."},
+      {q:"Why is respiration considered an exothermic reaction?", a:"Glucose is oxidised during respiration and energy is released, so it is exothermic."},
+      {q:"What is a precipitation reaction? Give one example.", a:"A reaction in which an insoluble solid forms. Example: Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl."},
+      {q:"Why is silver chloride stored in dark-coloured bottles?", a:"Silver chloride decomposes in sunlight into silver and chlorine, so dark bottles protect it from light."}
+    ],
+    short3: [
+      {q:"Explain the difference between displacement and double displacement reactions with examples.", a:"In displacement, a more reactive element replaces a less reactive element from its compound, e.g. Zn + CuSO₄ → ZnSO₄ + Cu. In double displacement, two compounds exchange ions, e.g. Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl."},
+      {q:"What is corrosion? State two methods of preventing it.", a:"Corrosion is the gradual damage of a metal by air, moisture, or chemicals. It can be prevented by painting, oiling, galvanising, or alloying."},
+      {q:"Explain oxidation and reduction with the help of an example.", a:"Oxidation is gain of oxygen or loss of electrons; reduction is loss of oxygen or gain of electrons. In CuO + H₂ → Cu + H₂O, CuO is reduced and H₂ is oxidised."}
+    ],
+    long5: [
+      {q:"Describe the four main types of chemical reactions with one equation each.", a:"Combination: CaO + H₂O → Ca(OH)₂. Decomposition: CaCO₃ → CaO + CO₂. Displacement: Zn + CuSO₄ → ZnSO₄ + Cu. Double displacement: Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl. Each type differs in how reactants rearrange to form products."},
+      {q:"What is rancidity? Explain three ways to prevent it.", a:"Rancidity is the oxidation of fats and oils, causing unpleasant smell and taste. It can be prevented by adding antioxidants, storing food in airtight containers, refrigeration, and flushing packaging with nitrogen."}
+    ],
+    competency: [
+      {q:"A student adds zinc granules to blue copper sulphate solution. Predict two observations and explain them.", a:"The blue colour fades and a reddish-brown deposit forms. Zinc is more reactive than copper, so it displaces copper from copper sulphate."},
+      {q:"Why does a shiny iron nail become reddish-brown after remaining in moist air?", a:"Iron reacts with oxygen and moisture to form hydrated iron(III) oxide, called rust, which is reddish-brown."}
+    ],
+    caseBased: [
+      {q:"Case: A white solid A is heated strongly. It gives a white solid B and a gas C that turns lime water milky. Identify A, B, and C, and write the equation.", a:"A is calcium carbonate, B is calcium oxide, and C is carbon dioxide. CaCO₃ → CaO + CO₂. This is thermal decomposition."}
+    ],
+    assertion: [
+      {q:"Assertion: A balanced chemical equation obeys the law of conservation of mass. Reason: The number of atoms of each element is equal on both sides.", a:"Both assertion and reason are true, and the reason correctly explains the assertion."},
+      {q:"Assertion: Rusting of iron is a redox reaction. Reason: Iron is oxidised and oxygen is reduced.", a:"Both are true, and the reason explains the assertion."},
+      {q:"Assertion: Decomposition reactions are generally endothermic. Reason: Energy is required to break chemical bonds.", a:"Both are true, and the reason explains the assertion."}
+    ],
+    board: [
+      {q:"Write balanced equations for: (i) magnesium burning in oxygen, (ii) heating calcium carbonate.", a:"(i) 2Mg + O₂ → 2MgO. (ii) CaCO₃ → CaO + CO₂."},
+      {q:"Explain why a bag of chips is flushed with nitrogen.", a:"Nitrogen prevents oxidation of fats and oils, reducing rancidity and keeping the chips fresh."},
+      {q:"State the observations when iron reacts with copper sulphate solution.", a:"Iron displaces copper; the blue colour fades and a reddish-brown copper deposit appears. Fe + CuSO₄ → FeSO₄ + Cu."}
+    ]
+  },
+  quiz: [
+    {q:"Which of these is a chemical change?", options:["Melting of ice","Rusting of iron","Dissolving sugar","Breaking glass"], answer:1, explanation:"Rusting forms a new substance, hydrated iron(III) oxide, so it is a chemical change."},
+    {q:"The law of conservation of mass means that:", options:["Mass increases in a reaction","Mass decreases in a reaction","Total mass remains constant","Only gases have mass"], answer:2, explanation:"Atoms are rearranged, not created or destroyed, so total mass stays constant."},
+    {q:"In the equation 2Mg + O₂ → 2MgO, the coefficient of MgO is:", options:["1","2","3","4"], answer:1, explanation:"The number written before MgO is 2, which is its coefficient."},
+    {q:"CaO + H₂O → Ca(OH)₂ is an example of:", options:["Decomposition","Combination","Displacement","Double displacement"], answer:1, explanation:"Two reactants combine to form one product."},
+    {q:"Heating calcium carbonate strongly gives:", options:["CaO and CO₂","Ca and O₂","Ca(OH)₂","CaCl₂"], answer:0, explanation:"CaCO₃ decomposes on heating to calcium oxide and carbon dioxide."},
+    {q:"Which reaction is used in black-and-white photography?", options:["Combination of Mg","Decomposition of AgCl","Displacement of Cu","Neutralisation"], answer:1, explanation:"Silver chloride decomposes in light to give grey silver."},
+    {q:"Zn + CuSO₄ → ZnSO₄ + Cu is a:", options:["Combination reaction","Decomposition reaction","Displacement reaction","Double displacement reaction"], answer:2, explanation:"Zinc is more reactive and displaces copper from copper sulphate."},
+    {q:"A white precipitate formed in Na₂SO₄ + BaCl₂ is:", options:["NaCl","BaSO₄","BaO","SO₂"], answer:1, explanation:"Barium sulphate is insoluble and appears as a white precipitate."},
+    {q:"Oxidation involves:", options:["Gain of oxygen","Loss of oxygen","Gain of hydrogen","Loss of electrons"], answer:0, explanation:"Oxidation is gain of oxygen or loss of hydrogen or electrons."},
+    {q:"In CuO + H₂ → Cu + H₂O, hydrogen is:", options:["Reduced","Oxidised","Unchanged","A catalyst"], answer:1, explanation:"Hydrogen gains oxygen and forms water, so it is oxidised."},
+    {q:"Which is an exothermic reaction?", options:["Decomposition of CaCO₃","Photosynthesis","Burning of magnesium","Electrolysis of water"], answer:2, explanation:"Burning releases heat, so it is exothermic."},
+    {q:"Rusting of iron requires:", options:["Only oxygen","Only water","Oxygen and moisture","Only carbon dioxide"], answer:2, explanation:"Both oxygen and moisture are necessary for rusting."},
+    {q:"Rancidity is caused by:", options:["Reduction of fats","Oxidation of fats and oils","Hydrolysis of proteins","Fermentation of sugar"], answer:1, explanation:"Fats and oils oxidise, producing unpleasant smell and taste."},
+    {q:"Which method prevents rusting by coating iron with zinc?", options:["Galvanisation","Electrolysis","Distillation","Crystallisation"], answer:0, explanation:"Galvanisation coats iron with a protective zinc layer."},
+    {q:"Which is a decomposition reaction?", options:["2H₂ + O₂ → 2H₂O","CaCO₃ → CaO + CO₂","Zn + CuSO₄ → ZnSO₄ + Cu","NaOH + HCl → NaCl + H₂O"], answer:1, explanation:"One compound breaks into two simpler substances."}
+  ]
+};
+
+/* ============================================================
+   FORMULA LIBRARY
+   ============================================================ */
+
+const FORMULAS = [
+  {chapter:"Electricity", name:"Ohm's law", eq:"V = IR", note:"V = potential difference (V), I = current (A), R = resistance (Ω)."},
+  {chapter:"Electricity", name:"Series resistance", eq:"Rₛ = R₁ + R₂ + R₃", note:"The same current flows through each resistor."},
+  {chapter:"Electricity", name:"Parallel resistance", eq:"1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃", note:"The potential difference is the same across each branch."},
+  {chapter:"Electricity", name:"Electric power", eq:"P = VI = I²R = V²/R", note:"P is in watt (W), V in volt, I in ampere."},
+  {chapter:"Electricity", name:"Heat produced", eq:"H = I²Rt", note:"Joule's law of heating; H in joule."},
+  {chapter:"Light", name:"Mirror formula", eq:"1/f = 1/v + 1/u", note:"All distances are measured from the pole with sign convention."},
+  {chapter:"Light", name:"Magnification (mirror)", eq:"m = -v/u = hᵢ/hₒ", note:"Negative m means a real inverted image."},
+  {chapter:"Light", name:"Lens formula", eq:"1/f = 1/v - 1/u", note:"Valid for thin lenses; use proper signs."},
+  {chapter:"Light", name:"Refractive index", eq:"n = c/v", note:"c = speed of light in vacuum, v = speed in the medium."},
+  {chapter:"Light", name:"Snell's law", eq:"n₁ sin i = n₂ sin r", note:"i = angle of incidence, r = angle of refraction."}
+];
+
+/* ============================================================
+   APP STATE
+   ============================================================ */
+
+const LS = {
+  get(key, fallback){
+    try{ const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
+    catch(e){ return fallback; }
+  },
+  set(key, value){
+    try{ localStorage.setItem(key, JSON.stringify(value)); }catch(e){}
+  }
+};
+
+let state = {
+  view:"home",
+  category:null,
+  chapter:null,
+  search:""
+};
+
+let completed = LS.get("sci10_completed", []);
+let bookmarks = LS.get("sci10_bookmarks", []);
+let quizScores = LS.get("sci10_quizScores", {});
+
+/* ============================================================
+   THEME
+   ============================================================ */
+
+function applyTheme(theme){
+  document.documentElement.setAttribute("data-theme", theme);
+  const btn = document.getElementById("themeBtn");
+  if(btn) btn.textContent = theme === "dark" ? "☀️" : "🌙";
+  LS.set("sci10_theme", theme);
+}
+
+function toggleTheme(){
+  const current = document.documentElement.getAttribute("data-theme");
+  applyTheme(current === "dark" ? "light" : "dark");
+}
+
+applyTheme(LS.get("sci10_theme", "light"));
+
+/* ============================================================
+   HELPERS
+   ============================================================ */
+
+function toast(message){
+  const el = document.getElementById("toast");
+  el.textContent = message;
+  el.classList.add("show");
+  clearTimeout(window.__toastTimer);
+  window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2400);
+}
+
+function categoryLabel(cat){
+  return cat === "chemistry" ? "Chemistry" : cat === "biology" ? "Biology" : "Physics";
+}
+
+function isCompleted(id){ return completed.includes(id); }
+function isBookmarked(id){ return bookmarks.includes(id); }
+
+function setActiveNav(label){
+  document.querySelectorAll(".nav-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.textContent.trim() === label);
+  });
+}
+
+function scrollTop(){
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+/* ============================================================
+   NAVIGATION
+   ============================================================ */
+
+function go(view){
+  state.view = view;
+  state.category = null;
+  state.chapter = null;
+  render();
+  scrollTop();
+}
+
+function showCategory(cat){
+  state.view = "category";
+  state.category = cat;
+  state.chapter = null;
+  render();
+  scrollTop();
+}
+
+function openChapter(id){
+  const content = CHAPTER_CONTENT[id];
+  if(!content){
+    toast("Chapter " + id + " full notes are included in Part 2–4 of this build.");
+    return;
+  }
+  state.view = "chapter";
+  state.chapter = id;
+  state.category = null;
+  render();
+  scrollTop();
+}
+
+/* ============================================================
+   RENDER
+   ============================================================ */
+
+function render(){
+  const app = document.getElementById("app");
+
+  if(state.view === "home") renderHome(app);
+  else if(state.view === "all") renderAllChapters(app);
+  else if(state.view === "category") renderCategory(app);
+  else if(state.view === "chapter") renderChapter(app);
+  else if(state.view === "questions") renderQuestions(app);
+  else if(state.view === "formulas") renderFormulas(app);
+  else if(state.view === "quiz") renderQuizHub(app);
+  else if(state.view === "revision") renderRevision(app);
+  else if(state.view === "progress") renderProgress(app);
+  else renderHome(app);
+
+  updateReadingBar();
+}
+
+function heroHTML(){
+  return `
+  <section class="hero">
+    <div class="pill">Session 2026–27 • CBSE & NCERT aligned</div>
+    <h2>Science becomes simple when you see it, practise it, and revise it.</h2>
+    <p>Complete Class 10 Science learning space with notebook-style notes, colourful diagrams, solved examples, board-pattern questions, and chapter quizzes.</p>
+    <div class="hero-sub">
+      <span>13 Chapters</span>
+      <span>Notebook Notes</span>
+      <span>Original Diagrams</span>
+      <span>Quiz + Progress</span>
+    </div>
+  </section>`;
+}
+
+function chapterCard(ch){
+  const done = isCompleted(ch.id);
+  return `
+  <article class="chapter-card" data-search="${ch.name.toLowerCase()} ${ch.desc.toLowerCase()} ${ch.topics}">
+    <div class="card-top">
+      <div class="chapter-no">${ch.id}</div>
+      <span class="tag">${categoryLabel(ch.cat)}</span>
+    </div>
+    <h4>${ch.name}</h4>
+    <p>${ch.desc}</p>
+    <div class="card-foot">
+      <span class="tag">${done ? "Completed" : "Chapter " + ch.id}</span>
+      <button class="open-btn ${done ? "done" : ""}" onclick="openChapter(${ch.id})">${done ? "Revise" : "Open Chapter"}</button>
+    </div>
+  </article>`;
+}
+
+function renderHome(app){
+  setActiveNav("Home");
+  app.innerHTML = `
+    ${heroHTML()}
+    <div class="search-box">
+      <span>🔍</span>
+      <input id="searchInput" type="search" placeholder="Search chapters or topics..." oninput="filterCards(this.value)">
+    </div>
+    <div class="section-head">
+      <div>
+        <h3>Explore the three sciences</h3>
+        <p>Choose a subject or continue where you left off.</p>
+      </div>
+    </div>
+    <div class="chip-row">
+      <button class="chip chem" onclick="showCategory('chemistry')">⚗️ Chemistry • 4 chapters</button>
+      <button class="chip bio" onclick="showCategory('biology')">🧬 Biology • 5 chapters</button>
+      <button class="chip phy" onclick="showCategory('physics')">⚡ Physics • 4 chapters</button>
+    </div>
+    <div class="section-head">
+      <div>
+        <h3>All 13 chapters</h3>
+        <p>Open a chapter to read notes, see diagrams, and attempt its quiz.</p>
+      </div>
+    </div>
+    <div class="chapter-grid" id="chapterGrid">
+      ${CHAPTERS.map(chapterCard).join("")}
+    </div>
+    <div class="footer">Original educational content written for CBSE Class 10 Science. Progress is saved on this device.</div>
+  `;
+}
+
+function filterCards(query){
+  const q = query.trim().toLowerCase();
+  document.querySelectorAll("#chapterGrid .chapter-card").forEach(card => {
+    card.style.display = card.dataset.search.includes(q) ? "" : "none";
+  });
+}
+
+function renderAllChapters(app){
+  setActiveNav("All Chapters");
+  app.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h3>All Chapters</h3>
+        <p>Complete CBSE Class 10 Science chapter list.</p>
+      </div>
+    </div>
+    <div class="chapter-grid">${CHAPTERS.map(chapterCard).join("")}</div>
+  `;
+}
+
+function renderCategory(app){
+  const cat = state.category;
+  const list = CHAPTERS.filter(ch => ch.cat === cat);
+  const label = categoryLabel(cat);
+  setActiveNav(label);
+  app.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h3>${label}</h3>
+        <p>${list.length} chapters in this section.</p>
+      </div>
+    </div>
+    <div class="chapter-grid">${list.map(chapterCard).join("")}</div>
+  `;
+}
+
+/* ============================================================
+   CHAPTER PAGE
+   ============================================================ */
+
+function renderChapter(app){
+  const ch = CHAPTERS.find(c => c.id === state.chapter);
+  const content = CHAPTER_CONTENT[state.chapter];
+
+  if(!ch || !content){
+    app.innerHTML = `<div class="empty">This chapter is not available yet.</div>`;
+    return;
+  }
+
+  setActiveNav("");
+  const done = isCompleted(ch.id);
+  const marked = isBookmarked(ch.id);
+
+  app.innerHTML = `
+    <div class="notebook">
+      <div class="toolbar">
+        <button class="btn" onclick="go('home')">← Home</button>
+        <button class="btn" onclick="toggleBookmark(${ch.id})">${marked ? "★ Bookmarked" : "☆ Bookmark"}</button>
+        <button class="btn ${done ? "primary" : ""}" onclick="markComplete(${ch.id})">${done ? "✓ Completed" : "Mark as complete"}</button>
+        <button class="btn" onclick="window.print()">🖨 Print notes</button>
+      </div>
+
+      ${content.notes}
+
+      <div class="section-head">
+        <div>
+          <h3>Important Questions & Answers</h3>
+          <p>Very short, short, long, competency, case-based, and assertion–reason questions.</p>
+        </div>
+      </div>
+
+      <div class="qa-section">
+        ${renderQuestionGroup("A. Very Short Answer Questions (1 mark)", content.questions.veryShort)}
+        ${renderQuestionGroup("B. Short Answer Questions (2 marks)", content.questions.short2)}
+        ${renderQuestionGroup("C. Short Answer Questions (3 marks)", content.questions.short3)}
+        ${renderQuestionGroup("D. Long Answer Questions (5 marks)", content.questions.long5)}
+        ${renderQuestionGroup("E. Competency-Based Questions", content.questions.competency)}
+        ${renderQuestionGroup("F. Case-Based Question", content.questions.caseBased)}
+        ${renderQuestionGroup("G. Assertion and Reason Questions", content.questions.assertion)}
+        ${renderQuestionGroup("H. Board-Pattern Important Questions", content.questions.board)}
+      </div>
+
+      ${quizHTML(ch.id, content.quiz)}
+
+      <div class="note-block">
+        <h3>Quick Revision Checklist</h3>
+        <div class="box tip">
+          <strong>Can you do these?</strong><br>
+          ☐ Write and balance a chemical equation.<br>
+          ☐ Identify combination, decomposition, displacement, and double displacement reactions.<br>
+          ☐ Explain oxidation and reduction with an example.<br>
+          ☐ Describe rusting and two ways to prevent it.<br>
+          ☐ Explain rancidity and how food is protected from it.
+        </div>
+      </div>
+
+      <div class="toolbar" style="margin-top:22px">
+        <button class="btn" onclick="go('home')">← Back to Home</button>
+        <button class="btn primary" onclick="go('quiz')">Attempt Chapter Test</button>
+      </div>
+    </div>
+  `;
+}
+
+function renderQuestionGroup(title, list){
+  return `
+    <h4 style="margin:18px 0 8px;color:var(--brand)">${title}</h4>
+    ${list.map((item, i) => `
+      <div class="qa">
+        <h5>Q${i+1}. ${item.q}</h5>
+        <p class="ans"><strong>Answer:</strong> ${item.a}</p>
+      </div>
+    `).join("")}
+  `;
+}
+
+/* ============================================================
+   QUIZ
+   ============================================================ */
+
+function quizHTML(chapterId, quiz){
+  return `
+    <div class="quiz-shell" id="quizShell">
+      <div class="section-head" style="margin-top:0">
+        <div>
+          <h3>Chapter Quiz</h3>
+          <p>15 MCQs • Instant checking • Explanations included</p>
+        </div>
+      </div>
+      <div id="quizQuestions">
+        ${quiz.map((q, i) => `
+          <div class="quiz-q">
+            <h5>Q${i+1}. ${q.q}</h5>
+            ${q.options.map((opt, j) => `
+              <label class="option" id="opt-${i}-${j}">
+                <input type="radio" name="q${i}" value="${j}">
+                <span>${opt}</span>
+              </label>
+            `).join("")}
+            <div class="explanation" id="exp-${i}">
+              <strong>Explanation:</strong> ${q.explanation}
+            </div>
+          </div>
+        `).join("")}
+      </div>
+      <div class="result" id="quizResult"></div>
+      <div class="toolbar">
+        <button class="btn primary" id="submitQuizBtn" onclick="submitQuiz(${chapterId})">Submit Quiz</button>
+        <button class="btn" onclick="restartQuiz(${chapterId})">Restart Quiz</button>
+      </div>
+    </div>
+  `;
+}
+
+function submitQuiz(chapterId){
+  const content = CHAPTER_CONTENT[chapterId];
+  if(!content) return;
+  const quiz = content.quiz;
+  let score = 0;
+  let unanswered = 0;
+
+  quiz.forEach((q, i) => {
+    const selected = document.querySelector('input[name="q' + i + '"]:checked');
+    const exp = document.getElementById("exp-" + i);
+    if(exp) exp.classList.add("show");
+
+    for(let j=0; j<q.options.length; j++){
+      const label = document.getElementById("opt-" + i + "-" + j);
+      if(!label) continue;
+      if(j === q.answer) label.classList.add("correct");
     }
 
-    function render() {
-      const app = document.getElementById("app");
-      if (view === "formulas") {
-        app.innerHTML = `<div class="notebook"><h1 class="ch-h">Master Formula & Equation Sheet</h1>${CHS.map(c=>`<div class="box formula">Ch ${c.id}: ${c.n} — ${c.f}</div>`).join("")}<button class="btn primary" onclick="view='home';render()">← Home</button></div>`;
-        return;
+    if(!selected){
+      unanswered++;
+    } else {
+      const chosen = Number(selected.value);
+      if(chosen === q.answer){
+        score++;
+      } else {
+        const wrongLabel = document.getElementById("opt-" + i + "-" + chosen);
+        if(wrongLabel) wrongLabel.classList.add("wrong");
       }
-      if (view === "revision") {
-        app.innerHTML = `<div class="notebook"><h1 class="ch-h">Complete 13-Chapter Revision Notes</h1>${CHS.map(c=>`<div class="box"><b>Ch ${c.id}: ${c.n}</b> — ${c.notes} <i>(Tip: ${c.tip})</i></div>`).join("")}<button class="btn primary" onclick="view='home';render()">← Home</button></div>`;
-        return;
-      }
-      if (view === "ch") {
-        const c = CHS.find(x=>x.id===cur) || CHS[0];
-        app.innerHTML = `
-          <div class="notebook">
-            <div class="row"><button class="btn" onclick="view='home';render()">← All 13 Chapters</button><button class="btn" onclick="bm(${c.id})">${state.bm.includes(c.id)?"★ Bookmarked":"☆ Bookmark"}</button></div>
-            <h1 class="ch-h">Ch ${String(c.id).padStart(2,"0")}: ${c.n}</h1>
-            <p><b>${c.s}</b> • CBSE Class 10 (2026–27)</p>
-            <div class="box formula">${c.f}</div>
-            <h2 class="sec-h">Introduction & Detailed Notes</h2>
-            <div class="box"><b>Intro:</b> ${c.intro}<br><br><b>Notes:</b> ${c.notes}</div>
-            <div class="box" style="border-left-color:var(--red)"><b>Exam Tip:</b> ${c.tip}</div>
-            <div class="svg-box"><svg viewBox="0 0 540 70" width="100%"><rect x="10" y="10" width="150" height="50" rx="9" fill="#dbeafe" stroke="#1d4ed8"/><text x="85" y="40" text-anchor="middle" font-size="13" font-weight="bold">${c.d[0]}</text><rect x="195" y="10" width="150" height="50" rx="9" fill="#fef08a" stroke="#ca8a04"/><text x="270" y="40" text-anchor="middle" font-size="13" font-weight="bold">${c.d[1]}</text><rect x="380" y="10" width="150" height="50" rx="9" fill="#dcfce7" stroke="#15803d"/><text x="455" y="40" text-anchor="middle" font-size="13" font-weight="bold">${c.d[2]}</text></svg></div>
-            <h2 class="sec-h">Important Questions & Answers</h2>
-            ${c.qa.map(([t,qq,aa])=>`<div class="qa"><b>[${t}] ${qq}</b><div>${aa}</div></div>`).join("")}
-            <h2 class="sec-h">Chapter Quiz</h2>
-            ${c.mcq.map(([mq,opts,ans],idx)=>`<div class="box"><b>Q${idx+1}. ${mq}</b>${opts.map((o,i)=>`<button class="opt" onclick="check(this,${c.id*10+idx},${i},${ans})">${o}</button>`).join("")}<div class="fb" style="margin-top:6px;font-weight:700"></div></div>`).join("")}
-            <div class="row"><button class="btn" ${c.id===1?"disabled":""} onclick="openCh(${c.id-1})">← Prev</button><button class="btn primary" ${c.id===13?"disabled":""} onclick="openCh(${c.id+1})">Next →</button></div>
-          </div>`;
-        return;
-      }
-      const list = CHS.filter(c => (subj==="All"||c.s===subj) && (!q || c.n.toLowerCase().includes(q) || c.notes.toLowerCase().includes(q)));
-      app.innerHTML = `
-        <section class="hero"><div>Session 2026–27 • Learn • Understand • Practise • Succeed</div><h1>CBSE CLASS 10 SCIENCE</h1><input class="search" placeholder="Search all 13 chapters or topics..." value="${q}" oninput="q=this.value.toLowerCase();render()" /></section>
-        <div class="chips">${["All","Chemistry","Biology","Physics"].map(s=>`<button class="btn ${subj===s?"primary":""}" onclick="subj='${s}';render()">${s}</button>`).join("")}</div>
-        <div class="grid">${list.map(c=>`<article class="card"><div style="font-size:.8rem;font-weight:700">Ch ${String(c.id).padStart(2,"0")} • ${c.s} ${state.scores[c.id*10]!==undefined||state.scores[c.id*10+1]!==undefined?"• ✓":""}</div><h3>${c.n}</h3><p style="margin:0;font-size:.9rem">${c.intro}</p><div class="row" style="margin-top:auto"><button class="btn primary" style="flex:1" onclick="openCh(${c.id})">Open Chapter</button><button class="btn" onclick="bm(${c.id})">${state.bm.includes(c.id)?"★":"☆"}</button></div></article>`).join("")}</div>`;
     }
-    render();
-  </script>
+  });
+
+  document.querySelectorAll('#quizQuestions input').forEach(inp => inp.disabled = true);
+  const submitBtn = document.getElementById("submitQuizBtn");
+  if(submitBtn) submitBtn.disabled = true;
+
+  const total = quiz.length;
+  const percent = Math.round((score / total) * 100);
+  quizScores[chapterId] = {score, total, percent};
+  LS.set("sci10_quizScores", quizScores);
+
+  const result = document.getElementById("quizResult");
+  result.classList.add("show");
+  result.innerHTML = `
+    <div style="font-size:.8rem;font-weight:900;color:var(--muted)">Your score</div>
+    <strong>${score}/${total}</strong>
+    <div style="font-weight:900;margin-top:3px">${percent}%</div>
+    <div style="font-size:.8rem;color:var(--muted);margin-top:5px">
+      ${unanswered > 0 ? unanswered + " question(s) were left unanswered. " : ""}
+      ${percent >= 80 ? "Excellent work. Revise the explanations once." : percent >= 50 ? "Good attempt. Review the incorrect answers." : "Revise the chapter notes and try again."}
+    </div>
+  `;
+  result.scrollIntoView({behavior:"smooth", block:"center"});
+}
+
+function restartQuiz(chapterId){
+  if(state.chapter !== chapterId){
+    openChapter(chapterId);
+    return;
+  }
+  render();
+}
+
+/* ============================================================
+   IMPORTANT QUESTIONS
+   ============================================================ */
+
+function renderQuestions(app){
+  setActiveNav("Important Questions");
+  const c = CHAPTER_CONTENT[1];
+  app.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h3>Important Questions</h3>
+        <p>Chapter-wise board-pattern questions with answers.</p>
+      </div>
+    </div>
+    <div class="notebook">
+      <div class="chapter-hero">
+        <div class="kicker">Chapter 1</div>
+        <h2>Chemical Reactions and Equations</h2>
+        <p>Practice very short, short, long, competency, case-based, and assertion–reason questions.</p>
+      </div>
+      ${renderQuestionGroup("Very Short Answer Questions", c.questions.veryShort)}
+      ${renderQuestionGroup("Short Answer Questions — 2 marks", c.questions.short2)}
+      ${renderQuestionGroup("Short Answer Questions — 3 marks", c.questions.short3)}
+      ${renderQuestionGroup("Long Answer Questions — 5 marks", c.questions.long5)}
+      ${renderQuestionGroup("Competency-Based Questions", c.questions.competency)}
+      ${renderQuestionGroup("Case-Based Question", c.questions.caseBased)}
+      ${renderQuestionGroup("Assertion and Reason", c.questions.assertion)}
+      ${renderQuestionGroup("Board-Pattern Questions", c.questions.board)}
+    </div>
+  `;
+}
+
+/* ============================================================
+   FORMULA BOOK
+   ============================================================ */
+
+function renderFormulas(app){
+  setActiveNav("Formula Book");
+  app.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h3>Formula Book</h3>
+        <p>Physics formulae with symbols, units, and quick meaning.</p>
+      </div>
+    </div>
+    <div class="formula-grid">
+      ${FORMULAS.map(f => `
+        <div class="formula-card">
+          <h4>${f.name}</h4>
+          <div class="eq">${f.eq}</div>
+          <p><strong>Chapter:</strong> ${f.chapter}</p>
+          <p>${f.note}</p>
+        </div>
+      `).join("")}
+    </div>
+    <div class="box tip" style="margin-top:18px">
+      <strong>Sign convention reminder:</strong> In mirror and lens formulae, distances measured in the direction of incident light are positive, and opposite distances are negative. Heights above the principal axis are positive.
+    </div>
+  `;
+}
+
+/* ============================================================
+   QUIZ HUB
+   ============================================================ */
+
+function renderQuizHub(app){
+  setActiveNav("Quiz & Tests");
+  const score = quizScores[1];
+  app.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h3>Quiz & Chapter Tests</h3>
+        <p>Check your understanding with instant feedback and explanations.</p>
+      </div>
+    </div>
+    <div class="chapter-grid">
+      <article class="chapter-card" style="--c1:#0ea5e9;--c2:#14b8a6">
+        <div class="card-top">
+          <div class="chapter-no">1</div>
+          <span class="tag">Chemistry</span>
+        </div>
+        <h4>Chemical Reactions and Equations</h4>
+        <p>15 MCQs covering equations, reaction types, redox, corrosion, and rancidity.</p>
+        <div class="card-foot">
+          <span class="tag">${score ? "Best: " + score.percent + "%" : "Not attempted"}</span>
+          <button class="open-btn" onclick="openChapter(1)">Start Test</button>
+        </div>
+      </article>
+    </div>
+    <div class="box exam" style="margin-top:18px">
+      <strong>How to use quizzes:</strong> Attempt without looking at the notes. Submit once. Read every explanation, then revise only the questions you missed.
+    </div>
+  `;
+}
+
+/* ============================================================
+   REVISION
+   ============================================================ */
+
+function renderRevision(app){
+  setActiveNav("Revision Notes");
+  app.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h3>Revision Notes</h3>
+        <p>Five-minute revision before tests and board exams.</p>
+      </div>
+    </div>
+    <div class="notebook">
+      <div class="chapter-hero">
+        <div class="kicker">Chapter 1 • Quick Revision</div>
+        <h2>Chemical Reactions and Equations</h2>
+        <p>The whole chapter in one focused revision page.</p>
+      </div>
+
+      <div class="note-block">
+        <h3>Core Definitions</h3>
+        <div class="box def"><strong>Chemical reaction:</strong> A process in which reactants change into products.</div>
+        <div class="box def"><strong>Balanced equation:</strong> An equation with equal numbers of atoms of each element on both sides.</div>
+        <div class="box def"><strong>Redox reaction:</strong> A reaction in which oxidation and reduction occur together.</div>
+      </div>
+
+      <div class="note-block">
+        <h3>Important Equations</h3>
+        <div class="formula">2Mg + O₂ → 2MgO</div>
+        <div class="formula">CaCO₃ → CaO + CO₂</div>
+        <div class="formula">Zn + CuSO₄ → ZnSO₄ + Cu</div>
+        <div class="formula">Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl</div>
+        <div class="formula">CuO + H₂ → Cu + H₂O</div>
+      </div>
+
+      <div class="note-block">
+        <h3>Five-Minute Summary</h3>
+        <ul>
+          <li>Balance equations by changing coefficients, never subscripts.</li>
+          <li>Combination joins reactants; decomposition splits a compound.</li>
+          <li>Displacement needs a more reactive element; double displacement exchanges ions.</li>
+          <li>Oxidation is gain of oxygen or loss of electrons; reduction is the opposite.</li>
+          <li>Rusting needs oxygen and moisture; rancidity is oxidation of fats and oils.</li>
+        </ul>
+      </div>
+
+      <div class="box exam">
+        <strong>Most important exam points:</strong> balancing equations, identifying reaction types, redox identification, corrosion prevention, and rancidity prevention.
+      </div>
+
+      <div class="toolbar">
+        <button class="btn primary" onclick="openChapter(1)">Read Full Chapter</button>
+        <button class="btn" onclick="go('quiz')">Attempt Quiz</button>
+      </div>
+    </div>
+  `;
+}
+
+/* ============================================================
+   PROGRESS
+   ============================================================ */
+
+function renderProgress(app){
+  setActiveNav("My Progress");
+  const totalChapters = CHAPTERS.length;
+  const doneCount = completed.length;
+  const bookmarkCount = bookmarks.length;
+  const quizCount = Object.keys(quizScores).length;
+  const avg = quizCount
+    ? Math.round(Object.values(quizScores).reduce((s, q) => s + q.percent, 0) / quizCount)
+    : 0;
+  const percent = Math.round((doneCount / totalChapters) * 100);
+
+  app.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h3>My Progress</h3>
+        <p>Saved locally in this browser.</p>
+      </div>
+    </div>
+    <div class="stat-grid">
+      <div class="stat"><b>${doneCount}/${totalChapters}</b><span>Chapters completed</span></div>
+      <div class="stat"><b>${bookmarkCount}</b><span>Bookmarked chapters</span></div>
+      <div class="stat"><b>${quizCount}</b><span>Quizzes attempted</span></div>
+      <div class="stat"><b>${avg}%</b><span>Average quiz score</span></div>
+    </div>
+    <div class="notebook">
+      <h3 style="color:var(--brand);margin-top:0">Overall completion</h3>
+      <div class="progress-track"><i style="width:${percent}%"></i></div>
+      <p style="font-size:.82rem;color:var(--muted)">${percent}% of the 13 chapters marked complete.</p>
+
+      <h3 style="color:var(--brand);margin-top:22px">Completed chapters</h3>
+      ${doneCount ? completed.map(id => {
+        const ch = CHAPTERS.find(c => c.id === id);
+        return ch ? `<div class="qa"><h5>Chapter ${ch.id}: ${ch.name}</h5></div>` : "";
+      }).join("") : `<div class="empty">No chapters marked complete yet.</div>`}
+
+      <h3 style="color:var(--brand);margin-top:22px">Bookmarks</h3>
+      ${bookmarkCount ? bookmarks.map(id => {
+        const ch = CHAPTERS.find(c => c.id === id);
+        return ch ? `<div class="qa"><h5>Chapter ${ch.id}: ${ch.name}</h5></div>` : "";
+      }).join("") : `<div class="empty">No bookmarks yet. Open a chapter and tap Bookmark.</div>`}
+    </div>
+  `;
+}
+
+/* ============================================================
+   BOOKMARK & COMPLETION
+   ============================================================ */
+
+function toggleBookmark(id){
+  if(bookmarks.includes(id)){
+    bookmarks = bookmarks.filter(x => x !== id);
+    toast("Bookmark removed.");
+  } else {
+    bookmarks.push(id);
+    toast("Chapter bookmarked.");
+  }
+  LS.set("sci10_bookmarks", bookmarks);
+  render();
+}
+
+function markComplete(id){
+  if(completed.includes(id)){
+    completed = completed.filter(x => x !== id);
+    toast("Marked as incomplete.");
+  } else {
+    completed.push(id);
+    toast("Chapter marked complete. Well done!");
+  }
+  LS.set("sci10_completed", completed);
+  render();
+}
+
+/* ============================================================
+   SCROLL & INIT
+   ============================================================ */
+
+function updateReadingBar(){
+  const bar = document.getElementById("readbar");
+  if(!bar) return;
+  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+  const width = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+  bar.style.width = width + "%";
+
+  const toTop = document.getElementById("toTop");
+  if(toTop) toTop.style.display = window.scrollY > 500 ? "grid" : "none";
+}
+
+window.addEventListener("scroll", updateReadingBar);
+
+render();
+</script>
 </body>
 </html>
