@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1746a2">
+<title>Science Master 10</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f2f6ff;color:#17233c}
+header{background:#1746a2;color:white;padding:25px 18px;border-radius:0 0 24px 24px}
+header h1{margin:0;font-size:27px}
+header p{margin-bottom:0;color:#e0eaff}
+main{padding:16px;max-width:700px;margin:auto}
+.search{width:100%;padding:14px;border:1px solid #ccd6e8;border-radius:12px;font-size:16px;margin:12px 0 20px}
+h2{font-size:21px}
+.card{background:white;padding:17px;margin:12px 0;border-radius:14px;box-shadow:0 2px 9px #00000010}
+.card h3{margin:0 0 8px;color:#1746a2}
+.card p{color:#64718a;font-size:14px}
+button{border:0;background:#1746a2;color:white;padding:11px 17px;border-radius:9px;font-size:14px;cursor:pointer}
+button.secondary{background:#e5edff;color:#1746a2}
+#lesson{display:none}
+#home{display:block}
+.note{background:#eaf1ff;padding:14px;border-radius:10px;line-height:1.6}
+footer{text-align:center;padding:25px;color:#71809a;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>📚 Science Master 10</h1>
+<p>Class 10 CBSE | NCERT Science Learning App</p>
+</header>
+
+<main>
+<div id="home">
+<h2>Welcome, Student! 👋</h2>
+<p>Learn Science in an easy way.</p>
+<input class="search" id="search" placeholder="🔍 Search your chapter..." oninput="showChapters()">
+<h2>📖 Science Chapters</h2>
+<div id="chapters"></div>
+<div class="card">
+<h3>📝 Practice Quiz</h3>
+<p>Test your Science knowledge.</p>
+<button onclick="startQuiz()">Start Quiz</button>
+</div>
+</div>
+
+<div id="lesson">
+<button class="secondary" onclick="goHome()">← Back to Chapters</button>
+<h2 id="lessonTitle"></h2>
+<div id="lessonContent"></div>
+</div>
+</main>
+
+<footer>Science Master 10 • Learn • Revise • Practice</footer>
+
+<script>
+const data=[
+["Chemical Reactions and Equations","Learn about chemical reactions, balanced equations, oxidation and reduction.","A chemical reaction is a process in which one or more substances change into new substances. The substances that take part are called reactants. The new substances formed are called products.","Example: 2Mg + O2 → 2MgO. This is a combination reaction."],
+["Acids, Bases and Salts","Learn about indicators, pH scale, acids, bases and salts.","Acids produce H+ ions in aqueous solution. Bases produce OH− ions in aqueous solution. The pH scale tells us whether a substance is acidic, neutral or basic.","Examples: Hydrochloric acid (HCl), Sodium hydroxide (NaOH), Common salt (NaCl)."],
+["Metals and Non-metals","Study physical and chemical properties of metals and non-metals.","Metals are generally lustrous, malleable and good conductors of heat and electricity. Non-metals generally have different physical properties.","Examples of metals: Iron, Copper and Aluminium. Non-metals: Oxygen and Sulphur."],
+["Carbon and its Compounds","Study covalent bonds, hydrocarbons, ethanol and ethanoic acid.","Carbon forms covalent bonds by sharing electrons. It shows catenation, which means carbon atoms can form long chains.","Examples: Methane (CH4), Ethanol (C2H5OH)."],
+["Life Processes","Learn about nutrition, respiration, transportation and excretion.","Life processes are the basic activities performed by living organisms to maintain life.","Main life processes: Nutrition, Respiration, Transportation and Excretion."],
+["Control and Coordination","Study nervous system, hormones and plant movements.","The nervous system and hormones help organisms control and coordinate different activities.","The brain, spinal cord and nerves form the human nervous system."],
+["How do Organisms Reproduce?","Learn about sexual and asexual reproduction.","Reproduction is the biological process by which living organisms produce new individuals of their own kind.","Two main types are sexual reproduction and asexual reproduction."],
+["Heredity","Study inheritance and variation.","Heredity is the transmission of traits from parents to offspring. Variations are differences among individuals.","Genes carry hereditary information from one generation to another."],
+["Light – Reflection and Refraction","Learn about mirrors, lenses and image formation.","Reflection is the bouncing back of light from a surface. Refraction is the bending of light when it travels from one medium to another.","Mirror formula: 1/f = 1/v + 1/u."],
+["The Human Eye and the Colourful World","Study the human eye, defects of vision and dispersion.","The human eye helps us see objects. The retina acts as a screen on which an image is formed.","Common defects of vision include myopia and hypermetropia."],
+["Electricity","Learn about current, potential difference, resistance and circuits.","Electric current is the rate of flow of electric charge. Its SI unit is ampere.","Ohm's law: V = IR. Power: P = VI."],
+["Magnetic Effects of Electric Current","Study magnetic fields and electric motors.","An electric current produces a magnetic field around a conductor.","A compass can be used to detect a magnetic field."],
+["Our Environment","Learn about ecosystems, food chains and environmental protection.","An ecosystem includes living organisms and their non-living surroundings.","A food chain shows the transfer of food and energy between organisms."]
+];
+
+function showChapters(){
+ const q=document.getElementById("search").value.toLowerCase();
+ document.getElementById("chapters").innerHTML=data.map((c,i)=>
+ ({c,i})).filter(x=>x.c[0].toLowerCase().includes(q)).map(x=>
+ `<div class="card"><h3>Chapter ${x.i+1}: ${x.c[0]}</h3><p>${x.c[1]}</p><button onclick="openLesson(${x.i})">Open Chapter</button></div>`
+ ).join("");
+}
+function openLesson(i){
+ document.getElementById("home").style.display="none";
+ document.getElementById("lesson").style.display="block";
+ document.getElementById("lessonTitle").innerText="Chapter "+(i+1)+": "+data[i][0];
+ document.getElementById("lessonContent").innerHTML=
+ `<div class="card"><h3>Introduction</h3><p>${data[i][1]}</p></div>
+ <div class="card"><h3>Easy Notes</h3><div class="note">${data[i][2]}</div></div>
+ <div class="card"><h3>Important Point / Example</h3><div class="note">${data[i][3]}</div></div>
+ <p><b>Note:</b> Detailed notes, diagrams and important questions will be added chapter-wise.</p>`;
+ window.scrollTo(0,0);
+}
+function goHome(){
+ document.getElementById("lesson").style.display="none";
+ document.getElementById("home").style.display="block";
+ window.scrollTo(0,0);
+}
+const questions=[
+["What is the SI unit of electric current?",["Volt","Ampere","Ohm"],1],
+["Which gas is released during photosynthesis?",["Oxygen","Nitrogen","Hydrogen"],0],
+["What is the chemical formula of water?",["CO2","H2O","O2"],1],
+["Which organ pumps blood in the human body?",["Lungs","Brain","Heart"],2],
+["What is the SI unit of resistance?",["Ohm","Watt","Ampere"],0]
+];
+function startQuiz(){
+ let score=0;
+ questions.forEach((q,i)=>{
+ let a=prompt(q[0]+"\n1. "+q[1][0]+"\n2. "+q[1][1]+"\n3. "+q[1][2]+"\nEnter 1, 2 or 3");
+ if(Number(a)===q[2]+1)score++;
+ });
+ alert("Your score: "+score+" / "+questions.length);
+}
+showChapters();
+</script>
+</body>
+</html>
